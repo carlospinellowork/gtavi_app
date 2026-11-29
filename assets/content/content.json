@@ -1,12 +1,75 @@
 {
-  "version": 202611291251,
-  "updatedAt": "2026-11-29T12:51:12Z",
+  "version": 202611292105,
+  "updatedAt": "2026-11-29T21:05:25Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-0c06359e1eca",
+      "title": "Conheça todos os aplicativos de GTA 6 e suas inspirações reais",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFZCT2JhdWd1djNjOGR5NUdZcVdIbHRFVmwwN3Nqdk5KRW4yUDBsdk9WbzBzQzZidnQ0YzVrRTlIX1A1UGJUd0Y5UUl3MFdOSDhlR2lfVTFab3A4eWNsYW4zYVZYR192S0JPYkNDYzdlc1B4bmVMV1JhTmtFMjJnQUhhSGF3TEtlSXo2TmlwWlFMS0dkODhINmV3cFVmWU5JSm50dUE5S3nSAa4BQVVfeXFMTThScGpZLTl3ZFU5dUxDWWpfV0FaVnNneUZObm9BWlZPNTVnS2czeFM5STY1S3BSd1o1OFQxSjhrNDZQaUN6NEpKWjBnVEI1OEVxV2lsM1hINWhZd0FIUHpzOGpMOUZyVmFqZ09sZ3ZpNTVZeGpFY2JJNlJrSFA1Wk9HZzVPVjBsWDR5Z1g2bEtYZDVMN3o5YWotUkZlUUFCY3k2cEJEaHFZQW14RC1B?oc=5",
+      "date": "2026-11-29T20:15:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-22cbc887da9f",
+      "title": "Como conseguir o melhor final em GTA 6",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXVJRnlvVlE1VW9JbDk0TnhRWXdXOWVNVkRFOW0tcm91YTJZNGRnS2JPV3NjSWVnTXFNM1JFbmlMMGcwYTl5SFp3cE9LSEVxSVJCd0NSWkhSUTR6bHZ6ZkxsbzRpZXZ1Y3RDWUU0eTNUWnJjWGROTVppUXVhZmNhVkZ1eXMzSmFM0gGOAUFVX3lxTFBOWUNoUTcxempkOWJKZE52RTJBcjh3LU16X3ZVLTQxMHhaeXJYcFRFdXNnVk5GYzhxWkkyRmtYZW9NSXZGQkJ4NWhMZXl1OGRZNGN4bVNiWUNRTFQ2Rl8zaGh4YlE3U0hNSWRzQXhYanhXZTNlMF9lMkhYRU9ZVG1mNVFhZGhpV1Z3eG9NbVE?oc=5",
+      "date": "2026-11-29T18:15:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-c8c63fbc3748",
+      "title": "Você pode ser assaltado em GTA 6, mas jogo também permite roubar ladrões",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa045ZmdZLWloemIwcGlFS21ub0tGa0NrNlVjMkN4VmU4aGlGSVM5NDBHZkJfMTdZRkRkVlhYWklkMGp3WjZRMk9mbG51b0hMSklXeTVrSk9ISldocG5XQTRkbTV0NUNtS2VTa1BWVlNKNXV5NjhyX2c4RHJzSzltWFhRcDNxa01IekxKNVZKcXA1UnFGYkZrNFdZaGJ5OFdXSDlrOHBELWtHRGlDQVBCV2hyd1HSAboBQVVfeXFMTTM1X0ZVay1QRm9PWWhyUlJhVnd1N0F3WmJoR0ZfYkNlMV9PeWktTEpxTnV2T3NSeEppZ1lGMFpaVDlUNGpWV3FOQjNJZ2hCdDB2bGNyRGJFSUhVQmdKeWJwSmFYTHllMkFrV1ZQOW54NnFRamhPV1d4UnBIbFd3UHBNZFJBUElMOU9qSzZrSi1laUUzdURwME1jU0tINnlKMzNWUnZwMVRKaC0xbGN2aG8tY0tqMVJ1Q2Jn?oc=5",
+      "date": "2026-11-29T16:15:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-870bae3a5942",
+      "title": "GTA VI: como conseguir US$ 67 mil e uma faca lendária em Tallaloko",
+      "summary": "",
+      "source": "Pizza Fria",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX3FIRlJnT2xqQnEzblZtSzBVZUd2aGtvYVdna1lOSTRLeFBJVjhzeGNSSzJzR2VYNERNUk0xSjlIQkdrX2lST2JLcjItYU1PYTlpWi0wUGxDdHJVcHFqUGFrRktMdzBrT0hfNDRpd3dBamQyZkVuY1FDZEs3eWE5Rw?oc=5",
+      "date": "2026-11-29T16:03:00Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-251df2da79bb",
+      "title": "GTA VI: onde encontrar a Ferrari SF90 Stradale, o carro mais rápido do jogo",
+      "summary": "",
+      "source": "Pizza Fria",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX2lrOGlhck45RVFnZllEOUhub0JNcWJNaE1uZW91Z1ZRS0xrNzlPbWVhMHhZQkNYaTRxU3J4TjJpcEVDb0Vtek43RUZsRjdzX2U3WlFFRkpEbVdTNF94TEpMSUczQ25WTnY3cmFILURjX3V6dElUOVZjWVN3S0dVdQ?oc=5",
+      "date": "2026-11-29T15:35:02Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-8b532100627b",
+      "title": "GTA 6 faz história e tem volume de venda e faturamento absurdos em sua primeira semana",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOFh0YUVxcnFIaEMtN2diejBFWUZ5dWJlYUY0cjY1U2RNS3ZscVoyOHd6b2s5dkJvYnhZazVsdFAtN19ZbDdPX0dmSDdGYURJX1JQSS1yZ2NLbDBBbW95Ql9tdmhNb1d1SmVKLUk0TWVZd0swYTJWUTdDU240ZlJaa3V6LVlGbUtLdzY3NzFQTkpFQTE1UWZQVkRFbw?oc=5",
+      "date": "2026-11-29T15:26:09Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-3e59b3315c23",
+      "title": "GTA VI: onde encontrar a McLaren Senna, o carro mais caro do jogo",
+      "summary": "",
+      "source": "Pizza Fria",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51OC1PSUI5SXBNSnBfdU04bm9xWHI5a3VBVWV0QldZdGI2Mjk0eEluR0VXU3d6TE5JMlR4R2ZZUkhfc0Q5WnJyQzlQMHlOUHE3QUx5Q2RlMjdxSWpoTmIyX2gzQXFmcHVhdW1uMkZucDVSVkxSb2c?oc=5",
+      "date": "2026-11-29T15:25:54Z",
+      "tag": "Gameplay"
+    },
     {
       "id": "n-c35b31e71ae7",
       "title": "Por que GTA 6 não roda a 60 FPS nos consoles atuais? Entenda os limites técnicos",
@@ -156,8 +219,8 @@
       "title": "Como mudar o volume do rádio em GTA 6? Confira o tutorial",
       "summary": "",
       "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk82eHZzNjdncnp4cFVFWGhVZFVOeWNCUHFDLXhMNjFzeFVDbVBPOENHMUdoOTBfR254a05qQ3EyelEydWRkeU00VUh6MDNoNjBUVXRGQXNkX3hKeC1tTlJfNXRtMGRTV0pYNTBCal9TMy1MWVkwU2xRUGw5dmRfeWNESTd5bGVNOTI2MkRrXzRWTm1yWTlOcmJ4R0xZX2JzZ3FZQllfNFFJQUk?oc=5",
-      "date": "2026-11-28T20:18:57Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY1hSMFd1UXhIMHRJQXc0X05SbTdiTjRycVhEWDBENjNYUmtrM2RoblJUektpTFVVdnFoazlOM0FaWFh5TnRFVTdGRGFMVkRRM0JxT3pET1lqbmxXQ2JYMHVwUFdTT0JMbFY2aVE3SkxTVWwzWkcxNXNuZ0lNSFJSZ1dUV2xyWm9fZVlZQ29Ub1FPZmUwN0ZlY1B3VGZkUmYy0gGmAUFVX3lxTE9salM3S2FEdVJZQjhFdk54aUlobG94UnVlbGVfQnV4alpBSnBLdjBZLVFBUzBGMzRFSDVBRTY0dFpWMTdaMFI1NTdUZW5KVGtsR3ZHVC1tbm5FWlJmekhzNnY3MTlfWWZwTDRKWjltWGtNTFpiZ0E1RXhaaWFVZzZlYVFfNVM5SlJJSmY5WGlHVVdySlNIbmhyX3NCcF9mOWtPWjVuakE?oc=5",
+      "date": "2026-11-28T20:15:00Z",
       "tag": "Gameplay"
     },
     {
@@ -222,6 +285,15 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNkhRYVplN3MtVWpKNnc2MWNKUTZ0SUYzVzFuang2UFZkQkZnYzUwR3RzdXRzMjlOQUp2M2xocFBFdm0xdW5xaEd6bWgzUWo5M3NzeFBmT1FmMmNaV1E5RnZYNUN4UzN4SGgzdHZ0ZXladWlzcUpBbW0ybW14aEJjLTEta3hZYm5PT192SDVfczFiT0pheHFibTdmenY5OUNFeW5kdjJhZ0tHU3VPRWJwRnM4SnJOZw?oc=5",
       "date": "2026-11-28T14:23:43Z",
       "tag": "Preço"
+    },
+    {
+      "id": "n-4825af86f444",
+      "title": "Márcio Garcia critica GTA 6 após flagrar filho de 12 anos jogando",
+      "summary": "",
+      "source": "Band",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVBVNGx6cHpPQ0Y3ZkpRTWRlN2dSUmpmNlNYTkQtLTNZUWRqZGlvb2FoeHpKY2NBdWJMWlBiQkVLNm1qOGxFTlcwWW9kU3g1UDEtZ01uOXo4UzVkeHVrU2xYcHFPZHVIWkpfWHVPNEJyRm94VG1FQ01Ua1lVTTZIZDdMWHR3ZTlJTlJOVGdDbnBtaWFPUDlURjctcDJiMkhpaU1UTnlMWDB5WTVsVWc5Mkp5NUdnWDV0?oc=5",
+      "date": "2026-11-28T13:43:11Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-0897040e051f",
@@ -654,81 +726,58 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVko4bDNHSkc0Q2dEUmxOMmdKelpvZ3VwRVlaSG1VdGRDSE5PUUVvSlhxNXRhU3NHUndnNHNUMlVSQlkzR1RadzhNME5hZ3JsMUdmZmVFWGhIZmVBR0V1S3JsM3d4VmhBYzR2YTREQ3JiUjk1elUyZUREN0JmNThkN3NPZnU5bEhZckNRTHhJc1ZHSng4V0huaEhNNUwwRzN3WUhiMEY2bjlSclNlZUhoN2JNYnNRSG5KRmMxZ3k5aDd1UTRiMHl0M1dwYV9IdGE2Zk1NT2FuWUV2TWgwWk0w?oc=5",
       "date": "2026-11-27T16:30:21Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-19eb6fd028c4",
-      "title": "Modders fazem GTA 6 rodar no PC, mas projeto é derrubado pela Rockstar",
-      "summary": "",
-      "source": "O Tempo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbDZkb2w4S05pNzZQa2pYUW9rT1NESjBHXy03d3hDRXhtaFNZSU16czByUXI3MzN0aDJVaFd0TXNTeDV2ME1GVnZUUGphYk1ITVhLVmUtQ29NRlJ4dnRLdk40WDl1UGV5a3FLdFREaUI2ZEp3bDg0VVpJeG04aVA2d3dpSFJRWTJTZDd6UmVJTDVWWkMwTU1UMG9tTWtDd3R6cFppYzVJaWR5SlFTcXZ2STB3ZXFGMV9mS2EzbThjVGVXUE0?oc=5",
-      "date": "2026-11-27T16:15:27Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-33f79b81e589",
-      "title": "Atriz de Lucia em GTA 6, Manni L. Perez confirma que está trabalhando no jogo ‘há quase uma década’",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeWZMbWZyRHMwbTJZQ3NuaHlJaXJrdF9ucS1pd2xhM3VVYUxSbkdfNlZmZl9wRHh5X2NXSldDOFZid2tUSDFYaktDMmpkc3JDd3ItNERJeE56aFpkS3VBVVk2WjJOak5pWEVYM0h6TUE3U3I0S2YzazJVQml0cWJvZWpRRnRfWTE5cUZiU2ktYlBZcUpvQXZ2Rk83X0VVbnFhLUo1Y1hWaFBid29mdVFPZ09vWXlxLTU4RTJ6clZMdnVVMktnLTQ2VmxadWpxR3d1T1MzZtIB2gFBVV95cUxQbkdZbzJUdWhVcEE5cVFrNzBHYWJNNlJIRE04U1lkRkdOLU8xR3Jld3JQd2ljNGoxclFad3puRFZuaDJHcnBEaWNYVml2UHpRMnpZMnFRTmNMYmJfdHlSSzZaclVKOFRkSmJ4S2otOWtNUEM1enJzeTZBV19zTkJvN3lpU3FoWEoyczVQbGpCLXkwbmYxZVgzb1pyMlJ5Q3U5WmFPdVZXWUdIek1McnBKTk5kVEEtUkRPdDFidkJkUkRJWi1oeVBTVlNnTnBiR1FaU3p4RVEzUHZoUQ?oc=5",
-      "date": "2026-11-27T16:15:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-8d3461105e00",
-      "title": "GTA 6 leva o hábito de mexer no celular para dentro do jogo",
-      "summary": "",
-      "source": "Fast Company Brasil",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeV8yaDBob2JfN0dRZW1BblR3RnZfMk1ySzNER3hjSmdodWpyR3JQYUhQb1k1aFAta2Q0b1FZczNGb3M3Wm0xaUlIcnk5V0J0akF2WGJidE0zSG5wSTZNREw5S05meWRLYnBYcWRNZ0hYVG5aOXkyR0JyM2FWNlM3cW1TajBEMTQ?oc=5",
-      "date": "2026-11-27T16:04:26Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9a61976d7844",
-      "title": "Como está o port de GTA 6 para PC? Modders lançam versão pública e testam multiplayer",
-      "summary": "",
-      "source": "Quero Bolsa",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUR5d2REbzFxN3FFMllUV1lvQXIzSVFOSUQ3OGxPVFQxeG12NkJOUm1ZTmNqM19kcjItazRFQ1lMclJrel85aVI5eWpINHZUTzl3WlprcDlwYnhCSl9iQWFwVnNPNVJ1Umc3V0tBX3E5aEtLUFFCVU1DYnFMZTNlcE5GcjRMRlp2OWdpUXY0Y25WNUtDOXR5YkphbHM0Vm9sY3FnMlhNbnBNRmdhY0Z0X2VGcUtiUkdDN0E?oc=5",
-      "date": "2026-11-27T16:01:22Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-2c7fde8c0781",
-      "title": "Marcio Garcia se revolta com conteúdo de GTA 6: \"É um péssimo exemplo\"",
-      "summary": "",
-      "source": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm94UXlZb3RDNjdQSHlTNlZ1Y3JuQlpHOHVBM2xTT2ZqVExBZUFrWXBJTVpROEZ0ajN2VHB4eW9HV09lQTRIVTduZGhGNnNqWGJEeUtZTlVXcG9XSlJnNk1RR3pQekZoQl91TFNSYXJsZjhQekhUQWEzcE8wZUVmUk1rcExZNjJNSU5OODVETTZVRmpuaDRXcC0wQVVfdHptZktiN1d3N21vbk0?oc=5",
-      "date": "2026-11-27T15:55:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-a06c93ec58e1",
-      "title": "Qual o tamanho do lançamento de GTA 6? Compare com filmes, séries e esportes",
-      "summary": "",
-      "source": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2lGdHlJVVBBX0FJem5OcFlCcW5YcF9vNzRKMzM1aEMzNmlpcUp2UEQ3TFFzYXZMRENoc2xMUGRmaGs3cFZoREVaUG5YYnh3MjJXLUU4UTBkSnFiN19iNndkMm1MbFJsYTFDQVhycXNnVUxQMmJPUVNFcEhxdWl4azVZcGoyRjZrQUVhRW5RcVFGZHBGdno3UGliYVBvcmtRZFRIb3B5elR5d0k4SmF3WGZR?oc=5",
-      "date": "2026-11-27T15:52:07Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-7c5324ad1a6f",
-      "title": "GTA 6 já tem multiplayer? Modder apresenta versão não oficial",
-      "summary": "",
-      "source": "Pichau Arena",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51V3BWRTFwU05Zc29SUmdBbFhRUG5fY1hkZHk2VW92WGdkUTRZdVNSbzg5Z1ZpTkY4TjF5Znh3T2RYTDZBU3h2R3FMUkV4NmV6SV9YSE93Y0VCTGNSOHJ1TWlHc1hNY1QwR1JyUEYteXN0dzF3UElOUg?oc=5",
-      "date": "2026-11-27T15:43:52Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-d900e3ff933d",
-      "title": "Chefe da Rockstar explica por que GTA 6 traz mais consequências para crimes e violência",
-      "summary": "",
-      "source": "Tenho Mais Discos Que Amigos",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY19QQ2Y0SWZhdS1wSjUzZjI1QzVEMExyTnZ1b0hSRHltMm5zejVyUHJ5R3QzZnN5OWFobkxocGt0bVNaZDI4RHR1bjEwRngtRkZ4SGRiaUF0aTkzRk5CLUFOLUtVTHE1R2QtMVAxSG43eE9IQmtDRXdWTFZSN1ltZjZqT25MbGNMR0o2X1JTVmRiUndHc3ZfWnFKUk1FeklZNGlNT0JVXzRRWUxTV0dR?oc=5",
-      "date": "2026-11-27T15:40:54Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
+    {
+      "id": "yt-hsxAxRUz3o4",
+      "title": "lorena pegou o cellbit fazendo sacanagem no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "hsxAxRUz3o4",
+      "date": "2026-11-29T21:00:41Z"
+    },
+    {
+      "id": "yt-vWbgYFunDx4",
+      "title": "Bastidores das GRAVAÇÕES dos EPISÓDIOS de GTA VI do BRKsEDU!",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "vWbgYFunDx4",
+      "date": "2026-11-29T19:34:14Z"
+    },
+    {
+      "id": "yt-jz2twQOa31Q",
+      "title": "CELLBIT (clone) JOGANDO GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "jz2twQOa31Q",
+      "date": "2026-11-29T19:31:25Z"
+    },
+    {
+      "id": "yt-fZWOTEN_UNE",
+      "title": "Cellbit TRANSCENDENDO no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "fZWOTEN_UNE",
+      "date": "2026-11-29T19:00:56Z"
+    },
+    {
+      "id": "yt-KTT3JsdBnnU",
+      "title": "cellbit encontrou um BUG PARANORMAL no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "KTT3JsdBnnU",
+      "date": "2026-11-29T18:00:27Z"
+    },
+    {
+      "id": "yt-p8gVC3Jrdtg",
+      "title": "EU FUI ENGANADO no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "p8gVC3Jrdtg",
+      "date": "2026-11-29T15:00:25Z"
+    },
+    {
+      "id": "yt-OBTE19mJ3rg",
+      "title": "THE WITCHER 4 terá SALTO COMPARÁVEL ao de GTA 5 para GTA 6, diz CD PROJECTK RED!! #FGN",
+      "channel": "Cortes do Flow Games",
+      "youtubeId": "OBTE19mJ3rg",
+      "date": "2026-11-29T13:00:32Z"
+    },
     {
       "id": "yt-ddjS-DH2xOY",
       "title": "CELLBIT JOGANDO GTA 6... as vozes... você também escuta... as vozes? os símbolos...",
@@ -959,55 +1008,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "vVE3nBPPfsI",
       "date": "2026-11-26T19:31:12Z"
-    },
-    {
-      "id": "yt-yAY7nIWRQKg",
-      "title": "Jason METALEIRO no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "yAY7nIWRQKg",
-      "date": "2026-11-26T18:31:32Z"
-    },
-    {
-      "id": "yt-J29Dav0J3DE",
-      "title": "Cellbit é o melhor piloto de avião do GTA 6?",
-      "channel": "Cellbit Lives",
-      "youtubeId": "J29Dav0J3DE",
-      "date": "2026-11-26T17:31:24Z"
-    },
-    {
-      "id": "yt-1jbD_vbgSgc",
-      "title": "Cellbit encontrou uma BALEIA ENCALHADA no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "1jbD_vbgSgc",
-      "date": "2026-11-26T16:32:55Z"
-    },
-    {
-      "id": "yt-1JM5hOT-o2A",
-      "title": "cellbit entrou numa máquina bizarra no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "1JM5hOT-o2A",
-      "date": "2026-11-26T15:31:47Z"
-    },
-    {
-      "id": "yt-rY0Mqn7tG20",
-      "title": "O TRÂNSITO no GTA 6 é LOUCO!! 🤪🚗 #shortsflowgames",
-      "channel": "Cortes do Flow Games",
-      "youtubeId": "rY0Mqn7tG20",
-      "date": "2026-11-26T15:15:21Z"
-    },
-    {
-      "id": "yt-E1N6Ckzvbmg",
-      "title": "CELLBIT JOGANDO GTA 6 COMPLETAMENTE FORA DE CONTROLE",
-      "channel": "Cellbit Lives",
-      "youtubeId": "E1N6Ckzvbmg",
-      "date": "2026-11-26T03:37:10Z"
-    },
-    {
-      "id": "yt-WIyBv12T3xE",
-      "title": "FIZEMOS o MELHOR EASTER EGG de GTA 6!! #flowgames",
-      "channel": "Cortes do Flow Games",
-      "youtubeId": "WIyBv12T3xE",
-      "date": "2026-11-25T22:00:21Z"
     }
   ],
   "characters": [
