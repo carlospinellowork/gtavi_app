@@ -1,6 +1,6 @@
 {
-  "version": 202611282313,
-  "updatedAt": "2026-11-28T23:13:12Z",
+  "version": 202611290352,
+  "updatedAt": "2026-11-29T03:52:04Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -14,6 +14,24 @@
       "source": "Nexo Jornal",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUE85OHdQRFRja0d2RGw3THl6VU5oMlRycEtJV2FPa0VXdVAzTFN4b1BvQTNvNTVHWnI4bG5pQmx3bWU0M1NKeDBOVWxYbkw4V0tvWlFWWTlfYk90eHI4cy14b190eEFLYkswRjB6WjRtaThGQkpqZl8xZkNxTm5nVHMzYUI1WmYxYldiYWhidw?oc=5",
       "date": "2026-11-28T21:46:15Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-e8a95897640a",
+      "title": "Take-Two freia Leonida, um projeto que pretendia levar 'GTA VI' ao Windows a partir de uma versão vazada de Xbox",
+      "summary": "",
+      "source": "Terra",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPS1FDU1hyYjBCVTk1SE11Y1RLb21rb3hibVVMY2VMaVNUUm5STnpIY0lLUWpOMzFvNmFpYTFZV3hZelpDSHE5VF9sTHllUldsT0JBLXowbXV5LVdGNzF6MDZheXJJaVlEa2Faa3JBVldJYy1ZcW1pSHhibUhNM25uMmlnUXFlSDJGZDV4UzFzaVdjS1BQVkFET1NMVWFCZ2JaU3BudjVnbmw5OXowSGxfcWN0RkNpVjRoQWJyM0RrN0NFRUtWMkNETG9PUW5jT3RqRjdmeUlHYXBoWXdkV0VETlZuQjZNTjFvZ1RESDRWYXNHMWNEOFBlYS1ibVQ2cXB2c0ViemxZdXRFcDZwVUg1ZE91WQ?oc=5",
+      "date": "2026-11-28T21:10:00Z",
+      "tag": "Rumor"
+    },
+    {
+      "id": "n-46f133d9ef31",
+      "title": "GTA VI – Review",
+      "summary": "",
+      "source": "Portal do Nerd",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yTmZXSWw1REc5Y0g3WlZ6MWpkMGtkU3BoRnhRMTNIVUJUYjFKYzNXSTRVdjhEaF9ZYVRZRW5fV0dNb1k0eUlIaVhnRXZBc2JqV3NGUFppYnVhdw?oc=5",
+      "date": "2026-11-28T21:07:18Z",
       "tag": "Notícia"
     },
     {
@@ -35,6 +53,24 @@
       "tag": "Gameplay"
     },
     {
+      "id": "n-9cf3c8897a4e",
+      "title": "Internautas associam autismo a protagonista de GTA VI",
+      "summary": "",
+      "source": "Canal Autismo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUgzMFV6LWZUT05mQWpITGhrX3Mwdl9nZTRNVnk2dWVwOTJsODdGbzdoSVVlZnZTY0NZeUY1QUJHckZsUU54TlJ4SmpZSXlyVUFfS29VTFNwdm1YRE1nY3NGc1VETnduMmVIekpiV0lPSVhuLXV2NTVVaGdvNW01aWk3di1KWXl0cVBzT3ZGVzZHSXNWQzFDbzBB?oc=5",
+      "date": "2026-11-28T19:17:29Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-4a2f46860fe2",
+      "title": "GTA VI não é só um jogo, é a radiografia do colapso americano",
+      "summary": "",
+      "source": "Jornal GGN",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXJoS1FTNHhhVUgwQjA2UVhHdnE1QXVIdjYwSlVEZ28weTdEalVkOUxvbE5Vb0hKd1dlU1M1SlNsS2tIYzVBS1BtbnJXRHlnbW5HclJXSkhJUXlhZGtVQ0pHb3ZXQ0pZTDg2MkRoN2JQb1NpSDJkVU1ET2FsWlhUbFJHd3VwQlNIcWROb0tydjhuenRSZjU5emNR?oc=5",
+      "date": "2026-11-28T19:07:00Z",
+      "tag": "Gameplay"
+    },
+    {
       "id": "n-f3cc3343dda1",
       "title": "GTA 6 permite viajar de ônibus e metrô",
       "summary": "",
@@ -50,6 +86,15 @@
       "source": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjVoTUhIRFFGRlZoRVNwVXYtaTB4YV9CYkhYdXZXOVp1WkM1V1dhemR3cVI4SVFMM250cEJqT0N2UUlkODhkWnFfRmdtYzdLWkM4WHhIZzl2U3hsRVlTZFlyaWxtaDJzeHNYWEsyLWs0SFpvRmdxLTIyTnkwYkx0RGFZYm1OdnUtZDN5bEcyUXQ0ZTJFZE1iSjdFdnltZW1TZnfSAacBQVVfeXFMTl9uM2tCVnRRZWRfMmF6NnY5X1dRXzhieS1mbUNUeFFjNHhCX2d1QjhGbHFaNWhlMnhac3VpXzlRVzRya1l0NEh0RjI0cGhNSGs4bHdIeFFwcEdpVzNkWDFFNnJuQ1hRV29pSHB2MlVBd0RJdEFsTTFjRlZGQW9ZYno3TTAwMUJDOEU0ZnBDQ29vUEtJOEc3aGdSdGdPTmtRRDdrUjZGX28?oc=5",
       "date": "2026-11-28T18:15:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-eb972d9c6cf6",
+      "title": "GTA VI: os alertas para segurança digital e saúde mental",
+      "summary": "",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUmZqM2owSXVpMjdlWXQ3Z1AxWks5VkxOVURpZzJGblZrcGZER2EtRzVNTEduV3ZCVjJzTVhYcU9MNk10by1NenA0VzZiYklaRjBUUHNxZU5zcHVpdzFzUUZ3cVlGNG1MRXVIaFpDVVhTelhBUzRjamVuWFR4TUhxbmpUT2xKUmxzMkhjRU1oRmkta0JtZ0x6TW5yYVlMS3IzUzdwZjVpdmFYYkM1WkZndXRVWDE1d2dFZVZYOGxESVQzNkkzREHSAdQBQVVfeXFMTVVlTTVtX2dqekNoVURKY2RZNUtnVG0zMk5vbEhuMnRmQzMxOVFncHlBd2t4c2tkOWNSSUZUUWxJVlJNeERKX2hFYUxqTnVKYWMtRHpiODFzX21qQndSMldhelJLNUEyU2wwenFuWFRsQzRzcFhNWndwMm1aQ1BEZlQ4NVVUSFpEWEVJaS1tcFhKbGF1TzRMWTBvQTNnbUpKNkN1Y3cxSGxIM21IelpINnQ2THNsUUlfVmZDbTdveEx0WndGbUJRd0NZbzRkNFZkdGRqdnE?oc=5",
+      "date": "2026-11-28T17:18:33Z",
       "tag": "Notícia"
     },
     {
@@ -116,6 +161,15 @@
       "tag": "Gameplay"
     },
     {
+      "id": "n-f663d0514f8d",
+      "title": "The Game Awards 2026: GTA 6 lidera com oito indicações",
+      "summary": "",
+      "source": "NãoSeiNada",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGUzYkZ1aE9fRy1IRUxwZTEtY291QjRrN1ZWaXBPM1UzRTdXMDk0WnZ6LU1DSUJxNXQ2QmVhb0NRSllEajlpNEt3UEpXd2lsUXJFRFR1a3VLYU10R25NZGU5VVlta0xaczRNMFoxTXVhSTdXVkQ5eExpU0p5b1pnY1p0TVlpZmhyTF9OVWlKZTluZURkSXc?oc=5",
+      "date": "2026-11-28T11:06:20Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-56a2aad52d10",
       "title": "GTA 6 pode ser jogado no celular e notebook; veja como acessar pelo Xbox",
       "summary": "",
@@ -159,6 +213,15 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY3lLa0VlUVNKck11OEVvTi1SSGx2WEtLTVFQV1B6b0dXQzZmdTJfTWt6UGRPOEdPTTJjMTFPOTJ0WDdMVVMwUXhWSFpNUXJGVkN4X01YTy10MVd2U1VzMXYwZElaZTV4ZWNVai04MlNVcVh6Zks2SS16cXpNbWhfbWl6R3lVczV4d0ZmT2g2Z3N4NnozNGNzU1h5Zy12ODFaMHM2cHdXQk5mdERzNFFlWU5DclNWblhicXl6Y2xYSEdwdTU1UzJKTXMxLVBCdVdSenZnMUx1MDlMcW8yeDZjX2hkVzJHbVB3eGtJWTJxSVNlMnY1UWfSAYQCQVVfeXFMUHhSNWRqRWZ6UlRoSTE1Q2JBZ0VldzVyNzg0V05peFMtZ0kzeVUxSUtfNTFob3JWN0JWMHJRelhXUV9kT0RmbXdQWHdZa182RUV0WThHM2pxSWN2czF3R0JOSWcyU2dRTmRJUXFXUGRnaTg2SXNjVm9oWXNGeC1Kb0hNZ1lFaGNISGJaTVg1SjRDME1MTHNLVnJfS3lpTzRoQWtxaHpOSEV2TGJkM2FoMG5Qazh6XzFvekVTcWIzcGthRTVGaXBwUUxSY1N6dkx6WWg2c1lQSGw4RDU0Uk8yczFNbHJnSm9JbUhlZE5zZlR5OE91eVlNcFlHT1V6Y1NLYmNVaUI?oc=5",
       "date": "2026-11-28T07:00:01Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-2bddb95e6278",
+      "title": "GTA 6: O que mudou para as personagens mulheres no jogo?",
+      "summary": "",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDV0SUxneWNyb3hXTVAzbFFlQ0cyY2hBUmVNbm0xSGpRUkRHdkZ4SEd4c1B6bHoyZEVSQklNY3JzWGo3R202Z3VlTHo4ZUt5YmxmemhUazFmU1piRXpTVHh5T3Zjam5tT2ZDc0ZfYTRBZjBUTGZ6cUZWWjlNS1lCT2FMUDRXemh4NW5hVmcyMFNvT2pnN2FfNXRYRWp2bFNsUU9kMHNZclfSAbcBQVVfeXFMTWk1a01RTlk5dnFwQU5BRFRRaWJLVFRjOFI3Nm1ONHQ3WnFBUE0wWGpoMDRJcWxaa2lMSElmcGY0VzVHdkdqU0w1MHdmR0FHZUY3Nm9CU2NpVWNSeTFWNXZjLTVWUXJuV2RxTTYydnJCNndnZ2JpOF9KU3RPazlZUGp1VnJUd1RoZzJBWDJJQXdDVTVicDFTekZYUjlXSGRUS3BmUTZrSldRV20xQVBSb2ptRVJvbmxn?oc=5",
+      "date": "2026-11-28T07:00:00Z",
+      "tag": "Gameplay"
     },
     {
       "id": "n-6a1a031061f2",
@@ -663,69 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ia3R4WGVGaGt4MER3dVN3SEdfSy05QzJ6emREVE5oaEVXNHRtYmpTZWtoNkxIZlFSeVdyZEpiUGFpM0sxWnVkNzB6Q2p6ZEJsOU40ZEp6MXBEcXpaSy12bWwwbG93MFYwSTktUDB2REt0ZERobFVhdW00Qk4?oc=5",
       "date": "2026-11-27T12:51:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-9597aa50318b",
-      "title": "GTA 6 quebra recordes de vendas de mídias físicas na Europa, mesmo sem ter disco",
-      "summary": "",
-      "source": "Adrenaline",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNODRMVHdreXpENklVUHRsVXJ4ODBmS19CdlhKX195MmNURmc4eGE0WktfMk1LbU5DZW9zLWVtaTkta1VPdEFreUhhVVF3bEprNDZNaWhNRG9sRjRmOWtGcGhQaHNPLTRjdGFPWEN0eERjWHFTMGdRRGlqVVhJNlV5cWItYVZULWR5RlpnX1pHOWZ5WE96cWZkdmlreFBPSzRWSy1TNVYxZFNSZWhTRTdKUjJHenI3bVE?oc=5",
-      "date": "2026-11-27T12:39:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-b0fc90bf8ee4",
-      "title": "GTA 6 foi mais assistido em streamings do que Elden Ring, Diablo IV, Valorant e Lost Ark somados",
-      "summary": "",
-      "source": "Terra",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOdjZ4TTJTYV9sUVFFUXFRdEo5ZjA2ZTdZTFVJQjdhVTVWSGpCYjRsc0RWUS1kLXFEQXZDRm1RS0N4SnZCWVJMSlhCZUY5ZW5Zd2NuaUNNY2VKSlpwSmJXMEpVd2RnbEJQUHloaG9QRC1QUm1UUUJfSjRXUGdEZXc0b19DeEl3UEtJQmNnRHdzd2RKelZKM1VCV2oyWmQtSmlLM1ppZTZfTi1PMTRRcG51WHV4RkFTSWpOMVV6LVBwc3hxODNKU2NkWFNnbXlxRHo3QnUyT1RZMEFHVThfSVFlMHFMbkRGREpfbEFtLWVUWWE3NkZjY1RQOVYxUGV4TzJwMjdpUWpsT3RlNDV3c1R2ZmF0eGlwRVByNzZmSnVUNnA?oc=5",
-      "date": "2026-11-27T12:34:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-b79f2cb86728",
-      "title": "‘GTA VI’ bate recorde com quase US$ 4 bilhões em vendas no dia do lançamento",
-      "summary": "",
-      "source": "Rolling Stone Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSU1rTkw3SHNITzlmWWI3V25yVnJ5X0FhLTktX2ZwREpTNTZQalZLVTRnV1JLOUJQU3c1SU1lTkpYQUxWRnJObHB0WV81ZWVxVTJKZUxpY1IxZGF3dmlSZ2llbDcxbHFJNWdjUkZTbVdzZ3p4eDhwdnZFWll6eWc0TDNFa0ozcGF3aGZWdDVzcVNVbXBWckVUaGxXcTdwWFM2VjlSVWVTS3NUUTR4a0pXMDVn?oc=5",
-      "date": "2026-11-27T11:34:33Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-46de4dff73b3",
-      "title": "Black Friday: o que subiu e o que caiu nas buscas do Google — e o fenômeno GTA 6",
-      "summary": "",
-      "source": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaTJzTE9ycVQ4TThCUzloQkd3TS0temRnbE85REk4LVdZbUJXZzNXa3dvdmN0RU14T1JiZkUtdEI3THlCQ05UcXhWeXNMdVpyLVpQdkhydXQ5RnZUOW9HdFVmTjR6S1IzbGhyeVdRb0NneUJEXzVWUTRxRlYzNmxBVDQyQUxSR3pVTlItRWp1Ni1kRjBhR1dndllsNTNqeWIzUTJBWTJwVVluZTZqUXdocFBGUGN1OWNXR1JEN1Q1aEQ3VEhoX3R3Uk9zOGJtallo0gHfAUFVX3lxTE1OYlVXelB3MjMwYlh0cFFab1BFUklpbTBRelNBdTc1Y0VJcWVhcDRJc01QWF9DUkJJUmt1NkktYmY1UGlzUWVsdUtseTdhaUtGbWRJWl9YUUZUVnlYYVoxWXA1NmVPcHo2cFFWQ3ZUVFdMQ1dTNzVteERiMl8tZ0VuaHFHTFhhU1ZYYVg0aG1aWVlQV0tqeUliRldSdkhUaGpKV2JhY3lBeXg2OGItWmhWQW9PZnpvcVR5UjJKRnh0bEIxdUFSMFBjSFFCRElXdThQUTZmOGdVc3pIazlIOGc?oc=5",
-      "date": "2026-11-27T11:24:41Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-2133e3912c9e",
-      "title": "Existe um OnlyFans dentro de GTA 6! Conheça o ‘Peekhole’",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUVrRlJneG9MOFRUd09rNnpMX1dPeUJ3cElaT1pHZWlrSkcydjhseVB3bktyUDZiRWJJNlJNZUt1TDNRb2dVXzRITTA2SFgxcEJoeTcwSlZ6NXpwbUdJVlZhR0JoUWJzcW44N3paekU3Tjc3TDBYUVgtQk8xNDhHcU9PNkhMR2c5V0RaYThRSmh3alZWcTVHdkNUbljSAaIBQVVfeXFMTTBibE9nMjdmQmlpWW9temRTZ25WczFqOFRPNlVQcy1YRm55U1BWamY5bEJYajRIUDUzSVo0MGdTTEJiTmlWVC1rcW5QMWUtZHkzbzYwa3NVclFBQ29Zd0NSMEhRd0RTSzQyS2dnTVZKbm13LVduWW41T05GMjBJOEo2UG16V2RMRURsNmtsQlExYU51cGNrQkZla0l2bzd2V3hR?oc=5",
-      "date": "2026-11-27T11:15:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-ed245af220fb",
-      "title": "Satanás em GTA 6: como ir ao inferno para encontrar o diabo em missão estilo Doom?",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZldSQ2NSYy1EYzNKYy1Wc05YQkZzdHBvZHlMb3ZneXEyYUwtVjhCZEdzb3JVeU9pM3R0LWpvSzh2Q0xKdUt4Sk1teXhETWQzbm1ybllMMUN4SzBhMEw2aGM3d01rV2p6bFdHMy1jcFNYRE1SOXE3Y2lieGlEZHZLQy1sczQ4R1o5TjFaRUtiLUtHXzlSR0I5cDBGTnEzNWRram1zakhDUEw0R09FLUY2UVZvUXJ6M3hhZ2JONEZFYlpjaXd3?oc=5",
-      "date": "2026-11-27T11:05:20Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-d17477e45bff",
-      "title": "Como os pontos de troca de tráfego resistiram à pressão do lançamento de \"Grand Theft Auto VI\"",
-      "summary": "",
-      "source": "Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdzEyY3hWTTZ1V2ZzdDd3THdycW5RcHVXSzhTRnVma1FGandUd1p2S2lPZzV4WExxTFlXVzhtanRFakdXMlNnV29IeEJMWkJHcjVtZkxDOGQyNGhDd3k1RVg3bGdKM1M2ZjJvUExkQ1Z3bjRsRnpMM1psUnhJQjdFWHd1a3dLQnZSMGVGa3c0S1J6b2swa0FkemlTM3VzeVV4RC1lU1BfMA?oc=5",
-      "date": "2026-11-27T10:43:51Z",
-      "tag": "Lançamento"
     }
   ],
   "videos": [
