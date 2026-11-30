@@ -1,12 +1,21 @@
 {
-  "version": 202611292105,
-  "updatedAt": "2026-11-29T21:05:25Z",
+  "version": 202611300249,
+  "updatedAt": "2026-11-30T02:49:23Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-66c8b7c7bf7d",
+      "title": "Red Dead Redemption 2 atinge pico no Steam enquanto GTA 6 não chega ao PC",
+      "summary": "",
+      "source": "Adrenaline",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWmoxX1JTcVZaTVd0LW9wak8taU02R2ZjWXYxN3pLSUsyRElQSDZkTWY1UzVlMTdhYXAzX0pDSlNYYkJ0LUcyMFNzVTBlUEI4elUxOUk2TWw3cFRnODNpbW90a2tDMEhiUkdCZVVIeEtwS1N6bkI5Uk5jRTAyTUxQY3lSamtOUzRjSF9aU2c1Z2RQelRMbmo4c1Z6Rk9XbWFjMHhfcHNJd3dqTERtbk1j?oc=5",
+      "date": "2026-11-29T22:56:00Z",
+      "tag": "Lançamento"
+    },
     {
       "id": "n-0c06359e1eca",
       "title": "Conheça todos os aplicativos de GTA 6 e suas inspirações reais",
@@ -51,6 +60,15 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX2lrOGlhck45RVFnZllEOUhub0JNcWJNaE1uZW91Z1ZRS0xrNzlPbWVhMHhZQkNYaTRxU3J4TjJpcEVDb0Vtek43RUZsRjdzX2U3WlFFRkpEbVdTNF94TEpMSUczQ25WTnY3cmFILURjX3V6dElUOVZjWVN3S0dVdQ?oc=5",
       "date": "2026-11-29T15:35:02Z",
       "tag": "Gameplay"
+    },
+    {
+      "id": "n-94a24513734e",
+      "title": "Impacto do GTA 6 na música: dos saltos em streams só com o 1º trailer até faixas no topo dos charts",
+      "summary": "",
+      "source": "Mundo da Música",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkluUEE0LVN5ZGIzRUFpWjRwUVVyOHRkeUtYUWpXSWRxeWtOWnFPNU1aQjVLZmd2OGdtYmRNaGJZM1RtOWpUY0NDM0hJa1F2b3NEWlM5UVBTdmJtT0Jfd1JRT2Z6ZS1MU2NYc1NIdllEQ3dKWUpuNU9tanY3M1F3Mnp4cDlfQQ?oc=5",
+      "date": "2026-11-29T15:30:00Z",
+      "tag": "Trailer"
     },
     {
       "id": "n-8b532100627b",
@@ -177,6 +195,15 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV2Y3ZjJLZE5zSkd1S2hVNDdGV3JseG00cVVuZnY0ZklMSThJMlBPWnRPQ3RpUDRKZ0JDeE1oRk5NUkpGMWlkM1JGbjlSTndHTVFFOVFrdUFsTTNpeHVHU2pFZ2Z0dHpsWnR0aVN3bEdqT0lpeDhXb1A3YmJOZ1A4Nzh3X3pwZWlNeXRwdm9UX1VpQW5mell2T1JhTTAtQjVEcWJoejB4cHdac0wySk9FUg?oc=5",
       "date": "2026-11-29T06:01:34Z",
       "tag": "Preço"
+    },
+    {
+      "id": "n-31cbc551f63e",
+      "title": "GTA 6: Easter egg de Jogos Mortais rende arma rara no jogo",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTV6ZkJuVW9YQTFObGFkUHg4alRuYkM2amdYNmdIRGp3YzZuZW50UURLNEQ4OXd0U21fUm9HRllqeEVzQk1YYzdFOGRXM2pCcjVQVndlazZya2loeDF5S0YyajljeXpPZVp3ZUk1eEdFLU1SSWhXTHVjX0g4Z0JMRTF5TjRxbjRkeEI3alhfenQ5WkhBWmJXNzVqbTliazVLU0M4S0JiTmhTakN4NWp2WUdybmZFMkxkNzVKbWZnbGUwakdfbjRaTDNwcVB0dFpheUVLaVdHYXJmOVhvNmc?oc=5",
+      "date": "2026-11-28T23:43:51Z",
+      "tag": "Gameplay"
     },
     {
       "id": "n-c49e7bc8bca6",
@@ -699,36 +726,16 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbVQ2WG83R3BLZC1lVlIxSXp3VnRoa19BUk41LWt0QkNXc2tOeHZZMzZkbHZ6MjdPdHVkdEFhb3NqLWVDU0Q2bjFEdEhFOFY4UEhvSkFYVEZaOHBHTE5NV0xqZ0o0RmFfUWIxMWF0RzZpajlxYnRmTEJ5UmdkdW9WZHZKN0tWbmE1dTg1TWJvN1JFWTR0NklOWHVYRDAtUGJmTTdzOXA2Rk51Q3NMNmFvLUVBWVBCQV9XTDRUTUtHVllVOU1JTWwwcEhKZzFKQdIBzgFBVV95cUxNbVQ2WG83R3BLZC1lVlIxSXp3VnRoa19BUk41LWt0QkNXc2tOeHZZMzZkbHZ6MjdPdHVkdEFhb3NqLWVDU0Q2bjFEdEhFOFY4UEhvSkFYVEZaOHBHTE5NV0xqZ0o0RmFfUWIxMWF0RzZpajlxYnRmTEJ5UmdkdW9WZHZKN0tWbmE1dTg1TWJvN1JFWTR0NklOWHVYRDAtUGJmTTdzOXA2Rk51Q3NMNmFvLUVBWVBCQV9XTDRUTUtHVllVOU1JTWwwcEhKZzFKQQ?oc=5",
       "date": "2026-11-27T17:37:05Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-1da2f20a2182",
-      "title": "Protagonista de GTA 6 ganha jogo gratuito; veja mais e saiba como acessar",
-      "summary": "",
-      "source": "O Tempo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTVLV2hISU1jNDU1YmdpOGt6RXU5a0JVMXlFTjFDOXk1ZXNucDZxelAybkw3UmpDcDFjN28xRVhPejlxTElGYjBjMS1pTG1QRUZaXzEtbTR0UGN2cmhZLXRQZkxyVVpibnhvVVlnaVBOT3J1cTdNWHIwQVktYlR0eVVhbktxb1pmRUZuWmhZRGxic0lwTG81TWJZT2tkVmwtWFV6S2k0SldxMi1BMTg5c2Rvd1lOeC1hVzNKakRSbDUtN0ROTl9J?oc=5",
-      "date": "2026-11-27T17:08:07Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-c6c69dbd8613",
-      "title": "Quando GTA 6 chega ao PC? Saiba previsão e motivo da demora",
-      "summary": "",
-      "source": "O Tempo",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWVlMeWdOMzhPRUtHbEx5OGV1T2NFWXdjRThuekNCQTZCVXh6NTdGRTg1WnJoaVRiblRSOV9Eb0xFcjR1d0E3VXh1NlZsd0l6LVIwVnh3T3R3dFExUHBQM0hraWxRU2ZfbjMwY3VHdUx0b2NqYk5ZdmhKUTQ3ekFhZ2FDcXJIV3AyYTQ3MXRVZEM1T2k4YVQ5Z05VaWlJaHowcnowaW5fc04tWFBBZ19CSmUxc2M?oc=5",
-      "date": "2026-11-27T16:50:00Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-40dc033e5492",
-      "title": "Jogadores encontram glitch em GTA 6 que impede progredir na campanha do game; saiba o que fazer se isso ocorrer",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVko4bDNHSkc0Q2dEUmxOMmdKelpvZ3VwRVlaSG1VdGRDSE5PUUVvSlhxNXRhU3NHUndnNHNUMlVSQlkzR1RadzhNME5hZ3JsMUdmZmVFWGhIZmVBR0V1S3JsM3d4VmhBYzR2YTREQ3JiUjk1elUyZUREN0JmNThkN3NPZnU5bEhZckNRTHhJc1ZHSng4V0huaEhNNUwwRzN3WUhiMEY2bjlSclNlZUhoN2JNYnNRSG5KRmMxZ3k5aDd1UTRiMHl0M1dwYV9IdGE2Zk1NT2FuWUV2TWgwWk0w?oc=5",
-      "date": "2026-11-27T16:30:21Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
+    {
+      "id": "yt-dHtCZ12e3O0",
+      "title": "O que o BRKsEDU está achando da GAMEPLAY do GTA 6",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "dHtCZ12e3O0",
+      "date": "2026-11-29T23:00:01Z"
+    },
     {
       "id": "yt-hsxAxRUz3o4",
       "title": "lorena pegou o cellbit fazendo sacanagem no GTA 6",
@@ -1001,13 +1008,6 @@
       "channel": "Cortes do Flow Games",
       "youtubeId": "4vqijJGFmOU",
       "date": "2026-11-26T20:00:05Z"
-    },
-    {
-      "id": "yt-vVE3nBPPfsI",
-      "title": "uma FACA AMALDIÇOADA me chamou no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "vVE3nBPPfsI",
-      "date": "2026-11-26T19:31:12Z"
     }
   ],
   "characters": [
