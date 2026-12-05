@@ -1,12 +1,30 @@
 {
-  "version": 202612050129,
-  "updatedAt": "2026-12-05T01:29:12Z",
+  "version": 202612050939,
+  "updatedAt": "2026-12-05T09:39:44Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-d5bbba157a8b",
+      "title": "Veja exemplos de como marcas aproveitaram o “hype” em torno do GTA 6",
+      "summary": "",
+      "source": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWQyZ1ZleTVDbzBYTUpDMFhZVXBMZVh0UWJsdHM4R09wUVN3X2dySDBJREQ1T2RyS3U0RFhNekJxTGUySHpEOUNlNE53WldDV0hORmxINGVXWmh4NkpjSGJuVmlmV1ZzT3pWeVhOTFd6Mk5kRFZ0aE1fZi1QcS1FUXZVb0ttVC1jWlZiaDUzWkROSVJwMVRWMzk3Mm91WDkyUjZPblBLLVd3Znlnd1FJQWJFUTU3VzB3OV9z0gHAAUFVX3lxTE5kNUNJYjVzdGExajlPNXdBTjJqYjZpOU9lRlppMHAxVFJZdlluRDhvZHVWLW16eXZpdE96V0tXS0gzRjhzT0ZZR2FWMTdodDVuZXFOWGs2ZU5jcjBqODR0U3RSMk96cVNlaGE0Q1VtUG8tR0xPd1N4Ykw5aDFkcTRNdHdxV0xZRWlFNnV1T0ZoYjJqeDBtM012WGh1XzhDcXJIUkpBc1NEYkxES3hxSEpvVVNfOEJPTWo5TXpxYUo4Rg?oc=5",
+      "date": "2026-12-05T08:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-c9df2ca93733",
+      "title": "GTA 6 no PC: projeto Darner é legalizado? Entenda riscos do download",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRnhkc0dtc2NNWFZXOWFGU0taMWJWVW0tSTVjcDBtZkR5eXZseWsxY3VTOUF3T0dkazRhSml0QlBYM0c5aHBmWEVVQkpUMFJCazlkUlhpTk9HaGxnRzRWaU85QVJVZWFSLWlmRk1Pb0thd010eWtIb1YwbG52Qld6WWJMN1dvUW85VU43NzBZYmNkR1Z4VEdYQ2pQbVhYUWp3aTJlT3NablF3aDY0UlhBRUd3UmFDbzdVMUtmOXZ30gHMAUFVX3lxTFBaanBzYlRLVVZIdkdBTTFmZ242ejlidXI3MHBneE11T0NUbFFob2ZSRXJmYWhia0FTV1NMdDE1NnRnZkVOQV90UWZKRU5WSjB6c005cHlZUElWUWhhVHVCdmlGemgxaGpITGRSOUFQMlFjd05UN2pmRXAzVlRyU2FTNHZrMGhVbV9ZZ25NNVQtYnVacm94MHJlNXNpVms4dVJjcERTbUh5a1BYWXVnMFVNUk1GZzJsUE1yWk96aW9lblBudjRUSVJoaHZGdg?oc=5",
+      "date": "2026-12-05T03:01:00Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-8cbee0a8efe8",
       "title": "GTA 6 reacende debate sobre classificação etária e segurança nos games; Afterverse explica cuidados na criação de jogos para crianças",
@@ -33,6 +51,15 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ENWN2dy1BQVB0TEEyRHRIZ240eW8wTWRHYUZUdno4VERkNEVBbDB2SHJmRk5qOFA5SzMzQjNnaGxjNU1BczdlUkk1YWJia0hrNnlqQnJxdHJzSWg5a0FBRi1hYlZnVFFJWUhLN2xCbnQ?oc=5",
       "date": "2026-12-04T20:34:00Z",
       "tag": "Gameplay"
+    },
+    {
+      "id": "n-fbb7331e9f77",
+      "title": "GTA 6: jogador faz ensaio fotográfico com Lucia e Jason",
+      "summary": "",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xS3hWQml4Ynl4bVJ0THVRSFZxeHBRNzZoc3M3RUowMlF4OWFSN0R6cnl5Rlpha2ktVEtWWDRPUldLUmZSaTdQUnAzQ1F4TFZIQjJBeE9wbjVnNmRybWpfdDJLZWYwVnVrWWE3eFdYVzd5RGF3SGdtMllB?oc=5",
+      "date": "2026-12-04T20:17:46Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-b037327a0490",
@@ -699,33 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMkQ0RENXQ1IyUjBYN0VPSHdRT0Q2aEcxdnFVUzhldWpteGh5NmN1d0MtMHRmRVd2SmluMnJxdlF4Y2xvNmZQbGctSG5nb0NYYXZrdVYzSVNfWjdxeFlaTW8ydi0yVUJpd0pFZVRTbXBCMFh4ZW95aEdnZ19JNlhtdnA1TDVOcmtJNXdUckd6dkFTa2hjMUVNUkNzYWtTMlpkeEJsUHlKbw?oc=5",
       "date": "2026-12-03T11:51:05Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-9924af0d6025",
-      "title": "Mesmo sem disco na caixa, GTA 6 já é o jogo físico mais vendido de 2026",
-      "summary": "",
-      "source": "Canaltech",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnhnYjJyNTBub2Q4U2huRVY0VldGWUY1RXpKeVY5OGRySk03UC01Y0g0QThrRDFfY0lta09ybERnRWc2NHoyUGZSeGpVU2JpZVB4Y0lRZEd4a2w3MFl2cWNzTFRaSlFhalVHWHI1M0lfUW05NF9GOS11SlVyam4wRVJueFJsb2RzVXRFVHlBQ1BpVFZNdDJIMWY2N3BDNVRRV2hBRw?oc=5",
-      "date": "2026-12-03T11:42:10Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-9d3cc2ef7cb5",
-      "title": "Rockstar Games considerou a possibilidade de incluir terceiro protagonista em GTA 6, e fãs aparentemente descobriram referências a isso",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzk4ZWNWdVpLYjVyNlZhMmlBdFRIa2NvVEprb1hJWmRqb2hRSV9PSHpYeWVRR2VxSE94NXNRNnROR2VQRFE1OWRORWVSZEVYSERBV3hkaDBEUmUySXcwdXRxbTdaZi1DM2tLRzNNX0pDakY2WklwenZheF8tVFpHM0dMRXFmUlNGNDltOENHZV9GQkNtQk9yTWJ3c0hWQUFEZlBKaEJjbWVIdHFaekRLa0o2MzB1dl9WNG9qUVZMWERYeDlzaGVkc3VpeE0wdlRfdVBmRFZYTS1IRjNsMTBZ?oc=5",
-      "date": "2026-12-03T11:37:17Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-4db71b8b088d",
-      "title": "DLC de GTA 6: todas as informações e rumores sobre possíveis expansões de história e modo para um jogador",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS3FMcHRwc3Z4bXFzMm53cG9ZdWhhT3F5b2l1QlJBRzg2dlduTWdpUVdZYmVfam1zd0QxRURkVUNlTzVaRHZSM0MzRXJRLUFwLUk1S2F4aGpTS0R2SDAyeXI3bjBQYldwSjJBZnprSGpVelI0a0JhNjB2c05faHBxMkxXWXNiUnFLSVF1RThCcVNDOF9XSkpJTWZaUXE0Yy1IYVVUVV9qWEdYT0F5M2tNLU1oN281NW1qRlF6M1FuRUpyUXBGM3J2NlZkaWdYM3RJRGtCcWNKcFpjdWptTjU4?oc=5",
-      "date": "2026-12-03T11:03:58Z",
-      "tag": "Rumor"
     }
   ],
   "videos": [
@@ -734,7 +734,7 @@
       "title": "CELLBIT JOGANDO GTA 6 NA RETA FINAL DO JOGO",
       "channel": "Cellbit Lives",
       "youtubeId": "cDtrz1BJoo4",
-      "date": "2026-12-04T20:08:29Z"
+      "date": "2026-12-05T05:55:16Z"
     },
     {
       "id": "yt-atq1UC342QM",
