@@ -1,12 +1,39 @@
 {
-  "version": 202612051833,
-  "updatedAt": "2026-12-05T18:33:58Z",
+  "version": 202612060042,
+  "updatedAt": "2026-12-06T00:42:57Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-4815401fbef3",
+      "title": "Sucesso de GTA 6 esgota estoques de PS5, e Sony aposta na venda de consoles recondicionados",
+      "summary": "",
+      "source": "O Tempo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWxwc2xJbWFCTkJSLXEyZHFlOW9NM1NMN1diMU10RTJMY1dHc21lRFhZeWRkTkU1TUNOcUFESG43d01FYmZVdXkzSUtWYUdJdVZ4czJfRm5lSzlvMHBiVjd3MUJFLXZ1eEIyQzBaUy1XbWgxcm9mZW9UNFRkdVN6aGZFdGNGZ1RHbERiUGJoX0NTb3RrUmlNOXZfM1F6eW81R2V6UFFxWnVEVEtOM051MjVzaTZoZENqazM1eGdSQnJDZnJGSm9Xa0ZoYzR2a01lX25hcUhVZVpQQ0FNMWc?oc=5",
+      "date": "2026-12-05T20:59:25Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-2b7d961618bc",
+      "title": "GTA 6 custou mais do que Vingadores: Doutor Destino e Duna 3 juntos! Essa é a quantia que o blockbuster de videogame consumiu",
+      "summary": "",
+      "source": "AdoroCinema",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LWDllYmY2M0FkMTJ4MmhVSFZYUFdRSHM0Q3NvVW1ZZFZvT29RSTh5VEJpSEdnNzFNUGk4Mi03b2VGeG9FM1NWZXhQd3h1bjROWWZXUVh2SkpBQ00zc2ktQ1A0VGZqcjhLcTVQUjN5ZWHSAXZBVV95cUxQSFFkbno1Z1NyWE9xYjZIakJkMjlOeE9zanltdUpVaWFhZGZmbm5ZdVBWT1Btc3NBcnpicGp0OWgwS1RYc0pwdElpN1ctMU9NdjJhai1xUGhBOEVjWmVrZmY4T3BOSmRISlY5czl6cDlKcGFIRUFn?oc=5",
+      "date": "2026-12-05T19:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-4f1a34d6e7e1",
+      "title": "GTA 6 no PC? Take-two deixa escapar informação de possível lançamento",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnFqYS1iLVYtZmREZEtTcEtxcnVIdmtnY0JyUEFhd2p4cUFsa2gzVFdkZjNmbTZzVmNUUUQxSWNKbkd2aW56RVlhN2h4M0d1ZHFZODVFSTNWRDNicTFWMDdaNmY1TFd3Snl4MUFNZ05iN2RGQzZCM240NFZIMlBqaVg4TlVkc0VZRnZJbWtzMWtzTEMyTldfaDdRay1NbUlMNE1yaThpUUpoYjdoOVVsamZVSHhZWmVTX0JhYg?oc=5",
+      "date": "2026-12-05T17:34:00Z",
+      "tag": "Lançamento"
+    },
     {
       "id": "n-79a04aea6a2a",
       "title": "GTA 6 provoca corrida por consoles, esgota PS5 e faz preços dispararem",
@@ -86,6 +113,15 @@
       "source": "Valor Econômico",
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNV2oycXhPNm1sZFFPSDdLQnZ0M3BhczZXRmY2UUZXa3JPV05NdG5SWEFLaGtBdS1OMHN5ZENUa1l5NGVBdHdDNGloQ0FxZl9oMmRFbVRwM0pldlQ1dnp6Tjl3anBSMXJRYVR6V2JVR1ZIa1R0c184NTZGdmluOEFCeDZmenZ4c3JCQ1ZCdTdnb3ZZZWRpUng0SDEwdzJFT1BGWWRCcU1TOWhDYmtuWXlKM0U3aVY2emNYd3VqMzBYcDhfZGdwazFPTWZqSm9oVF9nSk5SSnpINEF6QWZCb2RKaGV3LVM0aXhKT29EdGV0M3FWMk9SeHlCaWRHS1Y4Z2gxcDQyYzJNVUR2TkZlZlRFYm5FQmU0RnRjWmlIVHR4NTJrWHdhLUVobndhT2VJN0HSAb4CQVVfeXFMTzJuN3l5VDdDRUh3ejNIQzA4YkNpcVZFandsQWwyY0ZXb05zMERubVlUN0ZlamE0N2pISGM0Q0FSczBIQ2pVTURfc2F5a09ibExFeE5QeXNMM1JHbGl0QUMwWUVWU3FPWm5QMldWczN0bVhnT0J2Q0tZajhwMzZnQ04zX2dITFBwSnp4N1lYY3ExR0JLZVVzS050TDRxOVlONUg1OWRHMzd2dTB1RE53LTJYUUFIYVN2bmFaQU91S0FHcFNLVUxMN0VnemRaYVV5S3haQjByY3MtVmRnbjNOak5IbHhabW9OVml4NjIxN0ZGQlNCQnQ4V1J4M1lfTmVuZjZVV3F2NFNWU0Y1ZHAtUGtST09CeVVkcDVyd0Q2YkU5cFpqVUlCdndhWHlQOXdyZUk0eVRwdXkyWlVkWUZR?oc=5",
       "date": "2026-12-04T22:21:23Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-3bed8a85bbeb",
+      "title": "PS5, The Witcher 4 e GTA 6: as notícias de games do dia",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1VtU3VJNHhsVlViOEZKQVJTbUNvT3RYV3A1ZnV1Y2ZrdE9yVmg1OC1CTDQ1Y2pJXzdlUzFOVXNlbFVpdE1hSHRpOWx2OFZHUlZYekN2cHpvYjlQWUtXUFc3LXlWX2d2c09YdTVuR2xLOUNPQU41Z0cyekJ5NFpKaFhnb3lvdHc2cDJ3SXVWOGNyRnE3aTh3R2lRcEl1eUFFY0M0dGpfVE9oQXVGWENER1QydHBBU2VndHo0cG9QV2hRMVFob2Rnbw?oc=5",
+      "date": "2026-12-04T22:18:35Z",
       "tag": "Notícia"
     },
     {
@@ -690,45 +726,16 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcTFhWXpoWG1tcXhYYUxPZlJ1TnZIRnZaMXJyUVRoZWR1cGhzSGpIazRKSUIyUTVjeXZscW8zN0VpSHhSZmJTWmdBTTNzTnVQbnZCZDNYZFFXMldGYjFpdEpNZ1MzeUZsNzN5bVczOXVlQ2NiRFRkZ0s3TUZBZFZkY1hqZ1RaY2lkcENMRUk2U0lBcHRtOWpEaERBeW5WZ2dTSURxazlHdTN6TmJaUmh1NUhEa0d1QdIBtgFBVV95cUxPcTFhWXpoWG1tcXhYYUxPZlJ1TnZIRnZaMXJyUVRoZWR1cGhzSGpIazRKSUIyUTVjeXZscW8zN0VpSHhSZmJTWmdBTTNzTnVQbnZCZDNYZFFXMldGYjFpdEpNZ1MzeUZsNzN5bVczOXVlQ2NiRFRkZ0s3TUZBZFZkY1hqZ1RaY2lkcENMRUk2U0lBcHRtOWpEaERBeW5WZ2dTSURxazlHdTN6TmJaUmh1NUhEa0d1QQ?oc=5",
       "date": "2026-12-03T15:26:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-91f835424f0b",
-      "title": "GTA VI: onde encontrar a baleia encalhada e conseguir o loot escondido",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT29GOGJwN2R2SEtwekdnX1BxQlpmZ3dDVzBtMkZqaFM4Y2JCTUlCakFlMG92eUZ0MFRnSms3VVJYei1Cam1qYjVndGdUM1ZZVDJHZ1o2LXNHeUYtSlpoaDNqT1Z5R1pZdFVJWHFTLU50Y21zYy1OZ19tcG1PS2hqVA?oc=5",
-      "date": "2026-12-03T15:17:47Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-230b1487c262",
-      "title": "GTA VI: 4 mistérios que estão intrigando a comunidade; saiba onde encontrá-los",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0I1azUwVFZzRzFQS1ZzQkF6Tlc5VGE4Q2t3N25iRWxkeUdhUEhyLTFzYlJTYTA5UDB3T3NIRVowN2JJQWsyQ0xSUFhFZ3djTVRIal83OUNNbGJ4Nk9mNDNOb2M3RjlEZFFldW1ETlRyQXJVdWg4azI5ZlprbFNZb1dn?oc=5",
-      "date": "2026-12-03T15:08:10Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-c34102dc6136",
-      "title": "GTA VI: Árvore do Amor pode fortalecer o relacionamento de Jason e Lucia",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05UnM5Rl9xQ3BvNF92X29MSUFuazNoc2VITHBhT3E1SU1ybXlobTVnS0dzX3EyOE1jU09mcXNEZjFOMlg3VE9kQzlsa0syVjdTX08yR3M3eGlyM0RMTlAyY1NLNzVUYlcteFJ3ZE4xTTM1NFJXLTNpZ0tB?oc=5",
-      "date": "2026-12-03T14:49:01Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-50c5ecb129dd",
-      "title": "GTA VI: onde encontrar a McLaren Senna de $2 milhões em Ocean Beach",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80T3d2WmJFdU5YSmJrc2l4Ry1rTFd0YmZEd0JLNVNjWXQyV0FiSEVTMldPbWIzYV9RNEYxMzBWN091MUR4Wld3enE2eE5lWW1UbC02WGJBQktCbDNPNXJ2M2JibTMydGhUU0tmSHJkdVY5dFZoZXNyeQ?oc=5",
-      "date": "2026-12-03T14:38:58Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
+    {
+      "id": "yt-R3zyHnLbtzc",
+      "title": "CELLBIT FINALIZANDO GTA 6 (provavelmente)",
+      "channel": "Cellbit Lives",
+      "youtubeId": "R3zyHnLbtzc",
+      "date": "2026-12-05T20:37:20Z"
+    },
     {
       "id": "yt-HIRdcSppKJ8",
       "title": "O argumento MAIS BURRO que a INTERNET INVENTOU sobre a ROCKSTAR e o GTA 6! #FGN",
@@ -1001,13 +1008,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "KTT3JsdBnnU",
       "date": "2026-11-29T18:00:27Z"
-    },
-    {
-      "id": "yt-p8gVC3Jrdtg",
-      "title": "EU FUI CLONADO no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "p8gVC3Jrdtg",
-      "date": "2026-11-29T15:00:25Z"
     }
   ],
   "characters": [
