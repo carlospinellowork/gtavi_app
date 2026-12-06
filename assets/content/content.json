@@ -1,12 +1,39 @@
 {
-  "version": 202612060827,
-  "updatedAt": "2026-12-06T08:27:06Z",
+  "version": 202612061722,
+  "updatedAt": "2026-12-06T17:22:45Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-530d05e85f00",
+      "title": "GTA 6: quanto a Rockstar gastou para licenciar mais de 800 músicas?",
+      "summary": "",
+      "source": "Fast Company Brasil",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaURYcU9aNklTQmNpbmhSUk1tRFZPRHQxSmJnYjdjdV9odGlndEMwQ0pFamNQU29zaVprbGdxaGZycmgybWcxTXA3UnRRUzlFY05PNmtSREVMejM2QTE5eFhOOHRWM1k1XzcweVN5eDBwWnIzZTB4eW1DU0RjeGlKdVdxZHhUX1Exd25tdGFndUs?oc=5",
+      "date": "2026-12-06T11:02:37Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-87922c2df224",
+      "title": "PlayStation gastou uma fortuna em GTA 6, mas, segundo este especialista, isso não mudou nada na sua guerra contra o Xbox",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTXBlTzJ5YW92TGdpSGRYZWkxaXdvSnI3ZDZxQmllX0FxMnp5UGZtMktqaVViSTNfOTNSaEdleHMwa1UxUklYb2l3YkUwZER3bFVRTldUUC04SnZEMHE4T3FlNE8xc2tZTGJTeVVjNDFlQjJxSzV0U0hjOWZkQ2lza1pkSDFWWmVadjJpY3VtRTgyaE1ZeU5hc0JvU1E3UnYwMFlMeUJmVWc2N3YwX3pfeUVyaVlJSHNQQ1g2WHpsWXFfTWQxZ2ZzMm9XVjFVNGc1U2ZuTFJxRHVOQ2ZTeFNF?oc=5",
+      "date": "2026-12-06T09:02:34Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-545d39ed2551",
+      "title": "De Curitiba para Vice City: brasileiro emplaca música no GTA 6 e leva a capoeira para o universo do jogo",
+      "summary": "",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbjJvOGw0eFR5RFpyckdGLUJ3YVZ5YW05YmxRVjdlbWhUMEg4aW5TZUFjNDJfc1dvM2N3UUl5dDR2UkxQOUZ3NS1XSEpCNUVtYzZBb19qNVdxVDktZXp4MUw1eWpyUjdZMTI0OURkRWpjdVNkVHJhUTFCYzVDQjlSSUFwbkZVOTJLT0RqMFpHZ2E1cVpaa3kyclBNd1ZLZF9hbmFQMkFwbWJtRTVrY1YyRnpjbFVmZjdaSE5MVS1ySFdWYmNxclpQdnE2ejloWjY4Nnk3U0xpTVdYZFhCWngtT1IzQ0lOZHBWdXV2cVk0Z0fSAf8BQVVfeXFMTlhzc1hWeGRhODEyYjkzUllZZmtONXduM25lVzBUbk5LWG5GN21LSGpxb3ljdVRCM0pxdW9fN21XSThvWHhnV19VaHZEMG55Rjd1WUJFWHBGVlZBQW1KNDlxWVZ5cmJPZHdVMHRRR3VmNjAwR2VCQThQSElJeV8tRzJDUWluY2RwQmZRaFNubU42LVpnb1F0UWtjSEFRS0pZbnFPYVFBOWNVdlFORDhlbGJPUHd1YnFkMG9zd2c4MXNlV3lsMmNhZ25YS29JWTlkNzRyZXpvalplNFVHUi1YNVJZeDZoQmhkdzRDbEthMjI2eW5ETllQMzV0bVNSX1NB?oc=5",
+      "date": "2026-12-06T09:00:00Z",
+      "tag": "Gameplay"
+    },
     {
       "id": "n-4815401fbef3",
       "title": "Sucesso de GTA 6 esgota estoques de PS5, e Sony aposta na venda de consoles recondicionados",
@@ -42,6 +69,15 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNek0yckpNdUdYM1hHdFQ2MWxVekNHRzl6UHZSV1RjbTNneXU3UmRReUNYcnRSQm1NWVBBNE9lcjNpendIY0FpeDJZVGZVUnFVLTViaDRILWlfQjJUMnM3Wm5BeEFXSG1sYjhQSFpEWW5oX2RKaW1waGpZRFNBVmYyeVhZdGx3ODJ3MHVyVEJrTXVnVEtqSHBMcU93WEVLT0k?oc=5",
       "date": "2026-12-05T17:13:59Z",
       "tag": "Preço"
+    },
+    {
+      "id": "n-6ee8f65c24f4",
+      "title": "GTA 6: jogador realiza prova de “Iroman” com Jason",
+      "summary": "",
+      "source": "Flow Games",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvZzY2WWNFUHYyaXNNbDdHYV9vX3h6RjNnYzFYcVhjd0tZYjN0Mi1IeGZMWHVnZkE2OU1OZUMwRXkzeGFlc29PWEJKMkkyVlVZMy1XSWprVW52T2hZNkhGcFJRSlpReVJrUWptM2taVW1Dam9UR1NDag?oc=5",
+      "date": "2026-12-05T15:00:56Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-67ad8dbe7d49",
@@ -188,6 +224,15 @@
       "tag": "Gameplay"
     },
     {
+      "id": "n-1ca8be3af0fb",
+      "title": "GTA 6: Rockstar tomou cuidado para não deixar o jogo tedioso",
+      "summary": "",
+      "source": "Flow Games",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OMjJtazV5Y0R6Y2ZEY25faHgxTHR6VmNTYWhjaS1ISmxfX0tYcUJPdGVETDA4Z3JVRHVKZWJBc3JBcWd4OFRGZXB6MXVzaVJIcld1RWprNHZZXzNGRjQtM3lucE1LLUxaYmJPQWJrNzJ2UWM?oc=5",
+      "date": "2026-12-04T19:26:06Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-3f67d0c79335",
       "title": "Artistas famosos que estão no elenco de GTA 6",
       "summary": "",
@@ -305,6 +350,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-5211410ae176",
+      "title": "The Game Awards terá show exclusivo da trilha de GTA VI",
+      "summary": "",
+      "source": "MeuPlayStation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTWEtdndvRDVEZmduU1NobVluMFYtYTFucWpuMURwdnZhZ1pPZkJPVjRGcXBmZTV0NTlMSW16WVVDZmdyc2lxVDFlbFRTQkdSR3F1QVJaVzlycEpveHpSZXNyYjlSczBiVnRUblVIMjZRdFg2d25JRHJxNUVieWdoM1hZZTRRSGNSbTR3OWJWbw?oc=5",
+      "date": "2026-12-04T15:38:33Z",
+      "tag": "Gameplay"
+    },
+    {
       "id": "n-d774b367bb5e",
       "title": "GTA VI já está disponível para PC? Veja cuidados para não cair em golpes",
       "summary": "",
@@ -357,6 +411,15 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFJWaDV6ZFRqZDRRcGw3bjRWcWt1YUtXblA4YUtjSHllNEFVNC1zSWppM2ZyX0U3dzdrZ282WUpIVjY1djZ2cVcwaUlDNnRYZkZqTlg0QXU2RmxQcXMyNm5KR2pRZDF4TzNKRm1lRHBHdlZTU0hqYkZjSkVad2tjNkFqM0x0NzZaZ3VDbmVUVU5reHFiSFI4WTJZMGJGRHhRdnE3ZlhKQkVfVlc4U2s5RnJ2YmlqNzdUek5z?oc=5",
       "date": "2026-12-04T14:23:00Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-c916c5e6712a",
+      "title": "GTA VI: os contratos por trás do maior lançamento do ano",
+      "summary": "",
+      "source": "GameBlast",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT2VZQkdFQWJpV01GUGdpQW10YmtHSThybzZkbEZuUDZ4UWxpZnJvODVibmVxMTRSdVZNS0lncHZ2dXBic1BnZlJRanBsVWZDWmpBTUlLYldHNVFFZ3hyZGpnbVJrXzdKWVpzWjBqd21fWmVDNlZUc2xQcTlkbnRvU1c2a21nZw?oc=5",
+      "date": "2026-12-04T14:02:36Z",
+      "tag": "Lançamento"
     },
     {
       "id": "n-0f2cf58fa8cb",
@@ -566,6 +629,15 @@
       "tag": "Lançamento"
     },
     {
+      "id": "n-3c6a759445f1",
+      "title": "Rockstar entrega material inédito de\n'GTA VI' à Biblioteca Nacional da França",
+      "summary": "",
+      "source": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVENRYUJjWGQwS294cmdobXpQVFBnREtSNGxETFgwbElETmdQVVp0YmV4R2N3TDZrR0haU3dqMS1lS2JGNmxZem1WWURlWmc4eHBBVFRKM1RJQzd6a3hBaEF3YzEtWXYxcTBybVJGZnN6Q25ISDgxNkNlVXpsVTZfNUtEUHFrckZxNjNHc0gxNjUyU0U4VV93N1FTdTNmSEl4eDBEOXB3WF9KNjhGODk2MEwwb25Ed2VpakJlVk9rTWhmUUR2d0VRUUxnVHo4UdIB3AFBVV95cUxNeUdGWEp3aHZXeHYzZFNya1A5aUlWOUZXYUo4M1R1UWVXRjJsSGRhOTV5WG9nR1Vad2UzT0NxcW1sVkNrVTlvX00zZG9mWF9vVlh4UHZiQW9TbllfYmpsU1NkWDhjZm9CTUxHQmljSFpzWE1LT1RPUVdXOWxVOWF0M3lDOWFtY2xHWDVJQ20xTWRpblVWYzF5R1o1anlXYkdMRjBsXzNPOEFvNlhyQk4tdlFWQXJPZjcwZk1YbmMzaHpCNlhnZ0U1dVh1ZDFObUZsZVF1dHBwQWxLYTk0?oc=5",
+      "date": "2026-12-03T20:29:10Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-44c7a58821fe",
       "title": "‘GTA 6’: Quanto a Rockstar gastou para licenciar mais de 800 músicas para a trilha sonora?",
       "summary": "",
@@ -654,78 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVUtFVGhyWjl2bUNwZlVuYi04dC1hRmRha05aS01BRE11YnJiU1p6VURVdEZSbEVpQkU2elJxNURRaWdKZnFyWnNxZVNLczZqRjJRVmlGcG1JVVpZcXEwZWhTY1FHcm5ydXhUWXdqam0zdXBidlQ2R05ZUXEtaENkc2JIdnRuNXVTeHh6eW5ScVc0S3BKVGN5X25DYm9qaUFKdHl4OG12c1FZMW0yelA5NnVIYUllZzhZQ3ZqbmFkcjhoQXo0eEEyUURfZ25kM3UxQjFTN0VYNA?oc=5",
       "date": "2026-12-03T17:59:05Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-d815c5cf83e2",
-      "title": "GTA 6 impressiona com quantidade e complexidade de seus NPCs –...",
-      "summary": "",
-      "source": "Combo Infinito",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGJmT3lwQ1U1aDJlUVhUOVQwd19pbEdCcTVNem0zTW5TRG1ZYi00d0phRk9KeDI3cVNwY29PdW9zX25fV01aOFdWZHBPVVNwdTdEc2cxXzNxeEpnZlZDYzdsVUZvYjI1dGZjekpBUGdEbnJpSnhJbU5LLXpyLUp0VGxKTQ?oc=5",
-      "date": "2026-12-03T17:54:20Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-d6f8e6e6576a",
-      "title": "GTA 6 tem mais de 33 mil NPCs e mil edifícios acessíveis",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWpjRms1VGN3OHVaVjZ3Q29pS1pGUFIwSkdubklJSGxSVnhvZnNVY2dGelhLV3JsdHdJenVybVpPTXRXZ3ZFVUpodGNQTXJYRkwzaTR1UGdsUFN1VEgyR3p2a3FvdWI0cGJ2Y25PaDZpbWVsd2M3SkJtU1ZEMEdkNEhlVUdEQ0taNHJfVVd6dFQwekRwQURKb19JLVV4cXgybEhlTHk0U2hrdTM0dUw3R0hfS0FvNFh6NThSRlRHa0FfZmJXTFN2VUNRMm9jSWlLaVREVTlNVVk?oc=5",
-      "date": "2026-12-03T17:44:22Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-5834f577da09",
-      "title": "GTA 6 tem mais de 33 mil NPCs únicos e mil edifícios acessíveis, revela produtor",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ2I4NG5Jbm91eGtPcXRQTlMxZXE0ZVZqLUlvWno1QzFnMGkwcHcyTU1oVnZLdlJITUJzdUZDYmVCYU5qMkprcW8tdUxfT3FsOU9Ra3JxUWxxcHRIQXR3cjJtXzB4RzBEeF93a2p2Tkx4NThhc3lCaUNneVp4R3BFaFFzZzF2Zl9Lc0ZKaGhRUDJDT0VtZDMyVmNWMjZYOWNsOEppUzg4LWhkRUdIY0UxYzFjYXpKMWlaTk9mSll5NnFwbHJrdjFQR0JSWlNSUdIB0wFBVV95cUxQam05MEs2WjF5aU8wU1ViYnl1YlRIYUgwbXZNVHZXaHpfUFVJQzhqckdPdHdjVnZ5aXNoUTZhNXFvcjJxS1hSeG5WbXlmVUhZVUw4dE1mcFd2SE1rcjAwLWotMTFjU3duU3JNOUJ0bjd3U3VOSktKQWMyZ0NFZUlLUnNfRFVrNHNhQVVBSnNodG1jYlVYTnZLUUk3a0VpempJc2RiaFhHUWE2SDlKdlZlSzFsNDNvakJCdHhmcks2U0dnejIyOThIWm0ySGRKYmpVOTJj?oc=5",
-      "date": "2026-12-03T17:30:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-a66f601a6a76",
-      "title": "Mesmo sem disco na caixa, GTA 6 já é o jogo físico mais vendido dos EUA em 2026",
-      "summary": "",
-      "source": "Arkade",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjY0Y0cyLTNyeXk4NGRzdUwwVm9MR2hvNndHZVNjdUFLRVM4ZDBxcnZHNkpxd0RhWHRYQktydUNNeWNsSTR4S2JoemxQdDMyMmVkNzlOTXZXZlRZMDMyQ29LaEJMYzNVTUxDeTdJSjVvUWxBRHk5MFRKQXhZZW9FNVFjUERzWXpwNUZzWEZkbGdVWElQcm5McGJqOHR4bF9tQUpZ?oc=5",
-      "date": "2026-12-03T17:30:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-98c14e5e4789",
-      "title": "Rockstar intensifica ação contra versões de GTA 6 para PC: Take-Two força a remoção de 7.900 repositórios do GitHub",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWmRoY05JYzh2aTI1Z1plVTdTU1NTekdXRGc0MTlQNmxtYnl2d3haYm1CVXJIY3Y1bmYxMmtkbmJkOHRKV2JxNktpdS1YLThpVlZSay1lTHk0NjZDaW53dTNFNTlnajluVXM1TGtCRTZhSlJzNkRnVE9XbHZQeHNoaWUwQ0JFNlc2UHFZSGcwaWctR2Etd0NGdi1DbXV5bF9Sekpzcmo5ck1kdEV2OFZYSjFpWUZKYW1CQlVwUGgxbEVZdl9ETDBNeUd6QWxROG5qTzM4cjdBWXhOMWhBUjlR?oc=5",
-      "date": "2026-12-03T17:22:24Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-babaf4ff2a39",
-      "title": "Arquivos de 'GTA 6' serão preservados pela Biblioteca Nacional da França",
-      "summary": "",
-      "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSlFLZ0lwWjZFc3lEZTh2bEFQODhYQUdENTJ1bHNsNHZRUThtczU4WmdXQjJiZ2c2Y1hJRjYxTnRTdFE5MmF3TnVsS0FoNDVrZUl0YkxMM0Z0Mk5Oc1A3VEZtbmtyZl9JMFNnTzUyT0YxcGZiTVJiVnBGV0R1cEJCaHhCdkhQV3hmemtpbXVVSWE5YkpFb3VPelhEaTU5YVBQQ2RVRXcyLWNKMy1UQUJoZWZZR2kwOHpCOGVmNXcwbkxSUQ?oc=5",
-      "date": "2026-12-03T17:15:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-1eeb11fa9456",
-      "title": "GTA 6 já vendeu mais de US$ 5 bilhões, aponta analista",
-      "summary": "",
-      "source": "TVBV ONLINE",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1dCeDFvOE04YUlvMHJ0M3lxY1FNYmlaNTBJOC0wX0kxaFJUWTA1a0c2N2hWb0VFcEdUa3VtWl9KLVNoUmNFQ21EVkhRM0hlOUgyRC00aUR6YkV3OGZqRWctR2xGZVB2ME5CNDlZTmNreVRkbkRENG1DcWJkcTVCWDQwRQ?oc=5",
-      "date": "2026-12-03T16:48:33Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-050b4eab2ced",
-      "title": "O fenômeno ‘GTA VI’: faturamento recorde e 1ª trilha de games no Top 1 na Billboard",
-      "summary": "",
-      "source": "Music Non Stop",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDRLSXhRSzNLMDBLcXFoRkRodXBpQjhHQzBVNjc1bkZ5UFFpakROYzgwRG9XOEtyZTJTOWFtZ3BZQWtReXlfQ1g2Ukdzcm5KZUJnRkN6R0pBVFpaQU1kOVo0MWNjNzBOdUdfRzJkbC13N3JKS09qalphdmFDT3ZvQm12STJtNS0zTTNjNlM4bEYyd1ZKMWszR3p0Y1ZjNV9JMWJuczdtSlluMGJKYzlXM21wVdIBuAFBVV95cUxQVDBDc3JpQU5nbUQ5R0dEZjVyNHNXeWtQUlo4WnNxZ19GM05hQjRPUE5YX3AzQXdLcWVib19rNW1nT1ltSXctWjZaQ1pXRTBhLUx0cXVnaUVSd1BFYWRKUVB1RjV0WGVxcFlzbWl6bVlxcjIzVXBqZGFXUlFRSjdYZUwyRGhhZ2ZGOWxqRjlRZFEzNVFYYnRPOUE0U2hzeUdnb0x3NWh1b3A2NDF6bzktVkN3b204a2Zf?oc=5",
-      "date": "2026-12-03T15:48:55Z",
-      "tag": "Gameplay"
     }
   ],
   "videos": [
