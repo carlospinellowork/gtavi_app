@@ -1,6 +1,6 @@
 {
-  "version": 202612060042,
-  "updatedAt": "2026-12-06T00:42:57Z",
+  "version": 202612060827,
+  "updatedAt": "2026-12-06T08:27:06Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -59,6 +59,15 @@
       "source": "IGN Brasil",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVzJvazNGWnZkeG9rSHVIUmxsWV9mWjlQVE5sR0w3aFkwTHgzbFV1LW9pN3N3X3JRbDNsOWFoekpiNUh4ZlVKQ09WTnpSSHlVSnlTallLZWQtTTR0NDRYVWtMLWlzMlJWaHBKX0hkYjBZMU1fUUoyXzdZZUxtek10amtrY3h4ZS1xWU8tUDZvVXhBdnRZM0dIWWtMUi1pRG9mUjB0UGFZdjBpdk9IVkVHVEJJVjF1SVZ4Tlpqc21YU044N3RLSFBCSzlB?oc=5",
       "date": "2026-12-05T13:02:33Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-f5906b186fd2",
+      "title": "GTA VI: os sabores reais de uma Flórida imaginária",
+      "summary": "",
+      "source": "spriomais",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdFAzYldWTmZMY2hPWXdicWFudHJoT0FvbjdtZDJZeTB6NFQzUUdmeVA3NVZCZDBiS215emJuazZPRXdlR3BjMnhpVXhnVVNodDVyV0hrajdIcV9nX1Qyd2dCTENtdlBWRjRZRlN6bTQyZVVuVWY0NXVDYVZRVmhwbjFQeS04c3ozMFJYX3hUdw?oc=5",
+      "date": "2026-12-05T13:00:00Z",
       "tag": "Notícia"
     },
     {
@@ -122,6 +131,15 @@
       "source": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1VtU3VJNHhsVlViOEZKQVJTbUNvT3RYV3A1ZnV1Y2ZrdE9yVmg1OC1CTDQ1Y2pJXzdlUzFOVXNlbFVpdE1hSHRpOWx2OFZHUlZYekN2cHpvYjlQWUtXUFc3LXlWX2d2c09YdTVuR2xLOUNPQU41Z0cyekJ5NFpKaFhnb3lvdHc2cDJ3SXVWOGNyRnE3aTh3R2lRcEl1eUFFY0M0dGpfVE9oQXVGWENER1QydHBBU2VndHo0cG9QV2hRMVFob2Rnbw?oc=5",
       "date": "2026-12-04T22:18:35Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-299e8e46719a",
+      "title": "NerdPlayer GTA 6 - É TUDO ISSO SIM!!!",
+      "summary": "",
+      "source": "Jovem Nerd",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRjdOMW9yS3hkNUlQcUZTaUFPSGJPSXJORUdlYmZhUFI2Tk54Q1R1bFhvT2tRVkNSZ2RqSjBGY25BelhCR1FyMGRFN3lQU3c5UFVtcW1sUXZzNE1VUkZ1c0pSZC1KODZPNGJfX3BpQ3pYMTJqZnMyVkU0UXh1TUNEcQ?oc=5",
+      "date": "2026-12-04T20:58:00Z",
       "tag": "Notícia"
     },
     {
@@ -708,24 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDRLSXhRSzNLMDBLcXFoRkRodXBpQjhHQzBVNjc1bkZ5UFFpakROYzgwRG9XOEtyZTJTOWFtZ3BZQWtReXlfQ1g2Ukdzcm5KZUJnRkN6R0pBVFpaQU1kOVo0MWNjNzBOdUdfRzJkbC13N3JKS09qalphdmFDT3ZvQm12STJtNS0zTTNjNlM4bEYyd1ZKMWszR3p0Y1ZjNV9JMWJuczdtSlluMGJKYzlXM21wVdIBuAFBVV95cUxQVDBDc3JpQU5nbUQ5R0dEZjVyNHNXeWtQUlo4WnNxZ19GM05hQjRPUE5YX3AzQXdLcWVib19rNW1nT1ltSXctWjZaQ1pXRTBhLUx0cXVnaUVSd1BFYWRKUVB1RjV0WGVxcFlzbWl6bVlxcjIzVXBqZGFXUlFRSjdYZUwyRGhhZ2ZGOWxqRjlRZFEzNVFYYnRPOUE0U2hzeUdnb0x3NWh1b3A2NDF6bzktVkN3b204a2Zf?oc=5",
       "date": "2026-12-03T15:48:55Z",
       "tag": "Gameplay"
-    },
-    {
-      "id": "n-2c7164fea214",
-      "title": "GTA 6: GitHub remove mais de 7 mil projetos que tentavam levar o jogo ao PC",
-      "summary": "",
-      "source": "Mix FM",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxbGl4MDFJVUlzN0NXeUpBdVNPR3ZKcklyUTMxV255c3l0STNlUnZzSGRVRkhpVWxXWHRUVk5xX2RRc18zSkw5U01CN2w3QVlta0g2d0ZnVi1PeDl0R0xKd3lpcjNKS285NEE?oc=5",
-      "date": "2026-12-03T15:30:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-3c6a759445f1",
-      "title": "Rockstar entrega material inédito de GTA VI à Biblioteca Nacional da França",
-      "summary": "",
-      "source": "Folha PE",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcTFhWXpoWG1tcXhYYUxPZlJ1TnZIRnZaMXJyUVRoZWR1cGhzSGpIazRKSUIyUTVjeXZscW8zN0VpSHhSZmJTWmdBTTNzTnVQbnZCZDNYZFFXMldGYjFpdEpNZ1MzeUZsNzN5bVczOXVlQ2NiRFRkZ0s3TUZBZFZkY1hqZ1RaY2lkcENMRUk2U0lBcHRtOWpEaERBeW5WZ2dTSURxazlHdTN6TmJaUmh1NUhEa0d1QdIBtgFBVV95cUxPcTFhWXpoWG1tcXhYYUxPZlJ1TnZIRnZaMXJyUVRoZWR1cGhzSGpIazRKSUIyUTVjeXZscW8zN0VpSHhSZmJTWmdBTTNzTnVQbnZCZDNYZFFXMldGYjFpdEpNZ1MzeUZsNzN5bVczOXVlQ2NiRFRkZ0s3TUZBZFZkY1hqZ1RaY2lkcENMRUk2U0lBcHRtOWpEaERBeW5WZ2dTSURxazlHdTN6TmJaUmh1NUhEa0d1QQ?oc=5",
-      "date": "2026-12-03T15:26:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
@@ -734,7 +734,7 @@
       "title": "CELLBIT FINALIZANDO GTA 6 (provavelmente)",
       "channel": "Cellbit Lives",
       "youtubeId": "R3zyHnLbtzc",
-      "date": "2026-12-05T20:37:20Z"
+      "date": "2026-12-06T08:25:54Z"
     },
     {
       "id": "yt-HIRdcSppKJ8",
