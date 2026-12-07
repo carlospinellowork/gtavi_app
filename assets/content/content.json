@@ -1,12 +1,39 @@
 {
-  "version": 202612062330,
-  "updatedAt": "2026-12-06T23:30:11Z",
+  "version": 202612070540,
+  "updatedAt": "2026-12-07T05:40:23Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-316260e96d4a",
+      "title": "GTA VI é um jogo de afeto",
+      "summary": "",
+      "source": "Update or Die!",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YOTJrUWF6RDFaUHpLaUF6S2l2UDZoVXVLcUJjOG9lNjNkRkJKS0dlOEJ3MUpoQzlYQVhmSWVYOC1jd21ucV9XRFBGMnpoSWlGNUxRVTN5MXQzSmUzbk5ybUNpSHg2SWdyTzVkOXFB?oc=5",
+      "date": "2026-12-07T04:50:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-929806276790",
+      "title": "GTA 6 com neve? Vídeos mostram como seria Vice City durante nevasca",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzJfMUV6dTBrd0tZV19PUGloZWdFcE8yU0xlaUZsY1E0ZlktNFFfSFhKRDlpQTlRNTE2UlpBUnB0aTdMSTBlQW12aHZzdzZ0R1g3cG5mS2ZnYVFwVEhucW1QODlGUzhIZVRlTDdyUGxKbS1VS0FndTQxd1VhOUo5bTM4U3BZLUNjNW9rejlPeTYtS0VOSlE1dEdYY0FPcmdaNDlLSEppWGVNQWJ6cjN5elBlVnMyZWpPS1E?oc=5",
+      "date": "2026-12-06T22:08:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-db478deb7f77",
+      "title": "Chegada de Emily Kinney a GTA 6 acende sinal de Hollywood na nova era da Rockstar",
+      "summary": "",
+      "source": "radiogeekbr.com.br",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56azlGSTUwR0FLV1pOX1hlWU1LS1FyVHFjaHQtd1M1V1lpSHFScGRXaUdMdXQ4M0VXb3BFaFk1Nk1Ya2xfMEJQSDdTRUw5c3JqRVNoM3pfLWo3Um41ZEs0SkpGeHdsak5fSDZvZy1Hc1k5WFk?oc=5",
+      "date": "2026-12-06T18:58:44Z",
+      "tag": "Lançamento"
+    },
     {
       "id": "n-4c01bdd10f77",
       "title": "GTA 6 no PC é confirmado pela Take-Two em ação antipirataria",
@@ -170,15 +197,6 @@
       "tag": "Notícia"
     },
     {
-      "id": "n-d5bbba157a8b",
-      "title": "Veja exemplos de como marcas aproveitaram o “hype” em torno do GTA 6",
-      "summary": "",
-      "source": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWQyZ1ZleTVDbzBYTUpDMFhZVXBMZVh0UWJsdHM4R09wUVN3X2dySDBJREQ1T2RyS3U0RFhNekJxTGUySHpEOUNlNE53WldDV0hORmxINGVXWmh4NkpjSGJuVmlmV1ZzT3pWeVhOTFd6Mk5kRFZ0aE1fZi1QcS1FUXZVb0ttVC1jWlZiaDUzWkROSVJwMVRWMzk3Mm91WDkyUjZPblBLLVd3Znlnd1FJQWJFUTU3VzB3OV9z0gHAAUFVX3lxTE5kNUNJYjVzdGExajlPNXdBTjJqYjZpOU9lRlppMHAxVFJZdlluRDhvZHVWLW16eXZpdE96V0tXS0gzRjhzT0ZZR2FWMTdodDVuZXFOWGs2ZU5jcjBqODR0U3RSMk96cVNlaGE0Q1VtUG8tR0xPd1N4Ykw5aDFkcTRNdHdxV0xZRWlFNnV1T0ZoYjJqeDBtM012WGh1XzhDcXJIUkpBc1NEYkxES3hxSEpvVVNfOEJPTWo5TXpxYUo4Rg?oc=5",
-      "date": "2026-12-05T08:00:00Z",
-      "tag": "Notícia"
-    },
-    {
       "id": "n-c9df2ca93733",
       "title": "GTA 6 no PC: projeto Darner é legalizado? Entenda riscos do download",
       "summary": "",
@@ -320,6 +338,15 @@
       "source": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HRDcwYjZFQ3BNN3AxRU13YzJic0ZOWm9sX3RhaDgtRk5oMVlpaVNMbE5vVk9NdXFtaGhHWUJXQkJyVFdVMEprUDFGTlpvZldXNmZzcS1KamE4MkRXNEVzeEl6aTU0LUFqWkJMSHF6TWpvYkgt0gF6QVVfeXFMUEZpYlJvRjk0S2MwV3B3elZod1N4SXJKSXVkRkhDWE43SlRIT3VaU0QyZDI3M2JIRExFMXRhbW9WXzQ0WW5ZTDBzalVXTHgxY2JnakJnREdvRG1UWmVEdk9jdWI3NVRmSm9qd25qb00ySV9scHJ4VVpvM3c?oc=5",
       "date": "2026-12-04T19:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-d5bbba157a8b",
+      "title": "Veja exemplos de como marcas aproveitaram o “hype” em torno do GTA 6",
+      "summary": "",
+      "source": "InfoMoney",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSWQyZ1ZleTVDbzBYTUpDMFhZVXBMZVh0UWJsdHM4R09wUVN3X2dySDBJREQ1T2RyS3U0RFhNekJxTGUySHpEOUNlNE53WldDV0hORmxINGVXWmh4NkpjSGJuVmlmV1ZzT3pWeVhOTFd6Mk5kRFZ0aE1fZi1QcS1FUXZVb0ttVC1jWlZiaDUzWkROSVJwMVRWMzk3Mm91WDkyUjZPblBLLVd3Znlnd1FJQWJFUTU3VzB3OV9z0gHAAUFVX3lxTE5kNUNJYjVzdGExajlPNXdBTjJqYjZpOU9lRlppMHAxVFJZdlluRDhvZHVWLW16eXZpdE96V0tXS0gzRjhzT0ZZR2FWMTdodDVuZXFOWGs2ZU5jcjBqODR0U3RSMk96cVNlaGE0Q1VtUG8tR0xPd1N4Ykw5aDFkcTRNdHdxV0xZRWlFNnV1T0ZoYjJqeDBtM012WGh1XzhDcXJIUkpBc1NEYkxES3hxSEpvVVNfOEJPTWo5TXpxYUo4Rg?oc=5",
+      "date": "2026-12-04T18:58:31Z",
       "tag": "Notícia"
     },
     {
@@ -699,33 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLUpHSVZaUHZicmdEVmJfSWdwWUVPMUxhaFVXWl84OTRRVnZEVWhncFV3LWNrdU5SNG5NZ3dwUFM5R2RyZVYwTnJ6OGh5Wld2ZHZWNTFrSHBRaWd1RzVOOXh3ZHd4eUtuU21EY3NWOFpUbWgzYVlXby1wWl9YV0sxaEFZZkdaTS1tWnVpZU84b1ZLRmVSSFZCZFp2bWV2YlFyczBRUk44cl9UUmVDZWo5cUpjUG0yM3hPMFdzbWdPdXI2MkE?oc=5",
       "date": "2026-12-03T20:27:15Z",
       "tag": "Gameplay"
-    },
-    {
-      "id": "n-2442ee5cabcf",
-      "title": "GTA 6: Como fazer a bateria do seu DualSense durar mais",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaDVxa3JSZ1pJRE5ZVFJIaGJNQjJlRkZIV2dieGNnTUhrNEh1VmM4NUJ2Smhjc19DWWF3aDV3RFBnZ1M0aFhicWQ4cDBqRXJkY0tqQU1PaEVxSERRcG83cXBJQlFUMFVuVmFNY2R0ak9sX0ZDakJoblFuazFXamdnZ1poU2EtTzVscml5MjU1bU5mdW45cDRRUWdmRzU0ZEJ4LWZFOXI0TVZGanlvZlFuVnNybVNlNHBsRWRpU01EeEM0bjA?oc=5",
-      "date": "2026-12-03T20:21:09Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-b631d3cb752e",
-      "title": "GTA 6: confira formas de prolongar a bateria do seu DualSense nas jogatinas",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3h5VDBXcUpaSDJHQzVqLWpzdkxaUGFzaThVa2NMaF9wdk9xYmd3RVdwRDkzLWdLSnliVmFBc3Z0TE5JUm1QdHJhdGwzU1gyUUlQNGVUajJuSUhQajJWTHNET29ITnZsMWxfWTRfUnRfM0FaRVZ1eFpGTG5WX2FxMEVERzQtbkZ0MlF3N2xMRjFjS3hQTDU4a2Z5eFJFQXRLYktkWmNIY0RDRjBGVzFBR0lUZWJVbHA10gG-AUFVX3lxTE9fbzVsdWZSa0NhUjBuS2tlNmJwbkRhWHpoV2tTV1Vld2FBLWVyRlRQNUxQaDV4cG9YYzlrUzNhQUNGWUQxbXZQaUNiaFdpSnRiSDlCR0NRSEVYMm96Q3BrMWdxS2NRSkpTbTNVdGpHd0VzUWgzcTRIZnR5cnE3S3c0Vm5kUzg2YVdkWEExZlY1cWNGSXZqVTJacEtzTVdRM3lua041dnNsSnNZYWIxZXNGZm9pS01rU1JCd2RzTWc?oc=5",
-      "date": "2026-12-03T20:15:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-0f059970da2b",
-      "title": "A ciência afirma que pessoas que jogam GTA 6 podem desenvolver uma habilidade que vai muito além dos videogames: elas podem desenvolver a empatia e compreender melhor as emoções",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcWtEZkFBUXhPdTZpZ21BWi1sT3dzWGctNzZHNTlwcDZPUzgxV0VENVBmZkI2Slh3aFNrUVpnTWZtVk9rMWtzajVYMkxTX0JHc2JRb3hFNm9YSUszV1hpU2l2dExDZERza1AyakxLNjZPVFdKMjZaNjJMZlRqMkZDZWcxekdNOWM2ZlVFRXNVQ21UXzNtc0tYQTkxUHMyZGRGLU5kWXJ4cnQxRWlqeUoyRDkxeVBnWWpOZDdFdTB4RlJ3djFLU2VWSk51cVZJWmR2Q080QS1Ya0xYaUh6c1pN?oc=5",
-      "date": "2026-12-03T19:32:33Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
