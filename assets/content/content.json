@@ -1,6 +1,6 @@
 {
-  "version": 202612091744,
-  "updatedAt": "2026-12-09T17:44:40Z",
+  "version": 202612100717,
+  "updatedAt": "2026-12-10T07:17:08Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -730,6 +730,13 @@
   ],
   "videos": [
     {
+      "id": "yt-hrW2nIQzEcI",
+      "title": "Como achar um dos melhores carros de GTA 6! #ignbrasil #gta6",
+      "channel": "IGN Brasil",
+      "youtubeId": "hrW2nIQzEcI",
+      "date": "2026-12-09T21:00:02Z"
+    },
+    {
       "id": "yt-Xjfzjz5prPo",
       "title": "O FUNDO do MAR do GTA 6 tem MAIS VIDA que o GTA 5!! 🌊🐟 #shortsflowgames",
       "channel": "Cortes do Flow Games",
@@ -1001,13 +1008,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "Cm4x2shGWAk",
       "date": "2026-11-30T23:29:05Z"
-    },
-    {
-      "id": "yt-L96yUYLC_BA",
-      "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
-      "channel": "IGN Brasil",
-      "youtubeId": "L96yUYLC_BA",
-      "date": "2026-11-30T21:00:33Z"
     }
   ],
   "characters": [
