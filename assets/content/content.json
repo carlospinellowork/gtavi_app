@@ -1,12 +1,21 @@
 {
-  "version": 202612131108,
-  "updatedAt": "2026-12-13T11:08:42Z",
+  "version": 202612140235,
+  "updatedAt": "2026-12-14T02:35:04Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-8188daee321d",
+      "title": "GTA 6 no PC antes da Rockstar: fã zera o jogo; veja desempenho",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUEhGa25xVHB5MXhpQkdyNXZyX3F6TEdhUEs3VW9mU29XMjZ4cVpOUDRlV3o4RkdsOWRJSUEwMl9kZEdkQVlGU05MVTZGb0NtSElLOWxidmlWa21BdEtYWlVJcjBfOFhLUzRab2JielZFS0dtTHhndnlUZElGODh6NER2VVJ5LTRrTVhkdVNPSXF5QTQ5Umo5bTNhZm9ZM1FfUXRnVnU2UkkxSUtx?oc=5",
+      "date": "2026-12-13T14:22:29Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-9e6c494f91b9",
       "title": "Especialista sobre críticas ao GTA 6: 'A classificação não está ali à toa'",
@@ -102,8 +111,8 @@
       "title": "Desenvolvedor roda iOS 27 no smartphone de Lucia e Jason de GTA VI",
       "summary": "",
       "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDNMM3hMTUZpYVNuRE92NUxCWThxVDZOZEZnUjE0YTBGTENlVXluMTItZWtOQ3RJc0x6OVR4Q3llU1ZSb09sUFFxOUdUWmp0X3NrN0VUOWg3QTY2QkZ6UzZCRHZtd3J0VDhPUmJYQTdjeEVNRzM1d0Y5STgyU25DZUFuazRGSEpqTHYwTUpvVTRCSWMyaEFSbElGdDZOanJ4UzhjajFLcFU5bEFPUWV6Wm1Hd1daendH?oc=5",
-      "date": "2026-12-11T21:07:09Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeXhtTXljODJWbUVJRmtlMmRjV3pmNXFaaGlWdkhSWkVvaHRQbVF0SXFPNVI5X2tUU3R3VnA5dUxoeFZ4ajI0WGlYT2UzOFdtc3pXeV81V0xRbGxPRUVxMEdoUTlfOVV4ajcza3hXblpkMkpZcEpWSXlkQ0VIZ2ZYYXVZOTZ3SmdZQVYtdWM5VzVLYXFxeGlyQWwxcmtrX2RBaUVfeHZqb0FheFdlNnfSAbMBQVVfeXFMTjZRNm9NMWlpQ0Fsa1hlejhoczlGS2F2UzdIOEtiRk95dUZJVHJseUVCOXd5YlNWWkp2TGJnNS1MUTRVSm9CcDZQUlJQS2dvM3otdDZ3VGZadEVjWk5qM0Q1MlItNmJvdGloR2EyLV83WmxJNlc3M05ocjhoTF80NlRMT005Z3h4U3hEaXFQclRhMDdldS1Td2d1Qy1JOUVsZ2lBTEFvejVtbjJZRF9OSnoyamM?oc=5",
+      "date": "2026-12-11T21:00:00Z",
       "tag": "Notícia"
     },
     {
@@ -143,15 +152,6 @@
       "tag": "Notícia"
     },
     {
-      "id": "n-686bb1b299f2",
-      "title": "Como jogar GTA 6 na TV Samsung sem console: veja o passo a passo",
-      "summary": "",
-      "source": "Revista Planeta",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTcGFBSlJLVG9fZjUxZmJCU2JWTEdxbS1jamNsejhKelNsSng3aW9vWjd6c0FYNS13Z21DQUlUU21wTDlxMjkwU1BoWVAwSGFvS0RDMGNfTWtQcXNhcEZiVTBBNFlScnFTMU9ESUUxVFhyOUtxRUw0Nw?oc=5",
-      "date": "2026-12-11T20:15:20Z",
-      "tag": "Notícia"
-    },
-    {
       "id": "n-273e5569f028",
       "title": "“GTA VI” confirma favoritismo e leva prêmio de jogo do ano no The Game Awards",
       "summary": "",
@@ -185,6 +185,15 @@
       "source": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXRfNU5UcHBHVjhhcnNjdnFDSUR3U09SN0t0VHh0SjNuSXBaYkxVeEFpZkJGTUcyUzQzRWxqSS1fZWJ6Ni14aFRoUXNUT1c4MkppeVdNTldUYW91VTAtdEZ5NTVXNklEYjFyVmtSeHFuMVVXRHdaQjFDWmJhY1M1Qm9nNWRndS1ZOUFkVzdmVFluZXFnRm9wVDkzRXRXVU16VmZjUnFfa0U4SEdFZHVhX2RpRnlWUm5fNW9yZ1FLVHk4RjdCb1llMzBFSHB0UmfSAdQBQVVfeXFMUDBWb0FwbHVjRkZnNnkyQkVFOXRhVmNFWEU2Zjl1dkgyNHZwT0xBcjA3TDJWWThzNElXMXlXbDlIc01sZHlxNTRFNTBNRXBnZE5lXzNkYnQtWGxYYTMyeHFHTUFHUU5waE9GSjRRbC1iVFA0cGxlcW9kOWVQSzhMczBYWEM0akhUaHBKdEgzaTl4Q1BlUmpSclpWaHhhWm1yWmRNUkxUSHJUYlh1QnFNVmpZdXg4Wnl2LXNnMUtHOVJNUVFSdmQ3VXFzVUs3T0U2b2hzY2U?oc=5",
       "date": "2026-12-11T19:15:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-7fd7774b04e0",
+      "title": "GTA 6: Justice lança álbum oficial do jogo em parceria com The Weeknd, Tame Impala e mais",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkVTd28tZ2taMEhBZmRLZ2hNTVlNdG9YWURwSVloaVFBY2s1R2dmU2MyMzdab0VaZ0JwWXlZY1lqWDVzdFRiRkM2RUdIT25nZEFiNGE0eHBkc2ZZQ2FUZlVKQkUyZmE5SlFfSmkycUhqTHh3bzlJeHktQWR5WVpzaV9JYzMtc1pRaktLSFo1eHdQOWhZcXFCY2I2aXpIc1h6T0Mta1Y1UQ?oc=5",
+      "date": "2026-12-11T18:49:46Z",
       "tag": "Notícia"
     },
     {
@@ -467,6 +476,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-e9bb5cf79bdd",
+      "title": "Phil Collen, do Def Leppard, toca solo na trilha de GTA 6",
+      "summary": "",
+      "source": "89 A Rádio Rock",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajF0R00yRE80S3NxSFUtbkhGTW94Tm1vSFpDalplak1rZl9VaGpqOW1BWXNqaTVpeVVXaVlZVVJOVXZmVmhMNjBtVlk1V0xwNXZEaklROFhoRUlJcGhQd1hmLWpjSGtHVEkxNnZYUEZwZUxXemxaRGQ3MEV3NTEwaGlfTFc2UjF2MUs5VTFjd0ZWcUlfSzQ2SE1jNXlpQQ?oc=5",
+      "date": "2026-12-11T12:12:21Z",
+      "tag": "Gameplay"
+    },
+    {
       "id": "n-732e7dd3c6f0",
       "title": "GTA VI é eleito Jogo do Ano e conquista sete prêmios no The Game Awards",
       "summary": "",
@@ -708,27 +726,23 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBlNHN0OWJDaU10cWxtVm43LWJxNmlmM3ZSU0JaUnNuV1V2SXdvdVQ1alhYTEhjVGZYaDNNa09UenBDNmlBVlMwMThnQVVVc2hLZWJ3VmlWdWg5ZWZyQVlReE4xNmpxc0k1a1gwTnRIaWNvQl9I?oc=5",
       "date": "2026-12-11T01:59:21Z",
       "tag": "Lançamento"
-    },
-    {
-      "id": "n-fdb93cbea5f2",
-      "title": "Michael McDonald e The Weeknd tocam música de GTA 6 no palco do The Game Awards 2026; assista",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT19OVTMwTUItdENwNG1IRHgzekJRcExTc09oZ0JKODhLUENRaHpfQXJNVVZZTmRZb2FvVy0zTzFtRUdyYm1sQjlMT3ozRlQ3N05SVHd5QVR5eU9rekZQeWdCenV4ZG5GdDZyZVBSZ2JfLVJieGQ1RHpWMmp5VmRUSUdabkRJdV9LT3gzNjl4T0xwQWRKX0MwSnAzaENNbzVteE9idlM5b3lwWlFkeHdUQ1dNLVRzMlBWb21Hb0U5YTdYa0VnTkEzcVBXVVRieTds0gHWAUFVX3lxTE1ZeEdLYWlRcUFkYVdqcVNuYU9MQWpfMUlOUXpnVzFpWWdMY3EyaVlmOXBFRkNCcmYzbFIzZEk1YlcyT1lBQ0tqV3FKZTNXUnd6bURRdXhKaVVsN2RqeFg3Q1VfQXBLaVdVZFpILWptOVVhM19aTmJzbmtzMjZuSWRWYkctTjBDUmtsNFBaZVYwTnRoSnlGaHY0VXBLVE1GVzlzZl9xdXBsZnBSUFhvamRtaUd0WFRLVU1pVC1hNWh2dFNYRDVEVEZnblRtUFVHYXJJRDFNWVE?oc=5",
-      "date": "2026-12-11T01:08:55Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-89e4ab0f56b0",
-      "title": "Game Awards 2026: 'GTA VI' é grande destaque e vence Jogo do Ano; veja lista completa",
-      "summary": "",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNzVIVVV4MnJoOWlKME1KQ1g3QXUyQXpqRXNEOG4zTVZHTHEya2NxRW5ZcmpobllBc2VxX0RUMmlmY1Mtd1FMMUJnZjNOWWVsWXVGOGFTdTJiRHlPbXBkSUdDTjVuczlhbU8zZDdJWkJyZ1NHTFk1RG5oT3NsLXJHSUs2TW5aR3ZDQ2cybzc3aXNtbmRkbmN4U2N6QVVDUENOdjluc9IBswFBVV95cUxQVVB6OUQwQVlWLVR0WFdFRFBNSnJjMmNkbFYzNHFneU1yZmxJdFY4ZXhxMzAtckZ5RGI3cXNIWm5icl9aZGI2VHNHb05oMjJVWHlxSXNrV3dfcFhQcVc1a1pHV1pNdE9GekpnMUpQNFJXcUpONFVZeDNRYmd1LWFZZkN4ckViMmFrZmlNTzVZUU1HYUhjc3EwVUl1RmpLbUZXaTFlbWVlb2dhWVpXWXFJYjlHNA?oc=5",
-      "date": "2026-12-11T00:34:07Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
+    {
+      "id": "yt-AFLCunUx7wc",
+      "title": "Os DESAFIOS de CRIAR CONTEÚDO de GTA 6 - BRKsEDU comenta!",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "AFLCunUx7wc",
+      "date": "2026-12-13T23:00:38Z"
+    },
+    {
+      "id": "yt-BgqgH1oeYEY",
+      "title": "Os personagens de GTA VI são BEM CONSTRUÍDOS? BRKsEDU comenta!",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "BgqgH1oeYEY",
+      "date": "2026-12-13T20:03:32Z"
+    },
     {
       "id": "yt-pZzNjq5Kle8",
       "title": "Jogando o GOTY 2026! | GTA 6  - AO VIVO com o Zé Renacho",
@@ -994,20 +1008,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "Lcmwnn6DF00",
       "date": "2026-12-01T21:02:27Z"
-    },
-    {
-      "id": "yt-R-j5nz94_uc",
-      "title": "o HOMEM DA TERRA OCA morreu no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "R-j5nz94_uc",
-      "date": "2026-12-01T20:31:15Z"
-    },
-    {
-      "id": "yt-_9IDVqlR9WI",
-      "title": "como lidar com uma KAREN no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "_9IDVqlR9WI",
-      "date": "2026-12-01T16:32:17Z"
     }
   ],
   "characters": [
