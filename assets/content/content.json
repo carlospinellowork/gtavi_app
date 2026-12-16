@@ -1,12 +1,66 @@
 {
-  "version": 202612160705,
-  "updatedAt": "2026-12-16T07:05:16Z",
+  "version": 202612161811,
+  "updatedAt": "2026-12-16T18:11:14Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-3ebe5392c3ba",
+      "title": "Recepção morna de Vingadores e Duna mostra que GTA 6 é o lançamento mais importante do ano",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUNaLW1Xek5EUm9taGNDLXJyUDdGcXRTM0ZLWGl6X25xNWZ5ZE5RMHdpdlBoeklZbVVYX1JIdG03T2JKdGJjajRXTnhwRXFsc1JGT1RMc1p2WmN5VVFKZDB4QjEwaGpLX3pXQUs0SXNOWDJpbmdCTGNRenJHSHdWYVZ4RlRvUllnYTRqT1NOQUJXLVlMMjNUQm9ZeTNYSW5LSlN1T0x0N08xbUFjWkVZZk9Zb3JIdGJWSnhXelJJdjZxU25JOWwyOUs2Wlk2QdIB0wFBVV95cUxNM19ncExKcUVQWFZBcXQ1cXNONDRxRVNtSDMya2dXWnlVSklZOUdaZi1OdVNuQXJIa1ZmQWtoS0I2UGFFTlJ5YXo2NkJSZUMxOXVjU2pIY01JRnpNb3VuS0FnT0c3Qko5WV9FaWhJZ3Vnbm1EcWFSU0lRYlh5SjUwRkh6R3VWU3Uwa0tleFRRTjNXZXBaQXZJNTNZWG5GR01yOWpPNll0YmhLQUlsaXpBTFZ4RHpENmEyOXl4RlVBY2dMVVFIRnJzTkg4TU12MUNGb0N3?oc=5",
+      "date": "2026-12-16T17:30:00Z",
+      "tag": "Lançamento"
+    },
+    {
+      "id": "n-b63cc0b8b914",
+      "title": "Mercado de games no Brasil cresce com estreia de GTA VI e desempenho da Black Friday",
+      "summary": "",
+      "source": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUJ0LVdrZVFNOTNjdFFPaDlXN1ZIV2VJRENJZVM1TkNqXzQyamZnUTNJWTFpdUpnMUY3OElZRklTdVJlQUthaFgzNThwXzdnVTQ2dFNhSHIyQlN4ckVJb29fclJMUDBkaGs3QWk3VUJBNmxsUWdoQU9KLUpfMlVPNGgxTmpVcEV3MkgwRXpsQzVGcWpKYWJ1YkdJLXdWMHVQWHhUYUVrMlppRGg3Nzl4V004ejRjNGxYSVlsbw?oc=5",
+      "date": "2026-12-16T15:30:04Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-f622d509c657",
+      "title": "Para jogar GTA VI: PS5 com leitor de disco ganha cupom no AliExpress",
+      "summary": "",
+      "source": "MeuPlayStation",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTQ3Y1BTcUlxQVNISVgzeU1zdHVULWxKQzd2eERvN1haenllbnc2dTh1YmdQb3RMXzZLem56OThHU3NVXzdkaVlwRlU1WEVFb0hfbnpobEVpRXJsQW9RbUJ4VTJnUjIycWFaeGRybXVEMTFoU2w0X0xTTmkzZXdCdA?oc=5",
+      "date": "2026-12-16T14:39:32Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-08243c04af20",
+      "title": "GTA 6: jogadores descobrem mais uma forma de ter dinheiro infinito no jogo",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHhSS3pMMXE5aUdXSG15UmhSSHBFNFdLSmV4VWVSOTM4R293M1FxSFBjdXpyOWJUelkwSEJCaHk3bHZ0M3JvQU9vQTUtQzY0R2w4VjN1SEFoLUhWejR0QWVEeUFLRmtCX21YSThTMk1mV01zVVFLT3QzWGw4RHF3blBieUZxd2NGQTFIUWdzUXZxaEY5eGQzUVN4NTJWS1MxZGtnWGcwbFBWQlE?oc=5",
+      "date": "2026-12-16T13:07:19Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-bcc13e700570",
+      "title": "Bug no GTA 6: jogadores relatam sumiço de itens, roupas e veículos ao usar recurso do XBOX",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVWJ1RXN1V0pCUjRvT2VyRXdONlZVZGZXa0NacDh2R3lOZDJuX1J0aFkyVEdPUnV0NmZ4WlBQWlFyRTlvR1ViOVdKNTZheEREenpabHpjZVo0cHRWcWtNQkJBdXZOS1FHYkNQVmRXSDNwcXdiSnpvaDlSWlA2SmM5Q2xIRDZmVlAwYUZvUmdXRFdUV3BhOEx2ZzVqMHRUU0xfd1E?oc=5",
+      "date": "2026-12-16T10:35:26Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-e697e2808b5b",
+      "title": "Inteligência artificial poderia criar um jogo como GTA 6, sugere diretor de operações da Epic Games",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDRGckFMb05FWVhjSldDSlhfWVRRMmRiSGxPRVhva3hVc1Z6Rlc5cjlxNENad0NvSEl4X2dBM3FETUg0NEo5R0xJR2ljYkljMk5EM0tnNmtaamdJVFB0c1Z2LWNGNjZvRTVoUmRUT3U0Vjd1dlJDdFFrOGVPeGJOcUhuN2JQV1hUUnFuaEFCLWVKWkhUZUJOXzlFaXZTNWdsSHpHWjRMaVNXZTc2dV9XdmVTQ3M5Q0lOcU9OOFFRQmFlUUJQN2VHRXQwSXlaX3pHbDl6Q1F4Mk_SAd4BQVVfeXFMTXV6N3RzcVRsRmpUcHBOSWJfU3g2czF4TU9JUUh6S1huWks4MWpMN045MnQyUlk2LUZ5aVBCTEh1NnlmUzhKQmpVUzhrZG4yeE9HakdNN2wyVzd1d2hkZlNrcDdzblk0bjF4OERpcUZ2WTJZZGtZcVNSN2l3Mlp5T3pwNkpsa1RwbVVfLVV4YzV3U3hKUEZ1dnljelJPdnY3a2l6R29xTldwNkpzZ3dtMVVhdjEwdXBRMTdlQ1VMbnpmNzB1dF9RQlItWXRNWXNqaFNMa29BREZDU1NiaERn?oc=5",
+      "date": "2026-12-16T08:00:00Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-e7517e86f069",
       "title": "Diretor de GTA 6 afirma que ‘é difícil saber onde parar’, à medida que a nova geração se aproxima",
@@ -179,6 +233,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-a476971fa934",
+      "title": "Anthony Mackie diz que jogou GTA VI meses antes do lançamento",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEI5YlB1QjJObnZFOGpXS0FXMk82Yzd5UXhtSTFVSXVkalhJRklnZG9xSGtqTHZDVHNnUDZOOVJWS0JDaTY1U1dnM296aXVmdmthazZzdTZDRnVXNVpBNlB6WlQyaVhJMHViOGlYU0RLVEg5Ylc0VVA0TXFndkxwYnZNSUYtTnUzcVloYtIBkgFBVV95cUxOT242TmVVandQZ1U5aEdzYm0ydmtDdFUzMUpTNTZZN0JJOW9mNDh6UjJCczNad1FvYXpuZUVwVmtwRlg2Y2JYRXVBcUdOQWgtRjVyS3BDSk9kVC1WNmdveXh5MkFsOHNmN25sSTQtbEFZbXl0Zkk0SmUyb05MdTdydFBCcnI2SmRLOXh4ckZGY0wwQQ?oc=5",
+      "date": "2026-12-15T12:09:37Z",
+      "tag": "Lançamento"
+    },
+    {
       "id": "n-acbf176495a0",
       "title": "GTA 6: 13 melhorias de qualidade de vida que os fãs pedem desesperadamente, mas que provavelmente não vão acontecer",
       "summary": "",
@@ -275,6 +338,15 @@
       "source": "Adrenaline",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONU1MUEdVUjdfLTZraVZ6WmIzdzR5YXpZN2ZjQjVVS2tyekNjaDFzeXRoeGFnaHZ3dXRhLXNuSC1wNDhWTkdsLVhrcUpzWVllSGNGdlh4V0FXQVRUUm1kOE1Jb2lhcUQwU2Z0NXFjQ3llSzNWMm1feUJDSGtlZW0weFprNnFsbkI1dXg2bUg0cVhHWTFkY3IzUms2WXFKQmNzU2UtRg?oc=5",
       "date": "2026-12-14T22:32:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-6e8a5cd1f3bd",
+      "title": "IA pode criar uma versão de GTA VI e rapidamente, diz chefe da Epic Games",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZS1IN1VPMHh5T2ZlUUFrbFR6Z2NmYUF1ZVc5TUVjVFhLSkdRTU9NQUpFcElmNVNTcG8zR0xDVk4zcTZWNEVEb2FselVSaFp0YTdOZmU4YlVPaE1XUG42Y0gwVm16dHNtRzRESEFvMlBnOGFSOExOTnF2bjJqd0JMTk9FV1NUMWR2M1c1YThfTnVGWmE5X3cxVjk4MNIBoAFBVV95cUxPekR6enc0V0c5RXZNX3lGdGhxakZrUnFER3JkaERUNXRtMG9ia2lZeWlrVU5NeXJIc1gtVmNYM3Z1NGFaakRyWDhHV2taaUxPY0k0ZndVc0RuS0dCeXVyYzVWY0lrX0VjNjRac3lXTm9oUENxeWgwY0JGQjBxQjFxOUVYN3VzTWdIMUh2Y09qb3JhaVpvdDlSdnZldUp1X0M0?oc=5",
+      "date": "2026-12-14T22:27:02Z",
       "tag": "Notícia"
     },
     {
@@ -497,9 +569,9 @@
       "id": "n-7897d568ba96",
       "title": "Jogadores são punidos no Xbox após conquistarem troféu de GTA 6",
       "summary": "",
-      "source": "SITEPD",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMGp0ZkRtaGpaWVhzeHpHQnRKLXNxb2F5WTNnTkcyMmZUd1hrX1F4QTM1bUE1Ny1oZjFJT3RnUmlyOXEwZExDeVdGZldXQmJzS0x2NVk1VG5qeEg3aElxa1JJdDVYRkJWUEFPXzlpeC1LYzVIamF5V0N5a3RzWkp4a05VOU9BSEUxVHY3YkhyeHAyNVVTSmh3NTZ5aGNxZw?oc=5",
-      "date": "2026-12-14T14:35:10Z",
+      "source": "Fenati",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oVFhzcFBXeUgxVjN1RGNZNm9EcTJob0ZXdGtTR0Rwb3BiVnV5LUNPZXppVDRSelJfdVh1Ukw3R0lBV0pOcnJ1bURDZ2ZUTUtUcjNIM2hpQlByY3phR3FQRzhDbEp6LXlPbjNIclN3NFVXUEt0aTVtc2JPeDhHVDA?oc=5",
+      "date": "2026-12-14T14:34:13Z",
       "tag": "Notícia"
     },
     {
@@ -519,6 +591,15 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzVsOU81MTN0alJ1c3JheWFZakJjNkh5NDlha0dTNmpZV0NwLUFBSTZYTnJieTBIcE96OUgxVXFWclZaVDM3S0s3YTZkUDdrSUUzbmJGbUFHbUE3RWNEM1VHaE5IVElqQVd6cVRYdk5jc2I3WUVFTEthVjU3V2Zod3dscms1R0s3NzFPZg?oc=5",
       "date": "2026-12-14T14:22:30Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-000193559458",
+      "title": "GTA 6: projeto de lei quer barrar venda de jogos +18 a menores",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGN3SnhCZGJBbV85QTN0YVVWVDJyWTNtaEdTNWpQdmFmMXRZOWtTNHhNb3hoZ0dxbzdiY0NNYlBNaEM2QWhxVFltaFVoTEVTem5FYVV3YTlLTGNFZUJoVS1qa0FiX2ZCZUl2eTJKYnhoU2w4NVgwLUNReG5JQ3hvNkdBUHBtMXVVYVFmbTFTdUFVSmtmUW1yTkVfaG4?oc=5",
+      "date": "2026-12-14T14:02:22Z",
+      "tag": "Preço"
     },
     {
       "id": "n-7018cef82947",
@@ -645,90 +726,30 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNWo4Z2R6OHUtVW9QQUtIMzhTV1F3Y2MwSDBRWm9PenA3WVBxbmFkUzRRR2JfN2UzOEhxN21fOUx0dTYzdEVTeUt3S19yUmNncXMya3RqZ1d0eldTNVcwZWs4VVFIV0RzN2doYlJKN0dmaDZqeFhFSjBNOTVyUFRPQ1JuN1hzOE8tYUJhRDdlR0ctbWdDbzNGSkFSRS1WdWZGV0VqVWU2SEU2MFFJLUtXSmhFZGdRR1RIdFp6STQxZk4?oc=5",
       "date": "2026-12-13T12:32:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-f346aa99b997",
-      "title": "M. Shadows: Kerry King barrou A7X no GTA 6",
-      "summary": "",
-      "source": "89 A Rádio Rock",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdUU1a05ZTndERDFVM29DSE1tQWE4cTJnZjluektnOGpNMHllcVBOLU1nVlZlX2NpcUtKelB5Q1hqTjN6ektQNHBwSTlFMFAxVThCWHhTMmw0cDZnd2h3U3JEeDZlZHhVS2RUYzZjTGpPWkNYZGlkalpsU0JDRzhZaDF1NHlVZWNtYWpIMUlDLTVsTFU?oc=5",
-      "date": "2026-12-13T12:20:18Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9e6c494f91b9",
-      "title": "Especialista sobre críticas ao GTA 6: 'A classificação não está ali à toa'",
-      "summary": "",
-      "source": "UOL",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbm13bVg2Z051N2l0WXRZbXlSN3VzR3ZGcTBtNC15X2xTNldVeTFmdERZNDJQdHpOX1p5OHJ4dVRqTkJPVThhaG83czBCQ2tpc2EzbXBvUGNrV3lRY216MGNpXzdiOFlhcFdqLTJCLUZCS3RzSEhNNjc4X3h1YnB3OHhXbmNCci1vZEI3SFBtamNlNFJydjRjTUhKYktrZXltcGlOTTVaYVV0TUI0N1JJXzNaYkloeU5LZ3dlRWk0clBIYW1Y?oc=5",
-      "date": "2026-12-13T08:30:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-d84dd2931b55",
-      "title": "Acordo | GTA 6 já está disponível com desconto poucas semanas após o lançamento",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTzNnbXlMX05UMkhfaUxIbVZ6Tkc0TWh0TGxWeWxOSERpZjFIOUdkX04zdTVCZGVQLTd2alhVTzdBS1plTE1GclVRM014OUs4N3I4enZIZGtMRmxNc0Z0RVVpWFNhRnhwaXlDckVlU2NDeVhraHE1bDkzeWtxdzh0c0lJN3E3WHpBQktVOTNQaWc3MTg4WUQxTGZGV1djZGREanVGQ3JQWjVuMzZleHRCYWlnaXVtdVU?oc=5",
-      "date": "2026-12-12T23:44:00Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-fae09ddb7417",
-      "title": "Fã mostra Minecraft na tela do celular de GTA 6",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XUl9zYUlYVHBwRjBLZmcxeUJRVURfSklVazIxVE52VGM2bUdKLV9JRXVjcUFhRTZFNVZZdzRPN2Q2TFAzSmR2UjV5TUYxSHRMcDk5RDBsRHQ3dER2NmxHc1l4TkNLejdtY1pr0gFzQVVfeXFMT0c2SHd3dHl1NmFGV19lNXctYlgzLXRxczJTYVdKZmgwS05qUmlOaDdhQVRRSjlBRmtwVXN0RklDeWktSWdGV2loVk0wRGw5dVVpc2twZUZhb0x2ZzZDM0pjX2FPbm90R0xWTzdKX2NHMTd4OA?oc=5",
-      "date": "2026-12-12T21:22:37Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-030218572b10",
-      "title": "GTA 6: modders colocam iOS 27 (do iPhone) no celular do jogo",
-      "summary": "",
-      "source": "Flow Games",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkenpxVTdLd0hXTERNV1FRNUN1MS1JRTFLVzRhNU0tZE1Sd3otZkxCSnBlOTlBRXQzYjhnVjRpaF9nZGRyaVVOdXRIVlctbGJLR2p6LW1hYnRzbXE5c1JHUnJvNDZlTFhyczVfOEt3c1NDUHRxRjFtaFZuSUhjdw?oc=5",
-      "date": "2026-12-12T20:00:46Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-680164e2fa2e",
-      "title": "GTA 6 faturou US$ 3.8 bilhões nas primeiras 24 horas e é o produto de entretenimento mais lucrativo da história",
-      "summary": "",
-      "source": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN0hNdkE3ZFBXajRnaWFFb1J5LTlqWDEtbFpGaUg1Y0JrT2o1eDMtNmJhTVp6a2NGZ2s3OExLdzNweXFmNlFlWG9FdlNvQVpHZU82TkhnSmcyTTI1RUROd2Z2WFowYmdBRFVVSzZIS1MtellPemxPdDJSZDVBSnYxYl9vSDNaaVM3R3Q5S3RnLU5WYTVETkM5Y3pkODFuSC04cVM0cFdSME10TS16RFJHUEZXTjdtOUhudEVUSUZnb1VnblFsVmE3M2hjWDNMcGhkT19SYUxwYlFmNkJpclhQOHRoV3VFVWhN?oc=5",
-      "date": "2026-12-12T17:59:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-b95b5c22c12d",
-      "title": "Como encontrar o OVNI e ser abduzido em GTA 6",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZTJHZ2U1S3BUQ3YzVjlGbmVJR2VWOGlfZzRGSWF3MXF3eFp1SXZfTFZocVhSVWljd081b1VCOF9wVldMVVFjZXg1b0lpZy1VV1lMazd6RjdfNzRESWt6UUJCYU1nVmtvZS1OVGtVemhuSi1TSjZFdlkzak1oc1paYnUxX2pWdThDQ09rUGhsSHNpbV94cWpGdnZBQVBDejA1Wm1pRVFXZTB3WHV1UU03U1c4RGNCektKVVRheVhFQnQ4UzFTMFE?oc=5",
-      "date": "2026-12-12T16:10:15Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-2b12d362e657",
-      "title": "GTA VI completou três semanas de lançamento: o que ainda falta chegar ao jogo?",
-      "summary": "",
-      "source": "MeuPlayStation",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTg1WUVJTFcyTlJVX3owLWd0Z0EwdlNSV1hmUnMtMElLZk5oS1J3S083cEI0ZzFkQWhjYkw5bm5wZkYwTS1VNkUtMGs0STA5NWtvX0dtSV83RlJBUjVzU3VfV0k2Y3o3Tlk1OGxETEpBcEhpd0Zvd2plS2U1M2xnSFFabURfVHpIQUZTb25OY2VXSTE4NTEtWA?oc=5",
-      "date": "2026-12-12T15:17:01Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-b99b5e543aac",
-      "title": "Opinião - Ricardo Araújo Pereira: Se os gráficos do 'GTA VI' são bons, garanto que os da vida real são melhores",
-      "summary": "",
-      "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWnpPdjQtaDhmWC1JTVM1S2UySmxGRU5zeEhoSndXR01sTnBzNzJKUDJPT0tLdUpYQUVJZHlDcFVpdGI1ckl5TGRSckxlcGFVamZHNkR6LXkzeXRXTEtwZ3NTWFY0bTc3WXBfYVRmYUVtOXo3ODIxTGhraE51ZjlJMVZ6X2M1VmZtNmozb0pOUlI2YWduUE9TdzdabU1pQThRVGx2ODk4TGVSX0lmU1JzVnMwNGU4aUtoSFdwTGxneEpFOGVIMkJ6MlZwN1A1YVRSbW9sTjJJMXhNV1I4NjRQcmxSdw?oc=5",
-      "date": "2026-12-12T13:00:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
+    {
+      "id": "yt-vu7P_MZjv6A",
+      "title": "é CRIME andar de bicicleta no GTA 6??",
+      "channel": "Cellbit Lives",
+      "youtubeId": "vu7P_MZjv6A",
+      "date": "2026-12-16T16:06:34Z"
+    },
+    {
+      "id": "yt-JSlqgwp-KHw",
+      "title": "GTA 6, ALANZOKA, CELLBIT e UM PEDIDO de DESCULPAS",
+      "channel": "Cortes do Flow Games",
+      "youtubeId": "JSlqgwp-KHw",
+      "date": "2026-12-16T12:00:31Z"
+    },
+    {
+      "id": "yt-Yhi7ec7qPUQ",
+      "title": "NÃO ACREDITO em quem apareceu no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "Yhi7ec7qPUQ",
+      "date": "2026-12-15T19:04:57Z"
+    },
     {
       "id": "yt-2bCfh9Zq0bk",
       "title": "o Jason era um CLONE esse tempo todo no GTA 6?",
@@ -987,29 +1008,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "yuxeoHgWI0M",
       "date": "2026-12-02T16:31:06Z"
-    },
-    {
-      "id": "yt-ryWaNKtNPY0",
-      "title": "os doidinhos do centro de GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "ryWaNKtNPY0",
-      "date": "2026-12-02T15:01:04Z"
-    },
-    {
-      "id": "yt-L96yUYLC_BA",
-      "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
-      "channel": "IGN Brasil",
-      "youtubeId": "L96yUYLC_BA",
-      "date": "2026-12-02T07:05:16Z",
-      "approx": true
-    },
-    {
-      "id": "yt-Ze7INSsTKeY",
-      "title": "Como funciona o relacionamento de Lucia e Jason em GTA 6",
-      "channel": "IGN Brasil",
-      "youtubeId": "Ze7INSsTKeY",
-      "date": "2026-12-02T07:05:16Z",
-      "approx": true
     }
   ],
   "characters": [
