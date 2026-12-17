@@ -1,12 +1,39 @@
 {
-  "version": 202612170621,
-  "updatedAt": "2026-12-17T06:21:12Z",
+  "version": 202612171336,
+  "updatedAt": "2026-12-17T13:36:20Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-d8532e421b9c",
+      "title": "Budah tem um novo vício: ‘GTA 6’",
+      "summary": "",
+      "source": "Rolling Stone Brasil",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11cUJ2bGE1aHZmSUowQWtfQUpGa0tySk13cDVuRUdyVGVway16WV9VVEJoaFk0bWhOTEN6T2RmTFE0a1pTM3dNdXRFRGZTcjRqN2VHNFJmRFZjSGpNQkh3U3NBUHN1SWtHdXF0S3QwWXU5TzJZazE4?oc=5",
+      "date": "2026-12-17T11:58:34Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-23a968b38841",
+      "title": "GTA 6: Justice revela bastidores de hits do jogo com SZA, Tame Impala e Djo",
+      "summary": "",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2wzRk9ETExSaVdWOHhqdXBkMjkzWGJLMkMtbUVwUG1PZmJJR3pSdkJwdmxzOXZBY1BiMDhpajBUYWtjU2k0TmdlQ29MbWdTSW1NV1hoRTRsY3k0RS1ZclBOaXFVS2docTg1dnhoV2pibmZjdzdOYS1HUkp6VFBSUmdnVUxNV3k4UEJxR3VoRktzeFU0ZXZITDZUZHJ0bVlqclhvTVQzazJNNDlqLWdPSnJLZXdIblE4ZkxuRDY0aXhPRHhoRklMazItTHpNemtL0gHfAUFVX3lxTFBFUHUwOTd0Z2NPTFZFSXU5VERUdWNHSXlEOWNkR3B1cGliNDJEVUZZSU5idGt6bl9Ma2ZlNFFBdHZSYndxRmczbDlieFZ4em1peXdSVEZ6VWxaNFN2VTRhak1DOE9iX2lzb3FLQktYQWRWNDVHZFZ3bWFVNTdneFRleHZiczYzblA4ZnhiT2tudzhKNURNbGc2YnktdTlPOGY0NW42TnZWMmRVcjAwRmlDUmUxcXZoamRBdXJhX1NDV1o5TlFqYktndXdaMG5WOHJXc0R2WVBpaGNZRDhZblU?oc=5",
+      "date": "2026-12-17T07:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-22e7877615ea",
+      "title": "GTA 6 no PS5 custa até R$ 549,90 no Brasil",
+      "summary": "",
+      "source": "Critical Hits",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQalRZMHU2a0NBQkVqZ1JhdEFFb3BqTjd2N1hMTE5ySkNZYTR2ZTNMRnpqX081SktSaVFKclpmQWIzcnQ0cm5vOS1GNU00ZnJQOTI5R1hoM2x5NzUxbVdhWjdKSE1rRHBPWkJ4TkNGZTRhdkpzR2hiUnprSlN2ckFjMA?oc=5",
+      "date": "2026-12-17T06:50:28Z",
+      "tag": "Preço"
+    },
     {
       "id": "n-e697e201624d",
       "title": "Melhor presente de GTA 6 para dar neste Natal | Guia do TudoCelular",
@@ -41,6 +68,15 @@
       "source": "Red Bull",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zcUwxXzlucTVTYmsxZmVhVkxRQUttX0lUem1MUDVJV1hjWTRFMS1uQzhVcWJGVndGd3hUZ19fVUNlUFIteloybHhOTnV2Z1FRZjhlR2M0c0I3bS1XcXUyM0lQV2tqMFhWeEE?oc=5",
       "date": "2026-12-16T22:44:06Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-3317c0859187",
+      "title": "GTA 6 depois de zerar — como continuar jogando e o que fazer após os créditos",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40anMwWFRPOC1adE1CWVVXOUNfSHRyMy1TWEgzc0ZNWkxpRTViYXNzMXhiZENON28xNEswUlFRV0RLQk5STmYtUmdPQV9KcWE0Tk1tWHVka1JoZ9IBYkFVX3lxTE9uYU56WTQ4c3BzLUxrRl9LSmlrYmxSNklXZ1IwSnpoX2pKRXBSdVdPS2lZN0djbVh1LTd0WHB3ZVBEanh5VzFPNkRXZ1cwSG8wLUFtMDhPQWVUN2VBaklKLVBn?oc=5",
+      "date": "2026-12-16T22:10:48Z",
       "tag": "Notícia"
     },
     {
@@ -689,42 +725,6 @@
       "source": "Metrópoles",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSENTTDNCaFNQbEUwaTJhNU94MWVSYlFCSDRGWl94UVdyTjBhSmJxaGFBNkRDUFI5U1lBX0kySWVtUll4OUhfbm5SWkJITUMxLU9tcTJSY0NkNEV4Y3dXc3JOZTM4VmVYUFZfVlR2QzFSM2dWbDk1MkV5eG1ZaWlMTHNOVkNnaTJjWVd5Y1FSTHJGaGdKRV9vb0pmOGUzdGlVOVhqUmNaNW84REh5NERyUEVjaw?oc=5",
       "date": "2026-12-14T15:25:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-95d2cb74883e",
-      "title": "Xbox pune jogadores por desbloquearem conquista de GTA 6",
-      "summary": "",
-      "source": "SINDPD",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uNXNlWHRxa1ptLTJmVHNVMzNBVlRvZnU3UUVSMU1yWVVRc0JoTVNZNmUtMHhpTzcxTUw4WERYOTA5TWdwRXRVWXlZWFdXa1NLZzJxMWd1MEpSSER0TmY3UEI4UVE?oc=5",
-      "date": "2026-12-14T15:04:35Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-67bcfeecee0e",
-      "title": "GTA 6 na TV: saiba como jogar sem precisar de um console",
-      "summary": "",
-      "source": "Jornal Opção",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2x0MWNBeE9mX3l6R2o2VkxRZjlLVFRZT0d5REdaQy1YU3lUdWJzcWV3QmNXaGxZd1M1T0YwY25Hbm5xdC14Q3ZTLV9wUktkeGNrVjRnTVdoUk94RWtJNmxWNlByeFBweERTRmowc2ZFNGpjVGxzRmxtZ3c1YlI4RE9CQUxxODdPZHVYU3VnQmJja0ZiZU9MZFVqUGNJcUZ2Wmgw?oc=5",
-      "date": "2026-12-14T15:02:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-b0e8044babf6",
-      "title": "GTA VI: LANÇAMENTO DO GAME GERA OPORTUNIDADES PARA IMPULSIONAR MÚSICAS NO STREAMING",
-      "summary": "",
-      "source": "O Gonçalense",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa09INFdkb2UwZ0dBVXZQb19TbFAtbUZtTS1BaW9XN3k1d19jRzVkSnp2blE4MTdfYVVPdXdoNXoxRWxTb3dfa3ZneVpNcjdneXJmOWRVUkZlSFRrWTN6aGt0N29qeGhnTkpkdTJVNmVtUzdyU1hOYWxrV21ZQ3puNUF6TEtoZnVDa1lvRGhVTFBKbDhTcVNRRW50bE10YnlFbklEcFVUOXhvaEp1bGp5dUdpUkUyREJuOEE?oc=5",
-      "date": "2026-12-14T14:40:51Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-7897d568ba96",
-      "title": "Jogadores são punidos no Xbox após conquistarem troféu de GTA 6",
-      "summary": "",
-      "source": "Fenati",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oVFhzcFBXeUgxVjN1RGNZNm9EcTJob0ZXdGtTR0Rwb3BiVnV5LUNPZXppVDRSelJfdVh1Ukw3R0lBV0pOcnJ1bURDZ2ZUTUtUcjNIM2hpQlByY3phR3FQRzhDbEp6LXlPbjNIclN3NFVXUEt0aTVtc2JPeDhHVDA?oc=5",
-      "date": "2026-12-14T14:34:13Z",
       "tag": "Notícia"
     }
   ],
