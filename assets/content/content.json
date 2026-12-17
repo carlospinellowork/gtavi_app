@@ -1,12 +1,57 @@
 {
-  "version": 202612171847,
-  "updatedAt": "2026-12-17T18:47:28Z",
+  "version": 202612172237,
+  "updatedAt": "2026-12-17T22:37:57Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-d89ecf7864e7",
+      "title": "GTA 6 faz história na Billboard e mostra o poder dos videogames na indústria musical",
+      "summary": "",
+      "source": "Tenho Mais Discos Que Amigos",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1hmSDZRSEhza0RRdFJPRnhjTUJqcWN6OVQ5OG44aU9LYV9mUkk2ZmwtS0pGTEFmTko3XzlzXy1IZDJ3YUx1OVotWlM1QXIxVk84ZndhUVpHQmFHUHo1SXYwaUcwWEprUGVwWnJXQlZDYlpWT0NqSHlnc3p4WWdyZ2pZdEVyWE5XZ1c4S0VpNFN0cUZiOTNmNQ?oc=5",
+      "date": "2026-12-17T21:38:46Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-769db02ccc1b",
+      "title": "GTA VI por R$ 418,41 e PS5 Slim em 12x: vitrine gamer da Amazon",
+      "summary": "",
+      "source": "Painel Político",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQXlSXzRnbF9KVGE2QnFYOXphNFE4YU1Sakp2UDhMNkpEdHdXcUpPRm9SeWZZdU4xeUgxSkdUZnFHOXNudVRKUjdzNUZ5Vl9UY0hObldPN1J0dFMySE5zVENleUc1T2VkSTRoU2NqdDc?oc=5",
+      "date": "2026-12-17T20:35:42Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-c2c79da27f65",
+      "title": "GTA 6 tem referência envolvendo P.Diddy? Entenda a conexão",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMURnOUtPWEFTeHhfRmJuSUxEUzFTOGZsN2MzWFFsanc3Q01wNGI0Qko5cnBKdEVxeUdsOFplSlN0WWhCVHptaDJ1NDl4UFcyYmQtVTQzdk5OUnJZMTNRTmFOVTItb2FBaTVKT3QwdzAwM0FwbGl2Vm9GU3l0S092SUFxeWJnLTZFWThOSWZHTUdwNldsNnJmakp6YzdKV2Rf0gGmAUFVX3lxTE9nUy1vQnNpVkF1YWxDQ2NmZXFRQjg5RFZCM1NMV0g4QVdBX2VYS1B3Z2tUQkJycnp4clVnaUpPQmh1REtKQWFEOHhzbHZWUllkOU4zVGJQS042U1FPRncycWExaTRyOWJtaWtTYXIwcF9OT09WRnBYR2ZFbFVYQjhXRTZ2NDFZNjlCQUFiMEVIVUg3Z3BPVy1VVWxmbV8tSXdJb0kyWFE?oc=5",
+      "date": "2026-12-17T20:30:00Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-8682da635d54",
+      "title": "‘GTA VI’ e ‘Zelda’ impulsionam aumento de 31% nos gastos com games nos EUA",
+      "summary": "",
+      "source": "Bloomberg Línea Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelZNN1NYaGlmN3BEaUN3UXJxaDFnaUpmSXZlaWhzRXAydmgxU1FOcTJnTFZlVXF4dGRCY1NZRmNTcVlFb2RqUGpwSmtlNTh2V0ZKTk9pajN0YUxRT3hmT21BcmlEeFg1ZW5CVi1Pel8yR0RKYUdndE5EVHFQVEZ1RFp6R3d6VElvMTVfem1QenFQNWZIZzZrcmRjejRSMlYxU1k0QkVxSmQzUXVxZmJRSERkMNIBxwFBVV95cUxNV09xb0lXU21MZ2NLYWhIM2FWenk3NDRicGtGWnhVQV81cmp0TC16QklvZzlfM1NhMXBIYlpQck1oS0xsMkdYR19UMnU2OTkwbS1kbE0yYUJ0UVdXVVljS0ZZc1pkN21jcW5yaG83S0NxbjhYRm1La3hsWE4teFBSR2toWXNMU05fTmI1eU9LaDkyU0ZPRTY3NVI2UGtiY1pBWkN4N2t0NDlPRzJkVTNDQ3FETlU5OC0zaWFzbHRPRzZKUFc4Slo4?oc=5",
+      "date": "2026-12-17T20:09:58Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-ccca36964655",
+      "title": "GTA 6 e Zelda puxam gasto recorde de US$ 7,1 bilhões com videogames nos EUA",
+      "summary": "",
+      "source": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUtZYzBBMGRPaDlNVGtLNDBYcG9TczFCbldFM084UkVhMjhrTVhBMUJjLWpNbXlyd0hfdWtxOWUyay10VmROanZlTUdkTXlJcTQ5bEFOUkJ2Z1kzb2VaemlpbHFPbVV3eXFmazFadUpqem0ySzJrYXZWekFzN0JGaDViVmhIVDlfMm16WWs2MDZaXzRqVHZERkNYemRKMWtmazFxc0J5TWRCMHlGV2c?oc=5",
+      "date": "2026-12-17T19:23:05Z",
+      "tag": "Preço"
+    },
     {
       "id": "n-8887df3c9261",
       "title": "GTA VI domina rankings de consoles em novembro e lidera lançamentos do ano em receita",
@@ -89,6 +134,15 @@
       "tag": "Gameplay"
     },
     {
+      "id": "n-0f1e5c17c763",
+      "title": "GTA VI e Zelda fizeram mercado de games bater recordes",
+      "summary": "",
+      "source": "MeuPlayStation",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTTBOTmU2Slo2WFNGQzRKeFYwbmJ2OVlKMDlXYUZ5dmw5MkI1cVB2X0cyZ1BGdVlOTlNRY2dKaFFQOUhGUmxwSFlNanlyUWZwZm5iLWd4Q1RXZzNFMmNCQzVMeGc2cDhnVm1nU3NXRk1XV2lTSzVPLXJYa1VZM3ZxVzVHLXFNeXBXTWItZGln?oc=5",
+      "date": "2026-12-17T14:22:25Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-91c816af2518",
       "title": "GTA 6: jogador zera história em menos de 24 horas no PS5 e bate recorde",
       "summary": "",
@@ -104,6 +158,15 @@
       "source": "Adrenaline",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWlliVk1nNnlVY0thZ08yWWt6U293ZFJvWkdEUkN0eUJLd0dROHc3djhydm5OcktHUm1sZFVveDVKbXR6Y3MzYW5SbkhmU284bE9CSHJ1ODhyOUVBMUFBaUFfN1dTWnNBZ3Mza0t4UXhFSXI2bXlVY1FESDdJaFdQMEdsVUdUQkxuaVptVlpRVHU5UW9ZcXVLcGExMzNFeldVRGc?oc=5",
       "date": "2026-12-17T13:46:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-c50f67f2bfda",
+      "title": "Recorde: jogador completa speedrun de GTA VI em menos de 22h",
+      "summary": "",
+      "source": "MeuPlayStation",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xeHJGR3BaY3NNV2tQQkl5TGxMbUYzbllrWnJWVmtMSV9TX0tCQnJDWlNRMFVGXzFFRzdRb0EtTTVRdHVwcUQxWFFFanVtblZFejdaRGRpZjZqQlRVNnYzYkNGeVBITms3R1Q0OFpNc3Y4a3BLcUoyLTRCemJtQQ?oc=5",
+      "date": "2026-12-17T13:39:46Z",
       "tag": "Notícia"
     },
     {
@@ -663,72 +726,16 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONU1MUEdVUjdfLTZraVZ6WmIzdzR5YXpZN2ZjQjVVS2tyekNjaDFzeXRoeGFnaHZ3dXRhLXNuSC1wNDhWTkdsLVhrcUpzWVllSGNGdlh4V0FXQVRUUm1kOE1Jb2lhcUQwU2Z0NXFjQ3llSzNWMm1feUJDSGtlZW0weFprNnFsbkI1dXg2bUg0cVhHWTFkY3IzUms2WXFKQmNzU2UtRg?oc=5",
       "date": "2026-12-14T22:32:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-6e8a5cd1f3bd",
-      "title": "IA pode criar uma versão de GTA VI e rapidamente, diz chefe da Epic Games",
-      "summary": "",
-      "source": "O Vício",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZS1IN1VPMHh5T2ZlUUFrbFR6Z2NmYUF1ZVc5TUVjVFhLSkdRTU9NQUpFcElmNVNTcG8zR0xDVk4zcTZWNEVEb2FselVSaFp0YTdOZmU4YlVPaE1XUG42Y0gwVm16dHNtRzRESEFvMlBnOGFSOExOTnF2bjJqd0JMTk9FV1NUMWR2M1c1YThfTnVGWmE5X3cxVjk4MNIBoAFBVV95cUxPekR6enc0V0c5RXZNX3lGdGhxakZrUnFER3JkaERUNXRtMG9ia2lZeWlrVU5NeXJIc1gtVmNYM3Z1NGFaakRyWDhHV2taaUxPY0k0ZndVc0RuS0dCeXVyYzVWY0lrX0VjNjRac3lXTm9oUENxeWgwY0JGQjBxQjFxOUVYN3VzTWdIMUh2Y09qb3JhaVpvdDlSdnZldUp1X0M0?oc=5",
-      "date": "2026-12-14T22:27:02Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-7fb5151fc8e5",
-      "title": "Kerry King teria vetado Avenged Sevenfold de rádio metal do GTA VI, segundo M. Shadows",
-      "summary": "",
-      "source": "Igor Miranda",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUhadzVTY1FwRmhHejBOQ251X1dSOVloR1B6OWJjZ1RLT3h6U2NlcS1xNzg2OVVNTkVtMVVuTEt0cEtyVFl6c015WUpFbFdMWEJFNU5oQURPUzZhNWxjcTJSdVBtV1NoZHpxNnNYcXJubWphUnZVUFp4a2lRZ1hmN3pYLXZ2LTloUkxwZklYZmhoN0dmWVdYZFZXcVFBNmhSa19jejhnVU5fdi1HQmEwVjRoUnltZEJhREhaUg?oc=5",
-      "date": "2026-12-14T21:49:58Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-98f7ea31633e",
-      "title": "GTA 6 perde posto de jogo mais bem avaliado de todos os tempos após ganhar prêmio de 'Jogo do Ano'",
-      "summary": "",
-      "source": "Folha PE",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNDR4MnVDU2lia18tOFhCb3BacWJWTjdROVYwZ3E3SGRjeTZOakFaT3g1ZHNzNTg1WndsNzk4YnRqN1BqRU1EeEdjaWZlX2kyNEVpWmE3N3VFYnpQamtKbnRtWEhnWkxwLUttU3VPX0lMZGppQ1Nwa2hQZktnZy1odkJ4VlRUdUpSakVzQlVHVWltVlRnSlN3S0toNmtRTm9ieDY3ajhiVVNmZUp5b3R4LVZqNDZRYVhFVk9VcElUeDFKZGlIQzFZSDBoWVJ6bkdxVENnOUcyOTd3Q3Fwd0hQd25MUXkxcVpsUk4wcnUzUU1xUQ?oc=5",
-      "date": "2026-12-14T21:36:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-767abb310784",
-      "title": "Além de 'GTA 6': os 10 melhores jogos de 2026, segundo a revista Time",
-      "summary": "",
-      "source": "Exame",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMXkxaUhhS0NDUGxQVVRGRzdjdk0wYl8zV09jbDV6eFRna0xnN2JnaUN5NGFZX2h2S3BjZngyQVZDYklWZGE3Zjg3OHRrYUk3VUlCMTRsR0lHSVlwNzlGcF9IYURMbDNnWUdvSE10OVplRllSWS04ZEp0M1JibktJZ3ZLcy1WUUpJdVlSQVNjRUt3UQ?oc=5",
-      "date": "2026-12-14T19:54:42Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-5c5e5bfe98bc",
-      "title": "Take-Two taking a hit despite record-breaking GTA VI debut",
-      "summary": "",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakNDdnVmTDQyek1XdkN0UUU0R3cxNi1McFlaVWplMUpRR1VmdFJJdzNfbHlYZm1yNmVBOGVxQ3VRX29VeC01OTNIQURDYllvcWQ4MjBqeVBaNzNmVXhpU3pIdXNYcEpNaXV1emRleEQxYVJYcnE0ZU1SSjdrS29rWDVBX2x0VWc1blRFWk9VYjAxRGhWbFhFdXJXMWlyZFk5WXRpOFJ6Tkl6WEhjcVRncWtmbjkzNmRKQ0pFYQ?oc=5",
-      "date": "2026-12-14T19:46:54Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-e2a2cf83b514",
-      "title": "Nota do GTA 6 cai no Metascore e deixa Zelda na liderança; entenda motivo",
-      "summary": "",
-      "source": "tmc.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2xKelhwUnJNZEpuQUNwd3NyTW5yUXZraUV5V1dPOGZMNWRvNEZlNHBkcDlFTVFoU3pWcEg5bnZBNkhXbm9iUVBiajVRR2wyMW1kVHhqeUhOV01WREgzbC1hNDFLSlYxOEh3Z3BBc3ZvU09Nb1FfM21TWU1uVHk4VU1LTllDQ2Zv?oc=5",
-      "date": "2026-12-14T19:10:02Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-52c1c951cdbb",
-      "title": "GTA 6: Como desbloquear as rádios secretas escaneando cartazes?",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHNFeUVuLWFwTlBralhkeGFMZEN0bzB1VG5mVDlMWW1qN0VnMG5DM0ZRdm9FRVUxbUtqNENYT3hlQ04yRVBEZ3JNN1hXZTU1bG5fX1RqSDZ0TWg2aDF6c2lvUkFlaW8wVmhGOVJ1VjdJRG1xVmFRZ3Fhbzk2eC1ETG9XVGJmZGhIclR4eVRuN2gxNEFtMVBJVFhRdFlhS0hWSEVZRS10VWdVM1k?oc=5",
-      "date": "2026-12-14T19:00:51Z",
-      "tag": "Gameplay"
     }
   ],
   "videos": [
+    {
+      "id": "yt-de_2CrLv_Us",
+      "title": "o macaco do GTA 6 passou dos LIMITES",
+      "channel": "Cellbit Lives",
+      "youtubeId": "de_2CrLv_Us",
+      "date": "2026-12-17T19:05:37Z"
+    },
     {
       "id": "yt-ysmvS68FE5k",
       "title": "eu FINALMENTE resolvi o ENIGMA DOS SÍMBOLOS no GTA 6",
@@ -1001,13 +1008,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "oiTUflKjZBA",
       "date": "2026-12-03T14:30:56Z"
-    },
-    {
-      "id": "yt-DfGp02av0U4",
-      "title": "CELLBIT JOGANDO GTA 6 INVESTIGANDO A SEITA SECRETA DOS SÍMBOLOS",
-      "channel": "Cellbit Lives",
-      "youtubeId": "DfGp02av0U4",
-      "date": "2026-12-03T06:25:01Z"
     }
   ],
   "characters": [
