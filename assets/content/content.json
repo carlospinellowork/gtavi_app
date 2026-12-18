@@ -1,12 +1,75 @@
 {
-  "version": 202612180737,
-  "updatedAt": "2026-12-18T07:37:10Z",
+  "version": 202612181436,
+  "updatedAt": "2026-12-18T14:36:15Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-d69fffd8946b",
+      "title": "Samsung leva GTA 6 às Smart TVs por meio do Xbox Cloud Gaming",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON01iVVBneUtwdmstNzdUMFBYRVVyTExYU2N2eUl3emFWUDB0YWtCa1VmZng1TFZLRlhNRi0zRlVmYkhVRnYxeWdvUmIzZHZ6bk9kU3g1SS1BWlZhaGNVSlhFd0ZsdlhtT1FBNFFEUVRFZGRRWXJadWpsTnFrR0RFaTJ5ODlLNDUzRC1Jb2lwQkNkYUlUa0kwUURMMlR1a3kyV3Y3MUkxSE1GaTg?oc=5",
+      "date": "2026-12-18T12:17:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-dab2adc63f8f",
+      "title": "GTA 6 não oficial para PC já roda em uma GeForce GTX 1060",
+      "summary": "",
+      "source": "Adrenaline",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSkxsLUhtT042clFNMkFHWHZ4a0RRZGlRYjlidUxLcU9KcFlpeGdUc2h3ZUdtbjA4YUhhYmVwYVJ1RWhSOEdCci1PZGM1c3JIenZEU2JLV1VHZnRfY2JEWERqWWppQS1BOWotNmVkMGxhUl9GM2MtZEloN19CWFBfeFlxOUtJUW5Mekc0NGc1YXhtN3N1aloxd01R?oc=5",
+      "date": "2026-12-18T12:12:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-8c9d97fc1f3b",
+      "title": "Slideshow: Vehicles in GTA 6",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vbDRnODU1OFZLUlJZenJiOHhFN1VZbW5nWVdicGRhV2NlUnBpWm45bnNHdndOTlBtOEczaklESjdjbzdfaURpejRnd2laZElaZmQ5cG1MQndnX2tDNWs1UTUyX2doWVQyZlNTRldBQmU?oc=5",
+      "date": "2026-12-18T11:49:36Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-d6de2d25ce28",
+      "title": "Jogador remove o oceano de GTA 6. Veja como ficou",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVVViUkEtSGs2bnRFQnd6TnFaNWgtODhTeU92UEN6RmI0U3lPSVFfaTdPNzh6Y19UeVh2Ry14X3JRcUV1SjZGMjRNNUxjV0VEQ2x3ZWFYcDVkaDdYSldPU0RZaExjTzBta1pDR1VBQWtQTTVaY1NJamdTOEdvbENnZHBhSEpUQVJfYUVCNi1wR2lwYms?oc=5",
+      "date": "2026-12-18T11:49:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-4e7e23eeab11",
+      "title": "Bug em GTA 6 permite que jogadores registrem permanentemente um tanque ou qualquer outro veículo restrito",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2hISUFpejhoZGNhVVlqbHFCTnl0b05FenMyTEFYZmlXbFE4YkVWUWRvbUFLenJDNmVWQ3h3U0NqdDFFeWxURGlWQXl2TW9HWFNMNDA2SGNrbl9wQjlIZXlpZ0dCc1o0UGIwZmRrYktFdk1qTlNZTDFQN3ZJVGl5S0tXQ2V3dEFmdHhTdTlsRzFnaE5fMWtYdk1JRU96NHVvdzN6ZnNoN0MzN3p5MzJMU0lRSzZ0eGJSaGxNSWhGcEZOOFRwMFUxUThSd2pxSUo5VGc5R2FVeXFFd2NCdXZB?oc=5",
+      "date": "2026-12-18T11:28:23Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-99c26b8955c3",
+      "title": "GTA 6: Um NPC conhecido é um assassino em série? Evidências perturbadoras se acumulam",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdjdqcUtmaWs1NlppMGZlcnVJaGU4Q0l4Q0hMSG81U1Jlak8tREd0TVdMa0p0anhvQ3hvQ2hvTjRReDlEb0lNRkpZXzB3LU1uNm0zcWVaeng4VUtvUHBOWUtsbmZ3OUF4OGdQQWFPaXhlVmZ6Q3NFVEdPenE5eU9HTk9iZVNuaERFUTJUckNhdVlHX280ZHVIcUhRZElReXpnNWdMQlBwMEhPRWdfVC0zOWhnX1QwWXM4U0MwU09xTko0MXJyWlpDYQ?oc=5",
+      "date": "2026-12-18T09:22:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-964bdd17d045",
+      "title": "Red Dead Redemption 2 bate recorde de jogadores na Steam após lançamento de GTA 6",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRnZXTUdQemlsY3lOaC1maHNHV3pWdjdQSjl4a1VyLWtpOV9qRGptd0JBR3VvNVNzOXZSbjExMjVMQXJOSHFUc2d3S3NHNkdUdk9OUUp6ckdzdWU1MW1oUklEYVBKVGhKeWpRODNEaVpGWHZvSy1lNktRaG1pWGRUc20zbWNQa19rbUlOUjN2YVV6QTdRVGdqOUNPMlh2R085S3ZEb0tNUlNkUXE2WC1JYWgtMnR5N0xVMXpaRkZ1TUFldkRUb3VhSFlNdF8?oc=5",
+      "date": "2026-12-18T08:26:11Z",
+      "tag": "Lançamento"
+    },
     {
       "id": "n-a633616662c8",
       "title": "GTA 6 quebra recordes, veterano retorna a Halo e mais notícias de games",
@@ -215,6 +278,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-f17dc3dbe867",
+      "title": "GTA 6: comercial explica o serviço Scooter Bros",
+      "summary": "",
+      "source": "Arkade",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRlJkaWpTSHhzLWNLeF9ISUtyQ29jeW5rN1hQVmhaYXNmWW1zTlR4TU9wXzNhUzBLTEN6T1dwTWRXb1RLamJwSlF6VzJwdlFvY3IwNHhxQWVSRjMzRGtrSFVlaVM5UTluSGFNcW80eDRQcENEOGxQYjBPaXRCbm1oLS1CMmVodGJOU3dVd1JpSnhvZDVNaURPaHMtRF9OZTJnblhNNkFIVGV5ektNYTB6MHBQRmdiYWkyRmNRZlJ4ZmdzTHBFb2U4NWViY1FrYlZYSlVGTXcyMDBUMllkRGJ3V1lRX095eGN2dm5ib0hIcXBMbjQ?oc=5",
+      "date": "2026-12-17T13:30:55Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-d6fd8d8320c1",
       "title": "GTA 6: Quem é o personagem mais odiado? Os jogadores têm dois candidatos",
       "summary": "",
@@ -240,6 +312,15 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSjlSVjRPWW9aNU9Jc3lJRGRXUEFXbXZuSU50ZXpNQUZTem1RZEhyM0NzNWNtTUpaQU1UOWJMTE5tc1h1aXd3WTZpc1ZqTlkxcV9MOGMwbWlnNGVyU3BnQmx6RzBSR1Z4QXphQV9uTk0xVDZLNmJPOHY0bmlFdU5maExGSFBlTTktcnhJ?oc=5",
       "date": "2026-12-17T12:44:30Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-4c9786022e6e",
+      "title": "GTA 6: como entregar carros sem ativar o rastreador",
+      "summary": "",
+      "source": "Arkade",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONWxNTGtwSlBpMHpOVk9WN1Q2UXBEaTlwT2VmRWpodGZjSUx6OGFMX3NhdFZoR012NWszVW42WEtsVnBFaUJxRGthQ29GRWxBWThGWGI1aWpqZEVNUmpPQ3pIMGZVRFE5b3M2QnBOVGJaOEVELTFDSzNZQ015TWhHbHM1Tm1aRFZOc0IwRVI0M2FURnVYeV9GOWNfaVZqdUZXajRJUU5LbmpZM1pFMWloUGxnOEVNNVBkTmZzWkoyWmRlTDBFOERwZE9nZ2RDUnlTeFNNVnAtYThIQQ?oc=5",
+      "date": "2026-12-17T12:30:00Z",
+      "tag": "Gameplay"
     },
     {
       "id": "n-6ac6c242d10c",
@@ -644,87 +725,6 @@
       "source": "TechTudo",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOakpxTWZHdkhxdWpsVnF2THdGZ2NkS1V6UmhPbVhHUFBlZkdhV2w1a2pJQlJyU2dvR3dza0pLLXJ4UWpfSlhkYWhvVk5Tc2wwWTA0UzhHT2pLRzQ5bmhyMmMwSkVsSTg1MlJmdmFsazdiamg3cmlrSks1bmZwN1hNYi1LaGUtZEE5MUJhSFJCQUtYTEtneHFVODhyeVRCMk9LMEhJX19VSzFMdUttNDJsWXVjS2FHUWZ2ZEpFMFNsNTfSAc8BQVVfeXFMTkxRZFNDLU1QWTQwbXN3YzZEZXU0UFVSUC1kUmZXQzB4VEYwaVJEWFNnNlloelh5T0tyTHlFMlFja0Zsa1FXQ2VmdjJWVkIzQ3RvQ0JwVDVGcV9weEc0ZkhTZTR0WEJjbl9id200RURTNG5xRFd3N2c3TlVlbm9oNnowa3BXaHhxYVR0MGNkQ2lRMlV2djV3LWhpb1E3c2huY3JaVVdUN2prRjdYS0xrVFp0MGZsLUxQRjVFVm9CVHlWTlpiV1JVcDltenllNlpJ?oc=5",
       "date": "2026-12-15T13:56:20Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-8120a4029115",
-      "title": "Um jogo no estilo de GTA 6 criado com IA em poucos meses? Epic provoca debate acalorado",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTVIxYU1JYmkwck0zc0JsNUFOZ2hsaWE4NEFoZFQyZDF4YnJpNE5PVTMtdnM4cllXbE1ESmVIbWhrV2xkYVJxTXFURXlxVHRPZWFEejdZWmlsaVh1X1ZwUDNyMHVhQVRqUXJzYWx2ZjhFY2hnb0J2WFEzWDZxTXNQb1BmeTU3dGxFanBqVDJYTTdRNU5mUENuSXVaVWlEY0RDRFd6ZDg2akh2RmJuWUtjM3B5TWM1a2oyY09fS1c1V2F4QkRkTDFmZHpvc2I?oc=5",
-      "date": "2026-12-15T13:19:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-12a83a1fa390",
-      "title": "'Esqueço a tristeza': idosas jogam GTA 6 em casa de repouso na França; VÍDEO",
-      "summary": "",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbTFxU0h2eEtoTHNkMndSSjlNV2QtNFBRcTM0cWViUHkwZzdYTk9OQ19UNUlUQ2NwTUZfS3k1TFpMNDkxZzRtRmxRdlkxN3U5WGh4N1U0MmN0azBKRHFncGVRRUVXOEZHRnZnQXVmdnVXOFJ4ZndrOUZCc0kwMW5tZkl2NkF1NUZYc0o5MmF0c3ZtV1RtWWU2LXZKZ2ZEVnFB0gGvAUFVX3lxTFBtbTNZdFVtMHEtVm9EaW9YMGVZT3ZCV2dmUjl2WXFkVE1NYjhWRGthY00wVWZOQUppSTFTLU1JX2ljWUVOTURvc1YzOXNPRnp2SGZFUUxZeGstRWtDaFZmMWwtcHB4QVlYWjVEZzN4cDAyaTBnWFJRakVvZzhIUV9XRDJMS0NzZWdzMkk4VGJXZjJNTndnd1F1TVpteTU1WlI2eGpGamgwOFRmU2NybE0?oc=5",
-      "date": "2026-12-15T12:11:23Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-a476971fa934",
-      "title": "Anthony Mackie diz que jogou GTA VI meses antes do lançamento",
-      "summary": "",
-      "source": "O Vício",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEI5YlB1QjJObnZFOGpXS0FXMk82Yzd5UXhtSTFVSXVkalhJRklnZG9xSGtqTHZDVHNnUDZOOVJWS0JDaTY1U1dnM296aXVmdmthazZzdTZDRnVXNVpBNlB6WlQyaVhJMHViOGlYU0RLVEg5Ylc0VVA0TXFndkxwYnZNSUYtTnUzcVloYtIBkgFBVV95cUxOT242TmVVandQZ1U5aEdzYm0ydmtDdFUzMUpTNTZZN0JJOW9mNDh6UjJCczNad1FvYXpuZUVwVmtwRlg2Y2JYRXVBcUdOQWgtRjVyS3BDSk9kVC1WNmdveXh5MkFsOHNmN25sSTQtbEFZbXl0Zkk0SmUyb05MdTdydFBCcnI2SmRLOXh4ckZGY0wwQQ?oc=5",
-      "date": "2026-12-15T12:09:37Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-acbf176495a0",
-      "title": "GTA 6: 13 melhorias de qualidade de vida que os fãs pedem desesperadamente, mas que provavelmente não vão acontecer",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVi15a05tTFQxTDBLVFE4V0VaYTJlWkVTNFR1UEh2VW5CNzNmRFRYaE02M1BtUlhhc2gyV2ozNnBUUXJSaGtBNjFsY0VleHJJOVFmWElvMmZxMGF6RkJPVFdZd1JRSWpxdEY4RmZVaDBMTXBQQkJDdjNQRUlKbjIyWDlocnZKMV9xaDdtMENVVC0tRTdrUG95RHhBcTMzc25uUDg5Vm8yVXN3bU1rcEo5RXdKQmNQVHg4eEVGQmdOVTJQS01LNHlDYmt5R2EtWVdPVUVoamxPRzIxM0pYS2c?oc=5",
-      "date": "2026-12-15T12:03:02Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-ae56346bfeec",
-      "title": "GTA 6 já roda no carro via Android Auto enquanto jogadores de PC aguardam versão oficial",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnM0UHZiY0tqNGNwQ0dqWEgxTWdrX19wei1QUlViVTFxUl9fSXUwWko0WXE5dVNWVXJnZUdiSmctOEprWEtkWGh1dW54S21CR0tYLVJIakRNcUQ4SHY4R2ZkRktZTllIamp5MlpHa00xb1VybDh3TFNZWktGaWZzbEZiV2RiazdtT1czS0pIc3RNSHM?oc=5",
-      "date": "2026-12-15T11:40:28Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-683763ad166a",
-      "title": "GTA VI motivou milhões a trocarem o PS4 pelo PS5",
-      "summary": "",
-      "source": "MeuPlayStation",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXBDMkFPbWhaanlDc2xwZUxQSmhJb0dXSmg2cFA3LXRLMFIxNVJxRjFuMHJTX1lKRXZqemx2dGphWWVaSjh6a3JZd2JQVVRuUUhuU0hjbUk4N3kwTVFBQkVRODJUNDJTZkdIemRETGp0SDd3b3RHWW13SEdUQ0dpNGI0ZE5lQQ?oc=5",
-      "date": "2026-12-15T11:28:55Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-5511eecac339",
-      "title": "Idosas jogam GTA 6 em casa de repouso na França",
-      "summary": "",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanRlYVp2Qm1JNXN1ZjI3RUxRcXJ0dmYyb016c2tpS19MQjFRRVNXUDJKYkdUUExYLTlnOGxKdWtJY2VKVHlHV0VGcTJ0cm5KR2ZUbVlTY05VMmxvRUhuRlVUNk1zSVpFQllodWZsY3ZRTzFQRHU2TnJ6eXlQd3dJZzh5X0pvdGRGTjBlb3J3MVFSc3U3dktUMFZ0SdIBqgFBVV95cUxQYWVSRXB6SnVaWTUtRHl0bU1qVEo5SmstU3ZsSklYbTN3alh2Tzk4X2luekVacHA0OTlfSjc4Uk14ajhkVTRtWExJS3FDeHZQQ0taSkllSHhfUGdiNmtVV2k3dWpJNzdBWm9UMlB5WWp1cTRwUE1VTGpsV1J4WFFlRDNRdlRoS1p2Xzl6TFdRWUZ0LWFzNnVTMm0weFNEYW16WWFWV2NOVzZKQQ?oc=5",
-      "date": "2026-12-15T11:16:25Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-506d6c437353",
-      "title": "9 jogos ótimos que foram ofuscados por GTA 6 nas premiações de fim de ano",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblg0ZUZrZWFVRkpWenNxYzlTalNmcDgxeGxseDdsQ3MzMnJaeXVOc1hkekFwNGJDUTVkM2IyOHlVQm9RX3RhZE9XQ1RZZFAzY05IbjdSQmdZUUI3NWVJMlZ1MThTRkg0SVdCVlBKdUViUFpPZXU2bkVMaDVBNmgzRVpNY0FERXMyLTEtLVFhZWkwSnIyQjl3dzl4VkZNZjMxV1hfYjNkVnVuUF9tSGFXY0ZFQ3hJcmPSAbwBQVVfeXFMUG9ZVHZDUUY3ZC1WdTZ5eHpMeFBQenZUM3hCMVdtNTdRYlM5cFpQbl9qVlZDaDhONk82WXJlR3d6alJhMnVVZG5vdXY2VE81aXE0Q1Y2S0x5NjRHN1paUWFYcGkyUlhMak9yNmU5cjZ1NHVYZXIwc1FSSGZPWnZ4UThvUm1BMWp5SUNRYmt0Y0RIYkNxdG53OWNTY0lOOVZQYXpjMG5HUFJQZEFJblQ4NVJnR3VieE1UYmRuQ3A?oc=5",
-      "date": "2026-12-15T10:05:47Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-6a86186d94c4",
-      "title": "GTA 6 deixou de ser o melhor jogo de todos os tempos? Jogo perdeu a nota 99 no Metacritic e caiu para segundo lugar",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdDhONFNiZzh4eXJEWjFwcVc1c19SaUgwTkpFS3plN0IxYjN4SndkOEViUE1tYTNybkIzMTVLY1l4SEozb0NOc2F5bmx4NlI3N1lsaWhWQUx1RDh6WkhjWndBbm9QWl9LdFd6bjdtbDFMY2QxUkswRWJ5UWcxcmZ3WEduSkZ4YzR6cmhRTE1IYUtUc0hCT3pTMnltLTA0QTJFWlh0SHBVRDRfZ3hqRUZnVk9JN1F1NlEzTzdEcHpJZFRvbUswclVhUmJxR0M3NnVQZnRpT0FJZUx6NzdDQW93?oc=5",
-      "date": "2026-12-15T10:03:02Z",
       "tag": "Notícia"
     }
   ],
