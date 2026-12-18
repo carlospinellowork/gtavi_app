@@ -1,6 +1,6 @@
 {
-  "version": 202612181925,
-  "updatedAt": "2026-12-18T19:25:56Z",
+  "version": 202612182257,
+  "updatedAt": "2026-12-18T22:57:35Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -24,6 +24,15 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDFCT0taUnlaTExXcW5xSWJkYkliOHJjRDBjOXU5eWU1ZHRqaFNUVUVrM2tHOHcwMm9TeWsxcFNEdXZsdWxUSksxaS1ybDVEb3VuLURMNkRFcnZUTXRXNGVYcVVaT0tTNHpDU2IxUjZDYTR3MEVsMEpsOTJZSHExc1NmTFQ3Y2RtSDQyUXpTU1ByT2Z0N1JaUFBpZksweVl2aXE2TmJmYw?oc=5",
       "date": "2026-12-18T18:32:46Z",
       "tag": "Preço"
+    },
+    {
+      "id": "n-4582bb082cf3",
+      "title": "GTA VI sem console? TV smart permite jogar na ‘nuvem’; saiba como",
+      "summary": "",
+      "source": "Diário dos Campos",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaTRMNmNTcXFEelNsMmFEaWhJTncwcWE0MFNMbHFJYW1PdllVZ002Y1BBYVFleDZIQUIwSzB3U05MMHlpQ0U4c0YzLThTSHg1SlRNQnh6Q0oxU0dfYWN5UUFJNHo3OUMwY0tpWHVENVRhaG5MQ0VhcFBHdktUNTk2ZExnTjhoVmdTRkFkeXZ1QUtOOUNVUGfSAZsBQVVfeXFMT0tzMTI0TlprSUJfMjJYdE1IZFAwdExWOFlsdU1uenY5U1NUUDhfNElwTm9FdDMyMzI3YnhWYmVIMWN1Ym96LU5xQlkxbEV0NEViRF84azFsVThkSVJwc0R4ZEN5UjZvdm0tR05TcWc0dVZoMEU1djV4aFdxUm1FS1lTTW0tLU1qN3NIZl9KdDVDaWd4a0NuSzJ2a00?oc=5",
+      "date": "2026-12-18T18:12:00Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-01b899b31214",
@@ -717,18 +726,16 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMmU4OWcwNnZCaTB4NXZaOWlXd3pUU1h5YkkzNXJmS3lBUHFDM1ctMDdFOU1NOEFlTk5hLWdxSzJCam90enZkNFpqZGttVFI3aWoyVlFFaUlxNDN3LVcySjIzY2hGQ2M0Y1o4Y0c3bWxyZDlfMEc4b2xZMWxuVHpiLTNfbHJkUjFEWlNuUEdqV1M3dGhYOHN6LS0zZzVvTjZ6QkE?oc=5",
       "date": "2026-12-15T19:24:57Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-1b0d27df1605",
-      "title": "GTA 6 agora roda melhor em PCs top de linha do que no PS5 e Xbox Series",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONnpKczdnWkNoNl85WG55ZzFQc3lpUUpDNk1hRmNOSno4WVp0UzU2SWFOZ3hGX001b2U4NDNMSUd1U1ZBQW9YY1RxR0VmeDB3WlFYSERPR2pGWUlmVHJSVWtwU2psOFVUVnc2S1AyWXo2UnRodmR4ZEIyNm96dUlyWnZBeXY0VUhVcUlJVmZVV1ZOOFBtWjhPbEtTTjgwY0Jsal9qeU83azc0cUVaNC1HZ1VRV23SAboBQVVfeXFMT3o4T3RVUDl5TkxlV3BSVklDZlp4VFM1U3ROcWR1ZGZBSFVROXd6RHpCV25kUXVxMVQyeVRpalljMVdUdElwTnFYRzh0dmtYSWJHS0hZR2lobXd0eW5pY3JkSHFpaHNIbjI2NnlfR21OUEpSNl9fS3g0VV93aUg5UlptMjdvblI5NXUya3dhN1RaLXl0VXdmUElSS2hTcTZHVlEtaDc3UENJSzFya1MzMHV1UHJUbm90R0pR?oc=5",
-      "date": "2026-12-15T19:15:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
+    {
+      "id": "yt-9LQyp6pl1HM",
+      "title": "GTA VI mereceu vencer 'MELHOR TRILHA SONORA' no TGA? BRKsEDU comenta!",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "9LQyp6pl1HM",
+      "date": "2026-12-18T21:13:30Z"
+    },
     {
       "id": "yt-2JaC20Z0sEU",
       "title": "a Lucia tomou o SUCO no GTA 6 e deu nisso",
@@ -1003,13 +1010,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "4sQq1H9MjwI",
       "date": "2026-12-03T20:31:36Z"
-    },
-    {
-      "id": "yt-UClR_66cTWA",
-      "title": "essa baleia do GTA 6 não estava brincando...",
-      "channel": "Cellbit Lives",
-      "youtubeId": "UClR_66cTWA",
-      "date": "2026-12-03T20:02:39Z"
     }
   ],
   "characters": [
