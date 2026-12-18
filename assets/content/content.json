@@ -1,12 +1,21 @@
 {
-  "version": 202612180153,
-  "updatedAt": "2026-12-18T01:53:29Z",
+  "version": 202612180737,
+  "updatedAt": "2026-12-18T07:37:10Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-a633616662c8",
+      "title": "GTA 6 quebra recordes, veterano retorna a Halo e mais notícias de games",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObzZDRGZtSl9fenVianluZE5KRmhTYzVIYWVQRDljM3FHaVNlRWtVMGRRZWJrNkVfcjlPT1NZelpmYVJncjVscXc1MlRaaHFFTkNjMFlMa0V3eVpTSXk2WXdSSzBzbUpoNGNZU0wwck9CWW1DTS1RSUFNU2JwREotNk9WTGJ3d3BWQ2ItM3liZEw5UzRFWDFLMEFfV3ZQVFVWaDhGZHh1bm1GQ2VSY1JKT0xScUxCMF9PZUx5SnJ3ejgyT0h1SnB4dmo5RGZyd0g0NmIxTTBQOFZGa1g2a1p6TEZraw?oc=5",
+      "date": "2026-12-18T00:02:05Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-d89ecf7864e7",
       "title": "GTA 6 faz história na Billboard e mostra o poder dos videogames na indústria musical",
@@ -78,6 +87,15 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV0p6REc0SzZycEZWRXk0b2RobnBtRFBYZDRiTGZOU2lBNVd4UUs2TFY4UXNmTTUteHZ2WTdlNnlPdVQzdW5nUW1peEF6UnBpLTJ4eG1SRERieXozXzlaMVZSYVhhV3lfX09UZF9IbWVMd21Dc1Byb2hGZmYzTmstX2ZSMUFUZENBYjdYRnhmQ3Z0OU82X3FhWEcyX0ZPTHU5Zm1teGlqdGM0TzQ?oc=5",
       "date": "2026-12-17T18:28:00Z",
       "tag": "Gameplay"
+    },
+    {
+      "id": "n-a2cd58dba2ae",
+      "title": "GTA VI e Zelda impulsionam recorde histórico no mercado de games...",
+      "summary": "",
+      "source": "Combo Infinito",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHB5MXh1d3NkajdkaWtRZVA3TzQyb05UdjBpRnB3RGtLZThINjRNcXZPeG9kSWpmRTBVQ3lKenlhUi1JSUNEZHhUR19kMktyNjI1aDZSX1pfbTBranJ5TnExWWNqLUN4RkMxaG43VzRDbmEteWlZRjFnMldMUEM3MHJyV0JNZFZWTGZBdWFxbFpYVk9JVWFr?oc=5",
+      "date": "2026-12-17T18:01:16Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-0545ee4f6f1d",
@@ -204,6 +222,15 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQU1MRVlMek9NNldEWXJvWl9vS2oxVzFrWnFsNnJ5RTh0ZlR0b0U0M2ZNTzVFSWtFZzZZVkVHME9JNVZOZFYxOUJ0TXdtMEhDaXFKeVhMRHdsQXJ0NlhZZ0FQME1MMjk3WFhhdkhCa2pvZnBVTDBEbGpxOWdTb3ZXbTRuWVJMRlI3Z0pTZDJyS0h0bHZHNnVaZmFaME1IRy1JLW1NeUtuMTBpV1lzRzY4NnNOMW1VZnc?oc=5",
       "date": "2026-12-17T13:27:00Z",
       "tag": "Gameplay"
+    },
+    {
+      "id": "n-388781bb00eb",
+      "title": "Atriz de Peggy em GTA VI rouba a própria scooter no jogo e a reação é hilária",
+      "summary": "",
+      "source": "MeuPlayStation",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWo4OVNQaWhiRXZDX25HaVN2TXhSa1Z4WnZ4VEc2UmVOMHg5ZzBrZDlPS3BPZGZIQmdZdUlFbWktbmc4b1F5eEFUX2djUlIxWVlzZnFnVDlMV0FJYXRiSm1Nc0ItcWNuWTQ2cmVOUC10bmxISFp0VzhueGZGVXVKaVlPWmRkQQ?oc=5",
+      "date": "2026-12-17T13:07:21Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-e3ed14cb7a7e",
@@ -699,33 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdDhONFNiZzh4eXJEWjFwcVc1c19SaUgwTkpFS3plN0IxYjN4SndkOEViUE1tYTNybkIzMTVLY1l4SEozb0NOc2F5bmx4NlI3N1lsaWhWQUx1RDh6WkhjWndBbm9QWl9LdFd6bjdtbDFMY2QxUkswRWJ5UWcxcmZ3WEduSkZ4YzR6cmhRTE1IYUtUc0hCT3pTMnltLTA0QTJFWlh0SHBVRDRfZ3hqRUZnVk9JN1F1NlEzTzdEcHpJZFRvbUswclVhUmJxR0M3NnVQZnRpT0FJZUx6NzdDQW93?oc=5",
       "date": "2026-12-15T10:03:02Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-d67f1ca79e2a",
-      "title": "GTA 6 grátis na Epic, Steam, torrent ou APK é golpe?",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jbS1pTW13MDF0SUI5ZWRyd3duVEl1MzhGeGptWF9vM013aDBIQkpPM0FBVVIwUGxub2lJNHZkdVNXYXY0TG54blhzVWhiUdIBVkFVX3lxTE1qQl9uNVc4SjREUlBLSEVUS1c2bUp2YnFaRDZzOFJIS1VpeTQ0TFI2YU9kRnNkRUdUNDhkVGJxc1puWHI4Ylk5NnRvVnRkZXEwRk5TNWhB?oc=5",
-      "date": "2026-12-15T09:43:38Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-6681f4350450",
-      "title": "GTA 6 tem versão para PC? O que se sabe e o rumor de 2027",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxSHpxeXQ5Nmh3d0ZUY0R0SUs4Si0tS2VpZGFvbExwS0JoT21NbnpudEdWbkJmcHQ5ZDhtUGtqMm8zbENETDhKZ9IBUEFVX3lxTFA4VS11Vy04VkhIUWQwdzlBVEN3RkI3b1h2OS1BRXh0ZjdQeWhRRXJ6RDdFUUNUc0hfT1FRbHBWdV9Md2VMZFBPeTBLUkl5TUxu?oc=5",
-      "date": "2026-12-15T06:06:56Z",
-      "tag": "Rumor"
-    },
-    {
-      "id": "n-b0442dfcd3fc",
-      "title": "GTA 6 tem online? O que se sabe do multiplayer, do crossplay e do GTA Online",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KNjQ4ZkpnbTNld1J0ZWc5THFiOXk0XzhMNFBIbjhNaDQ5Y1hiUUttM2VxRGU5NDNkdi1pbWQ1eW1USmpWQkhSU09TN3B5d9IBVkFVX3lxTE5BWkZHSHo2MEd0bzhaSjFJMDdtZVNSVF9yVnlkdnotby15NndvQm9KVlFpLTNkVHc4WTJobnQxb2hkbEdLUW9xM0xmMkV1NmRfVHZtMTRB?oc=5",
-      "date": "2026-12-15T06:06:56Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
@@ -933,6 +933,22 @@
       "date": "2026-12-05T05:55:16Z"
     },
     {
+      "id": "yt-L96yUYLC_BA",
+      "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
+      "channel": "IGN Brasil",
+      "youtubeId": "L96yUYLC_BA",
+      "date": "2026-12-04T07:37:10Z",
+      "approx": true
+    },
+    {
+      "id": "yt-Ze7INSsTKeY",
+      "title": "Como funciona o relacionamento de Lucia e Jason em GTA 6",
+      "channel": "IGN Brasil",
+      "youtubeId": "Ze7INSsTKeY",
+      "date": "2026-12-04T07:37:10Z",
+      "approx": true
+    },
+    {
       "id": "yt-atq1UC342QM",
       "title": "CELLBIT JOGANDO GTA 6 E O MISTÉRIO CONTINUA",
       "channel": "Cellbit Lives",
@@ -994,20 +1010,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "zwMOeQZtSn0",
       "date": "2026-12-03T16:31:32Z"
-    },
-    {
-      "id": "yt-I89Eyg1SQfg",
-      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "I89Eyg1SQfg",
-      "date": "2026-12-03T15:00:27Z"
-    },
-    {
-      "id": "yt-oiTUflKjZBA",
-      "title": "a VIDENTE do GTA 6 quebrou a QUARTA PAREDE",
-      "channel": "Cellbit Lives",
-      "youtubeId": "oiTUflKjZBA",
-      "date": "2026-12-03T14:30:56Z"
     }
   ],
   "characters": [
