@@ -1,12 +1,30 @@
 {
-  "version": 202612192046,
-  "updatedAt": "2026-12-19T20:46:58Z",
+  "version": 202612192340,
+  "updatedAt": "2026-12-19T23:40:50Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-392972f4f8a7",
+      "title": "GTA 6: O que aconteceu no primeiro mês de lançamento",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbnQ5WV9ZX2g2S2lsb0phRUdmZzB4N3dQMV9MalF4bU9HRUtrei1fTG84dUhCVUZjOGNLb0s2MHJjQzU2UDhidXVubGpUQWRjT1BEd2dqUjlwb09mdnIzb0Z4NTJELV9GeTFqZWdhLVExM1ZObDZOdk9BSEpDSm9hZUMzVnU1emtfb0dfSVhxY3BRT3ZxajBnNXJDcFZKbkRIZUNyY1RManA1R09EMEIwRlpWZFUwQWxLVk02NGxCa24wWkVYMWJkUnZSY3lUVGZYV2JCMndQeWUzQQ?oc=5",
+      "date": "2026-12-19T23:06:05Z",
+      "tag": "Lançamento"
+    },
+    {
+      "id": "n-de3ca626ba1f",
+      "title": "GTA 6 completa um mês de lançamento; saiba tudo que aconteceu com o jogo nos últimos 30 dias",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQclcwODRxTi1mZU44TnY3VHhXRFEzUWlmZkVhVEQ0LVdIbVlkcmRTYVNSWHdud2tWNlRaR1BYbWo5WlB3dWZFVDh0UE1aNGVhVDN3SlI4VndSMXRlVFNEd1RjMDdubnZCREI3azBlMkdMVVgxTVh1cFJETktCZzZNN0JSSWZiTF9jODJXQ1FzSnJZU0ZfN29BckRONWNfdmgxWVNIeTZxS2F2RTBNamNDZUhXakFiSHZBOG1EOXpYMW8wUzM0RGhUN1Q3Tnl1TXfSAdQBQVVfeXFMTnVGMmNkZXVkMWRNUmFvV052QV9tNG5KRHJ6QkhMZjhTcUJnWm1SOXdJdTQyMEZlcTZiUjhFMzVlRl9YaDItTTlTRVY5V3Q4Nm9iSXEwX1BxSWZiTmRoS0Z2c2hSeEJJOWIzSUcxMzlwLVVQNlNNbWpfYkhZVmVwVno3S0RyMklobGZXVE0zSVdDLVhxS09wTFIxWVVwUXk2elNvUGxKSjgyQm1IcTRjMHZ2aEJmbG5oVVV5SlBnMjBSSnlyaGVCZjZia2RQaGU1NkdqeHU?oc=5",
+      "date": "2026-12-19T23:00:00Z",
+      "tag": "Lançamento"
+    },
     {
       "id": "n-f0253edb0ac5",
       "title": "Análise | Detalhes que mostram o realismo de GTA 6",
@@ -708,24 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTU9mTnF6WEM1N1pjOUF4MGU5NjM2WTZRN2dIXzdmajVsb2ItUk1EYndPR3JnUWlvNFN5S0ZsSHFoanhYVzNwSXhleTd5c2xpQXRGeUFJSDB3djNhZ25XWmdFNFM1XzktdWxrUm1Zbkk4TFJsaUdLQWJkSWhZUEgxZ3VKUnhxa3JwZFppV2p5S0FVbS1PWE11dl94eFRkY2M?oc=5",
       "date": "2026-12-16T19:22:18Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-53b6b1f109fc",
-      "title": "Primeiro speedrunner de GTA 6 terminou o jogo em menos de 24 horas",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYUV5VUd2MTF4QWxqa0lBdVJSV2xNTG5PWVhVeXNfQ2U1VWxVQ2dKM05HbU9jaFRDRXMtbjN4RUlodWJERUNUVXJ3cmxWX3o1YnhqNDhVaEZQSmNtclptVTNRbk94akxTbklJZGtpbFo0VUdjbDI0SUxPSzRRTmdLbHdUV0djdkJielNhb004cy12RmxvN1hLMXJVb0JWVlE5aVV3UzljUklSTmhzbVdSYXJn?oc=5",
-      "date": "2026-12-16T18:28:21Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-3ebe5392c3ba",
-      "title": "Recepção morna de Vingadores e Duna mostra que GTA 6 é o lançamento mais importante do ano",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUNaLW1Xek5EUm9taGNDLXJyUDdGcXRTM0ZLWGl6X25xNWZ5ZE5RMHdpdlBoeklZbVVYX1JIdG03T2JKdGJjajRXTnhwRXFsc1JGT1RMc1p2WmN5VVFKZDB4QjEwaGpLX3pXQUs0SXNOWDJpbmdCTGNRenJHSHdWYVZ4RlRvUllnYTRqT1NOQUJXLVlMMjNUQm9ZeTNYSW5LSlN1T0x0N08xbUFjWkVZZk9Zb3JIdGJWSnhXelJJdjZxU25JOWwyOUs2Wlk2QdIB0wFBVV95cUxNM19ncExKcUVQWFZBcXQ1cXNONDRxRVNtSDMya2dXWnlVSklZOUdaZi1OdVNuQXJIa1ZmQWtoS0I2UGFFTlJ5YXo2NkJSZUMxOXVjU2pIY01JRnpNb3VuS0FnT0c3Qko5WV9FaWhJZ3Vnbm1EcWFSU0lRYlh5SjUwRkh6R3VWU3Uwa0tleFRRTjNXZXBaQXZJNTNZWG5GR01yOWpPNll0YmhLQUlsaXpBTFZ4RHpENmEyOXl4RlVBY2dMVVFIRnJzTkg4TU12MUNGb0N3?oc=5",
-      "date": "2026-12-16T17:30:00Z",
-      "tag": "Lançamento"
     }
   ],
   "videos": [
