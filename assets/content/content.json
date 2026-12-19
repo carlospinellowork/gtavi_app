@@ -1,12 +1,57 @@
 {
-  "version": 202612191746,
-  "updatedAt": "2026-12-19T17:46:56Z",
+  "version": 202612192046,
+  "updatedAt": "2026-12-19T20:46:58Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-f0253edb0ac5",
+      "title": "Análise | Detalhes que mostram o realismo de GTA 6",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeG8wRVNaTTB4R3JLY2w0NjRWeFVoaUVqS1J4UERlcW5HNnpBT184cGJIY1lJMGlZTGZpOE92VHYyWDk2WXh2d3VLR2hQbDVSOTBBcEU1VmpBenlsV1p0SlRTMVlib283dzN5V2g1bFByTnE2N252dDlyRThWYXNnSEk3bXlwTm9fUTl1ai1FdGZobGlwOWhidFB3?oc=5",
+      "date": "2026-12-19T18:16:43Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-168c4d86ad54",
+      "title": "'Fuck These Hoes', música de 'GTA 6', é lançada oficialmente no streaming",
+      "summary": "",
+      "source": "Terra",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUEhRcU5JQkQ5ZDNtWXNRUkRId0Rkb203RlQyWkRta295QmxBbWtJQU03NEpVVVl2ODhTUUI0WVFBVUFOaGtjNElJWkZJUTROeUVPRmtpNzNXd2dBejFmQUhGblVlVWZDcVBvRWp2UUJPVXlPUFNyX19HeV9xYnAzTUxlNWlwdXZfUUxtQ3p5blBvZnBlbkY4MUJMNmRNc0oyWHA1bl80TUwyOWdjUmxuZEE5Szh5TVUxN3JURWFFSm5SOGN0dEVmWHplRnZsTWI1RTJZU2RScnhub3AwQ0wwMTRRRUpiM0ZzRWc?oc=5",
+      "date": "2026-12-19T18:07:00Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-0342899cd918",
+      "title": "12 detalhes que mostram o realismo de GTA 6",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjZaMFlOZmt3VlQ4S0pxLXkwNFlLTk52Z2tTUXdSTUJlRjgtUW1aWWpYTkc0X296SEpxWUY5cklLVVNEUWM0VDFPTFgzRHR1SEMyaGNRR0hQV2lhbTJuc0NVN096XzNORTZLY050NnQ4ajJRbnEyc09VV2RseUZEbUNJZnZuOEE5YTdta0xLMNIBlAFBVV95cUxOUFppWl9xQkdLeEV4Q3FiaGFlR0JDZzl4T2lkSlltV1NGNzBFa1hodktpWFR1NGZGaWlpdlhTLXQ3QzNSMHRXWjFaY3pTWDJ0SUFWVm9jNVFMR0FrUFZhMldQNXRIOFNOMFNzSXo1M0hHaTl5M3JxRWtmc2NwRjc1dnRhTWU2ajAxdXFURXJ6OGZoTzZV?oc=5",
+      "date": "2026-12-19T18:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-e120f5deacfe",
+      "title": "GTA VI: 3 locais secretos para conseguir armas, dinheiro e um relógio",
+      "summary": "",
+      "source": "Pizza Fria",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX25iN0JNOFY1MDNudW9CMmNwMWJWbHdEX0g4VnRNS2x1bE5LZlFOZ0dLQnl6Y19GMkZ4NmU4S3czNWJVZ2FfWkM2ZExIVG81aXhTTjlvM1Q0cmMtaW5CaFB2ZTFUQmFUQmZyYW9ReDNtbXpqQ1hPLWZ5QlFKQ1JQcA?oc=5",
+      "date": "2026-12-19T17:54:42Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-878c9e7714c9",
+      "title": "GTA VI: onde encontrar os furries e conseguir a submetralhadora exclusiva",
+      "summary": "",
+      "source": "Pizza Fria",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94c3ZxY1hRUTQyZ3UxYmhvUHNhQUZmSUwtLXVUekZuWS0zUV93NXpMSnN6cHppSEFhMUY2NklFQXhiZ00zYlhyUVZld2pFRldVQ1RiUkZNT1V6LS1PUkhmd05VZGNkR2ZiaDN3THYwN1pic19ubnYyU0tlSWg?oc=5",
+      "date": "2026-12-19T17:46:39Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-3e61ad050646",
       "title": "Top 5 Arkade – 5 coisas que faltaram em GTA 6",
@@ -681,54 +726,16 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUNaLW1Xek5EUm9taGNDLXJyUDdGcXRTM0ZLWGl6X25xNWZ5ZE5RMHdpdlBoeklZbVVYX1JIdG03T2JKdGJjajRXTnhwRXFsc1JGT1RMc1p2WmN5VVFKZDB4QjEwaGpLX3pXQUs0SXNOWDJpbmdCTGNRenJHSHdWYVZ4RlRvUllnYTRqT1NOQUJXLVlMMjNUQm9ZeTNYSW5LSlN1T0x0N08xbUFjWkVZZk9Zb3JIdGJWSnhXelJJdjZxU25JOWwyOUs2Wlk2QdIB0wFBVV95cUxNM19ncExKcUVQWFZBcXQ1cXNONDRxRVNtSDMya2dXWnlVSklZOUdaZi1OdVNuQXJIa1ZmQWtoS0I2UGFFTlJ5YXo2NkJSZUMxOXVjU2pIY01JRnpNb3VuS0FnT0c3Qko5WV9FaWhJZ3Vnbm1EcWFSU0lRYlh5SjUwRkh6R3VWU3Uwa0tleFRRTjNXZXBaQXZJNTNZWG5GR01yOWpPNll0YmhLQUlsaXpBTFZ4RHpENmEyOXl4RlVBY2dMVVFIRnJzTkg4TU12MUNGb0N3?oc=5",
       "date": "2026-12-16T17:30:00Z",
       "tag": "Lançamento"
-    },
-    {
-      "id": "n-44ab7f2d9397",
-      "title": "GTA 6 com IA? Executivo da Epic acredita que jogo poderia ser feito em meses",
-      "summary": "",
-      "source": "Pichau Arena",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS1QtOTBrNEtMMEhzWUllVTlaOG9EOEt2WDF2eUJKUE5idHFDS2Z5V0R5eDRpUVRWb2JBclF1Y1hzTmE4MjhvcURxc0ZTOHFYWDFSUE9JTVR2RzJVNzRxNzJSajdJOVktOTdjcFZjNEZLRWRyOWl2LUl4SjM3YVhjajhEQUY?oc=5",
-      "date": "2026-12-16T16:22:41Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-b63cc0b8b914",
-      "title": "Mercado de games no Brasil cresce com estreia de GTA VI e desempenho da Black Friday",
-      "summary": "",
-      "source": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUJ0LVdrZVFNOTNjdFFPaDlXN1ZIV2VJRENJZVM1TkNqXzQyamZnUTNJWTFpdUpnMUY3OElZRklTdVJlQUthaFgzNThwXzdnVTQ2dFNhSHIyQlN4ckVJb29fclJMUDBkaGs3QWk3VUJBNmxsUWdoQU9KLUpfMlVPNGgxTmpVcEV3MkgwRXpsQzVGcWpKYWJ1YkdJLXdWMHVQWHhUYUVrMlppRGg3Nzl4V004ejRjNGxYSVlsbw?oc=5",
-      "date": "2026-12-16T15:30:04Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-195ca7212a1a",
-      "title": "IA faria um GTA VI em poucos meses? A dona do Fortnite acha que sim",
-      "summary": "",
-      "source": "Exame",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUxYcTQ5YWlWV3l2ZmlBTEdRcGd2ZVNBcXlKd2JuTjdXNkw1SHFEYVhSak5laDdsZ0tpbVVuNTFUQU1NTGtqbFpzWjE0STZ6ZDhya3hFUVVkWnl0TWJTREhWSTZqdGVvZTEyYkVNb1RVeC03ZTJkTVZQU3ZJU2tfeEZIMExLb2RxWVR6TTlaZ1dUSVA2N1diTW5ETmg2UU1ZNXRnbHFkZGxNZ0p3OXVN?oc=5",
-      "date": "2026-12-16T15:18:25Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f622d509c657",
-      "title": "Para jogar GTA VI: PS5 com leitor de disco ganha cupom no AliExpress",
-      "summary": "",
-      "source": "MeuPlayStation",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTQ3Y1BTcUlxQVNISVgzeU1zdHVULWxKQzd2eERvN1haenllbnc2dTh1YmdQb3RMXzZLem56OThHU3NVXzdkaVlwRlU1WEVFb0hfbnpobEVpRXJsQW9RbUJ4VTJnUjIycWFaeGRybXVEMTFoU2w0X0xTTmkzZXdCdA?oc=5",
-      "date": "2026-12-16T14:39:32Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-610219087966",
-      "title": "Se você está com dificuldade para entregar os carros de Randy em GTA 6, use o RydeMe para uma entrega tranquila",
-      "summary": "",
-      "source": "Arkade",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOelVyUUtYbV9Ec19KMDFJQWpNSm9FR1A2R00yZ1VfOWl4QUNuTXRFMnpiSndSUTdyaWVfd0VxamYybll1bDI1bE5VNmVBMmFIeFlLREIyYWUyN0tkSkVfTm5xOTU0cVI5V3B2RXBFSzNoZnBEeThZdDktdHhzSEVJWWZKV29CNUs1TkJBUzh5bV9kTGxKaURwVUU4MXJIVEtBMy1INFBTLVJ2aXRHUm9VYU1tQjBNSjBxSXR3bHpjdVd1MWRuRW80UzJsaGVwdw?oc=5",
-      "date": "2026-12-16T13:30:00Z",
-      "tag": "Gameplay"
     }
   ],
   "videos": [
+    {
+      "id": "yt-h6Nnror7K_4",
+      "title": "a IMORTALIDADE do meteoro era real no GTA 6??",
+      "channel": "Cellbit Lives",
+      "youtubeId": "h6Nnror7K_4",
+      "date": "2026-12-19T19:04:53Z"
+    },
     {
       "id": "yt-BLro6gIO6Qc",
       "title": "NUNCA pare o carro nessa estrada do GTA 6...",
@@ -1003,13 +1010,6 @@
       "channel": "Cortes do Flow Games",
       "youtubeId": "-T0OOFL-9W0",
       "date": "2026-12-03T21:30:09Z"
-    },
-    {
-      "id": "yt-gz158hs37Y8",
-      "title": "o novo apartamento do cellbit no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "gz158hs37Y8",
-      "date": "2026-12-03T21:02:20Z"
     }
   ],
   "characters": [
