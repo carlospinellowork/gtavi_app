@@ -1,12 +1,30 @@
 {
-  "version": 202612190154,
-  "updatedAt": "2026-12-19T01:54:52Z",
+  "version": 202612190718,
+  "updatedAt": "2026-12-19T07:18:27Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-2c87bc34ce15",
+      "title": "Emerus em GTA 6: veja como conseguir um dos carros mais rápidos do jogo",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdVJveXpPeGpmNnBhN0dMNDlyYmk0dld2aGZxNElld3Z1d0FLcDA2UkpLWWtKQ2VMWWxNLTk3TnBWczFCNDVpWVNSM1VIWW1RRWkxLTN4V1Jxal80X2JQS2ZvR056bFljQVlCeHI1QVJtendvNzQ3TlZSbmhCLWg1c0IwNGdVaUtqMHE4eHZJLURxVlI1ZGF4R3pzSUt5S1J6RzhNbTUxcFQ1cEVuVG40cVdTRmFBQmFtdHY4VTBna3ZnY3c?oc=5",
+      "date": "2026-12-19T05:02:01Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-da3b36fa8673",
+      "title": "GTA 6 é eleito melhor jogo de 2026 pelos fãs do PlayStation; veja todos os vencedores",
+      "summary": "",
+      "source": "Adrenaline",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZWEyR0k4SmsydEJhWnVQZE1USWdzbE5aZXZ6YjhRV3QtTG1xeUtYMTVZMEc0RXNJY2NWek5RaFB4enJCNGRSNlJMem1TMFNXaUpyT2dteDZsV2FINzBtdF9Rc1A3ZkVUekl4WE5RVGJfbldzNDVDeDJoUWFBYzhsRi0wRFhGRTJJSGpFYXZ2dnRSelY1TUEtRWVSWWwybmY3dGZIWGdmMURfTVl5V1V1SFRWdzVfNnNhcEpoUC1B?oc=5",
+      "date": "2026-12-19T01:56:00Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-e11ee8301d87",
       "title": "Após um mês, GTA 6 mostra que é um dos melhores jogos já feitos, mas ainda é um videogame",
@@ -59,6 +77,15 @@
       "source": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2d1OV9NRFJHamh2S1JGeFVsZkVMYkpXbXBZODVPMTFrQ1BVbGQzMk9WZlQ2QkJVRUo4OVcyN2JlTFJ2SmhSSUs5amtpcExXQUxFMTFVUFhTT2o5aHlzQzdlR3lvV2JqdEtra0xRQmxHWWdtZnpadWlfaVk1MnNma3NlWnlmZFd4eWFPcGFqVDVNS2gtQXR1M1BvYzBGVG9MYWNvSngtTVZMVFpFd3RlcUI5LVQxMll6aEU0M196LW1jTlNmdW1PNmdOeGR5VmhUdVBF0gHYAUFVX3lxTE1HMmh6b0dLVjRXd2p3RjJhYUdjQUdrWDNrek02amxJYnRSUlhvTF94TG1RVGdPZkg2d3JTR3FIZEYyaGxfb3RHcHFNRnpiOUw3T3dPbmtyUWU1SlJtdl9aLTVQTm5pSkhrcTNoUmZJV1FLRmtTRG1jNnBzM0dOMFREbFBSUlNqcjB4TWtQSUFxZ2dTZGNxNi1iSEg0Z0prT0pXX0xjV2VxMjhldlh2YWVfcnl6cDFEM0RSUW1qZGVLbTJJSTU4UWN2NGp2ZjhoRFUyTDJLdjI4Yg?oc=5",
       "date": "2026-12-18T17:17:44Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-e9997b7d1ef9",
+      "title": "GTA VI no Xbox e mais: confira uma seleção de jogos em oferta agora",
+      "summary": "",
+      "source": "Olhar Digital",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVV80WUZoMmp3WTFNZFdMSHR5QjBZcFNmOC1rUmVfdVVKbmZqbmNOQUJ4UTlOeDYwMnltMHFUTHJEaTZtMHlVWHhyaWpqMDZOcXdPWWcxc3RiSkgwT1BDX3VzTHlVTFBhLTh5NGQxVkhmdG1hWjluRFlmWFRkek95SW5vMF9hQ1R4VWo2UFFGbkJybG90WktjWlBLbThKc3hsczNwbGkyRnFLemVHUTFnSHM1YWo?oc=5",
+      "date": "2026-12-18T17:06:05Z",
       "tag": "Notícia"
     },
     {
@@ -698,33 +725,6 @@
       "source": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHk2UXBSRkQzLXp1bFFNdTRoWkg1dmR5V3VaWXZQWFBxZnZSNzVGMUtMeXEtdXRFUVBzMVhaYng0b1hWalN3VjZyLUtkRkZIcmpsODJFRmdoQXNkQkdpVlpDSmZmSnR3YmZMV2k1SmpRT2pMOHgxNnZ6bktVSWZGTGJvd21abUFnWUQ5XzdsUE00VVMxakZVeDZLMDFSNnU5aWh6RG5kM1czNDl1OEgtSlg1cnRkYWtKUGlNTNIBwgFBVV95cUxQRGxkQlEtOXgyLWJXYTI4a21lYThLMHhSaE1ZYmRvdHpXeGFQS2xSSHpnQW1ETkdlNzdBUWdvdS1sMm9xVGNiSlpCVFBnUER2ZHNyQUhsS3Q5UXlNQzNZN2loazRaNzdDRi15QlY2VktxX0hQVFhwdUhXalJEdk1RYmdsVXVqYUlyLTcweUprVzAyUnpnTjRQc1lqeUxkN3hHMk4yMmVGWWZFaDBBT2liblJfbkl5NDZKNVNRUldLSjlYdw?oc=5",
       "date": "2026-12-15T21:00:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-889cb2b01338",
-      "title": "COO da Epic sugere que IA poderia fazer GTA 6 em poucos meses e gera revolta",
-      "summary": "",
-      "source": "Omelete",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd2VXU2tPWXVoaGg0cS04WWp6MUx6TGxIWktjRXJNX3JzMS1GOXF0TEpIekhsSmI4TXVlY25jSUpIWWF5WEZvWTAydWlOQUpGR2llcS1jZWJYeFZQMThRMU1vTDBNVFNjSXZESE9HR1dIMHYzTzZySlR3VzJ2RE45TDdpUm02U19CRlN4WVp1WWI5a1pwT1VpR3RCZG9NMTMy?oc=5",
-      "date": "2026-12-15T20:26:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-7df38b581f33",
-      "title": "Mistério de GTA San Andreas revela pista escondida sobre GTA 6",
-      "summary": "",
-      "source": "noveen.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmE4S18wTGhOeG8zb3hUbzBOTm5nTzNKSEZPQ080d2lGdFhkRGl2U3loTXFDN2Z0d09IZlkzVWZOWktrUVdRUlI4b25NX2ZoY2UtWUV1NElxem11NFZXdThtVl9PMjdhTFhDY1RWc3p3QU5aUFNFM3hucWNtcjloT0kzQWthc1NtalF2Z1hmTWRGbENLYXZOSTh4V0tZN2Q4SHc?oc=5",
-      "date": "2026-12-15T20:16:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-55c8388c47ee",
-      "title": "GTA 6 aprimorou interações com NPCs após aprendizados com Red Dead Redemption 2",
-      "summary": "",
-      "source": "Combo Infinito",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMmU4OWcwNnZCaTB4NXZaOWlXd3pUU1h5YkkzNXJmS3lBUHFDM1ctMDdFOU1NOEFlTk5hLWdxSzJCam90enZkNFpqZGttVFI3aWoyVlFFaUlxNDN3LVcySjIzY2hGQ2M0Y1o4Y0c3bWxyZDlfMEc4b2xZMWxuVHpiLTNfbHJkUjFEWlNuUEdqV1M3dGhYOHN6LS0zZzVvTjZ6QkE?oc=5",
-      "date": "2026-12-15T19:24:57Z",
       "tag": "Notícia"
     }
   ],
