@@ -1,6 +1,6 @@
 {
-  "version": 202612182257,
-  "updatedAt": "2026-12-18T22:57:35Z",
+  "version": 202612190154,
+  "updatedAt": "2026-12-19T01:54:52Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -730,6 +730,13 @@
   ],
   "videos": [
     {
+      "id": "yt-BLro6gIO6Qc",
+      "title": "NUNCA pare o carro nessa estrada do GTA 6...",
+      "channel": "Cellbit Lives",
+      "youtubeId": "BLro6gIO6Qc",
+      "date": "2026-12-18T23:03:24Z"
+    },
+    {
       "id": "yt-9LQyp6pl1HM",
       "title": "GTA VI mereceu vencer 'MELHOR TRILHA SONORA' no TGA? BRKsEDU comenta!",
       "channel": "Cortes do BRKsEDU",
@@ -1003,13 +1010,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "gz158hs37Y8",
       "date": "2026-12-03T21:02:20Z"
-    },
-    {
-      "id": "yt-4sQq1H9MjwI",
-      "title": "o resgatador de animais do GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "4sQq1H9MjwI",
-      "date": "2026-12-03T20:31:36Z"
     }
   ],
   "characters": [
