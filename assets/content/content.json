@@ -1,12 +1,30 @@
 {
-  "version": 202612191327,
-  "updatedAt": "2026-12-19T13:27:52Z",
+  "version": 202612191746,
+  "updatedAt": "2026-12-19T17:46:56Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-3e61ad050646",
+      "title": "Top 5 Arkade – 5 coisas que faltaram em GTA 6",
+      "summary": "",
+      "source": "Arkade",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVUs0cjN6am93VmhDNEstMDJtNlhTelFrenk5cDVBVTBEYnJHdEcwTEdXMjExRnFrRzd4d0g0WEJWajBhOUtadWY4YkpkNkM4WXRUanpUSENEU2p5Z0w3QkJMWE1VMklISG9wem1uT2pSNmQt?oc=5",
+      "date": "2026-12-19T16:00:12Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-c1a0db5037c4",
+      "title": "Fds - O que esperar de GTA 6 em 2027",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWdMRDgxLXBMeTYtMDJ2NURlaDJMU0ZKNDdqQXExUDNCVkZzMjVFVEsxUW1MLWRHbzRFZk9vSUxKblg5cGpYUGZ0R05RakxudUZ0X3ZFSHVISHJ4eDF3MEROdHRyTGZVX0VOYnZ1d3FMSmYtd1hjWHMtYWNyWGU2ZmxRQVhiSE0?oc=5",
+      "date": "2026-12-19T15:04:26Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-1a4771e70ee2",
       "title": "Indústria dos games teme futuro pós-GTA 6: é provável que os próximos jogos de mundo aberto sejam insossos",
@@ -708,24 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOelVyUUtYbV9Ec19KMDFJQWpNSm9FR1A2R00yZ1VfOWl4QUNuTXRFMnpiSndSUTdyaWVfd0VxamYybll1bDI1bE5VNmVBMmFIeFlLREIyYWUyN0tkSkVfTm5xOTU0cVI5V3B2RXBFSzNoZnBEeThZdDktdHhzSEVJWWZKV29CNUs1TkJBUzh5bV9kTGxKaURwVUU4MXJIVEtBMy1INFBTLVJ2aXRHUm9VYU1tQjBNSjBxSXR3bHpjdVd1MWRuRW80UzJsaGVwdw?oc=5",
       "date": "2026-12-16T13:30:00Z",
       "tag": "Gameplay"
-    },
-    {
-      "id": "n-f3c7fcd5a763",
-      "title": "GTA 6: como usar o RydeMe nas entregas de Randy",
-      "summary": "",
-      "source": "Arkade",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOelVyUUtYbV9Ec19KMDFJQWpNSm9FR1A2R00yZ1VfOWl4QUNuTXRFMnpiSndSUTdyaWVfd0VxamYybll1bDI1bE5VNmVBMmFIeFlLREIyYWUyN0tkSkVfTm5xOTU0cVI5V3B2RXBFSzNoZnBEeThZdDktdHhzSEVJWWZKV29CNUs1TkJBUzh5bV9kTGxKaURwVUU4MXJIVEtBMy1INFBTLVJ2aXRHUm9VYU1tQjBNSjBxSXR3bHpjdVd1MWRuRW80UzJsaGVwdw?oc=5",
-      "date": "2026-12-16T13:30:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-08243c04af20",
-      "title": "GTA 6: jogadores descobrem mais uma forma de ter dinheiro infinito no jogo",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaHhSS3pMMXE5aUdXSG15UmhSSHBFNFdLSmV4VWVSOTM4R293M1FxSFBjdXpyOWJUelkwSEJCaHk3bHZ0M3JvQU9vQTUtQzY0R2w4VjN1SEFoLUhWejR0QWVEeUFLRmtCX21YSThTMk1mV01zVVFLT3QzWGw4RHF3blBieUZxd2NGQTFIUWdzUXZxaEY5eGQzUVN4NTJWS1MxZGtnWGcwbFBWQlE?oc=5",
-      "date": "2026-12-16T13:07:19Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
