@@ -1,12 +1,48 @@
 {
-  "version": 202612201930,
-  "updatedAt": "2026-12-20T19:30:20Z",
+  "version": 202612202259,
+  "updatedAt": "2026-12-20T22:59:39Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-5e690bc5cd29",
+      "title": "GTA 6 Online: vazamento indica crossplay entre PS5 e XBOX, cassinos, barras de ouro e mais",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMVVCTEozY2N3b0N2bmpDWUdXUF9hcHN0clkwcmJ6Z0FmZWs5N1RxOTVBUnNvZ0RoUTB1bEVrdHgyQ040M3R3RG9Zd1pZbGhzcVpJZHRRamt1V09PR0FXMlZBQXpRUXFDdlZURE5XQWhwUnJGWkFwV3A0b0NSLXdQQVI2Mm9GNEctcWlkWVZEMWRlMld1NXdqZlIzcEJfWXViVU1wdk1HWjZRdEVh?oc=5",
+      "date": "2026-12-20T20:50:22Z",
+      "tag": "Rumor"
+    },
+    {
+      "id": "n-606dec0f4cf8",
+      "title": "Irã proíbe venda de GTA 6 por violência e conteúdo sexual",
+      "summary": "",
+      "source": "iG Último Segundo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVFNcU1wc3pPRWtzQVNyRnV5dkdUVHFNR3pJZmJmTk5sd0hLb2ZCMTlybm9hMkVSYncwU1ZlcUtibHpySldLdUI3SHNLRHFOTjZnbjViZTVFN2ZxMmRhY1c2RVY1RGdYaFJ5b0JHdWRrNE1ENkFaSGZhMEgzbmU3bzRFNEZhdWRwekJsaFNaWjNhOG4waExMRWNNd3VTbmtNRkgxd3NzVFpyTW5GenljVNIBtgFBVV95cUxPdXBUMmJuY3c0OU82Y0JOajVib25sWnlIRzc5dE1TN2ZMUk41VnBtM0dRdy1rRWJEczR6OERBZ1Q2UEhkZ3ZXX2FPdVVjelVGY3h6aG9SeTNaNmwwdkptaEZ6UzAyX0t1c2UyT25TV1psTlVXdDFVMklMdm8yclRQcHpiTzRxdFNZS2tYdm9ZZWhtdTNhNjMxVndzbVozRDEzcjc2T2t6bGl5NlZzVnVwZ3d6RVNsZw?oc=5",
+      "date": "2026-12-20T20:45:00Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-989ebdd31929",
+      "title": "Irã proíbe a comercialização de GTA VI por considerar o conteúdo inadequado",
+      "summary": "",
+      "source": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUC1jLWZGMnNyRUEzN1VYRjNqUnlJUGZXX0JGNHREMV8wT0tIM1gxQ2xmT09obmpLT29pbnBQa1ZXUElER2I5MHZyekFXSW1qYmUwcFBzQTdpejZUaExWY1BrREFVdzdIWmY1R1hCSDg3VUpaLWFuMTUxQVd0RDVaejlLZ2NKTXoxQXViZmpMM3RJbUNoTmVZTW1oVWpGSUgtZmlER0V1U1ZmdTQ2cWtEcUR2alE2dU52ZlNGZzNTcmVsblV0ZlBLUXd3RDg5RWF5ak1vZmw1cDVoUzluckE?oc=5",
+      "date": "2026-12-20T20:20:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-1580b95afe97",
+      "title": "GTA 6 arrecada US$ 3,79 bilhões em 24 horas e estabelece recorde no entretenimento",
+      "summary": "",
+      "source": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVllUXdLTkhoUC0wak5sQ2hQUlRWbXk1NjNuWGlLUHFKYnZQTVE3QXdFTTVRU0RBelFyTkVhcUdwaUtVSDQ2eF9LWnRwN0E2WHRRQ0l2Mmh1aGYtVnllNmY2RkFuM3NvUFl5WEM4UDhTcmx2ZlJhU0U5a1Bpa3VJOUpmdWRleUM5bUJnd2I2cDRwY1hpZnFzQXJzRFN4U24wZUZqQ3Q0aExhVTBaZUQ3OXNZb3ZQVWJNQWpVc1RQVWc?oc=5",
+      "date": "2026-12-20T20:00:00Z",
+      "tag": "Preço"
+    },
     {
       "id": "n-80d6f5cc7044",
       "title": "Irã proíbe venda e distribuição do jogo GTA 6 no país",
@@ -33,6 +69,33 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUdueEJlMU96QTVVakdVZEVEUTZZLVVjZUhoNEROZ3ktVHphVGppeGR3THRibjBfbVl1S3hRb0tRMWhXbm5tMk1ScUw4aWhEMElCYkpHQ2lqQnFkR2UwSnBBZ252QnVEOC1za3NBdFRUWnF0TVpBZUt0SHdESHFvc2tFZnJ2eHoyZ1FsczdWbkFoczVFb0phN2diWFJEdzExaHFqVjFKZHQxdk0?oc=5",
       "date": "2026-12-20T19:00:00Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-aff196991518",
+      "title": "Autoridades iranianas proíbem a venda do GTA VI devido à conteúdos inadequados",
+      "summary": "",
+      "source": "Diario de Pernambuco",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRGg4aWFwd2xQbTQ1cmpUblRkUlZUYjQyOGM1bEptS2lvTGFDbE15OHhfZlhtT1p3bWhhN2dsV1M5Z1ZLd2p4ZDJSUV8tRkFrSHhxYUZlR01aU1pmT0s4MDZCRzVJbjZKbGJ4aHpLME90OGVJUkJnN21BeE42VEc2Tl9kQ0VnOGRTNDBYTWtYUVZHSVh5anFnRk5SMktDSm03bGtoY0RXVFdfbG9peGNMbG1tdExCN1h3ZlNKYVdfUkotdzNjSzJQRWFjS2o0V3A4ZEZlSl9RWDg3akN0?oc=5",
+      "date": "2026-12-20T18:38:26Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-036eae4ec22c",
+      "title": "Irã proíbe venda e distribuição de GTA VI alegando excesso de violência e nudez",
+      "summary": "",
+      "source": "Termômetro da Política",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaWRnQzF2c2FLOFA0bkZQWG1IQVFmNjJMN192UWFVeXpscF9WX2ZPckU1MFVVczJkc0JVWHJDZzhmZWFEdmE4SnZSMk1KSlNGWnR4NU9yMURxVXNZLWJjNWh3bTQ2LU5ldXBIMW9RRmYzVGNTbndPTGJCU19sTGppTldwN1EyT2tHM1QzYmcwLUdvQXFQYVlJWmFaOFFzUWNydG52S0NqQUV6WUZiS0lNVXF3aGdnc2U1RmlkQW1BTVhTX1hJN0FYUmNGYm1GUllKTlJteEViYnRCZlY3OE1lZ0RUazlyN1hB?oc=5",
+      "date": "2026-12-20T18:21:00Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-b8099219f014",
+      "title": "Fãs usam IA para rodar GTA VI no PC antes do lançamento oficial",
+      "summary": "",
+      "source": "Olhar Digital",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWlI0VTlPQ0d0TGw0X3J4RzZUdWUwY3QtQmtQM0pPcFFvT3RZUHhmaTIzWEJPV2xXb0VaTFZBOWxDXzVDb1VoX0VoeWhibjEzMFdhdC1MQkYtRVFCSk9sRm5xaU1lRXZJZWphMC12c2ZJMXJfeFdsSElJdUIwLXpzaFhwYTRpeHh0WUlpanV4N3hDeW1EYXVma0F2anJPTHIzMGI0Ym5hSFNmUmJMa25UNjQtbDZ3WTZPcWE5Vg?oc=5",
+      "date": "2026-12-20T18:04:00Z",
+      "tag": "Lançamento"
     },
     {
       "id": "n-18b67847f3de",
@@ -359,6 +422,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-506d6c437353",
+      "title": "9 jogos ótimos que foram ofuscados por GTA 6 nas premiações de fim de ano",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblg0ZUZrZWFVRkpWenNxYzlTalNmcDgxeGxseDdsQ3MzMnJaeXVOc1hkekFwNGJDUTVkM2IyOHlVQm9RX3RhZE9XQ1RZZFAzY05IbjdSQmdZUUI3NWVJMlZ1MThTRkg0SVdCVlBKdUViUFpPZXU2bkVMaDVBNmgzRVpNY0FERXMyLTEtLVFhZWkwSnIyQjl3dzl4VkZNZjMxV1hfYjNkVnVuUF9tSGFXY0ZFQ3hJcmPSAbwBQVVfeXFMUG9ZVHZDUUY3ZC1WdTZ5eHpMeFBQenZUM3hCMVdtNTdRYlM5cFpQbl9qVlZDaDhONk82WXJlR3d6alJhMnVVZG5vdXY2VE81aXE0Q1Y2S0x5NjRHN1paUWFYcGkyUlhMak9yNmU5cjZ1NHVYZXIwc1FSSGZPWnZ4UThvUm1BMWp5SUNRYmt0Y0RIYkNxdG53OWNTY0lOOVZQYXpjMG5HUFJQZEFJblQ4NVJnR3VieE1UYmRuQ3A?oc=5",
+      "date": "2026-12-18T18:35:56Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-c3137392f8fc",
       "title": "GTA 6 vende mais de US$ 5 bilhões e se torna o maior lançamento de um jogo nos EUA",
       "summary": "",
@@ -654,78 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXNzN1ExdTBtTTg3czNSOENscGx2Vng0RldjSlNIUDNIQWVlWGVVQTZhN3h6Q3g0RGVsSGFXODJvYjdLZVFMUTFjbV9HbWpNQW9tc3BkQ3JNTWduakpmejU3Rk1nak9kcDluQmxHTEVnVmVuYkQ5ejczMTRMRC1qTDBOZjhQT0wwM0RYMWFvaXJCcjk5Rm0xeURRNTNCTTI1bUdwWDlBVFVudFFiSTBRY1hkNmhhdTR5VlM1bXV0TlJFakJj0gHKAUFVX3lxTE9qb3BnYU9FSXA3QVZELVRiWDNQcXg1dUNqYlNieFRQLU12VzJadm1mSnN2d0hTcjRRMloyTHg0S1A0N3hDV3NuSE9BY0I1R1RMTHhrRVllQ0M3Vl9fQ0lNWmUxWmZnS05PbUNjbHNhU2J2SzVlNG1td2JnamM4RDFYc240cGd0YVlnTUJ2MXc0RTljWkM0UFkwZThVWVIwOHR2aTUzVUlSNzZHQnd6NXpfMTFFcUJ6MnR1bldYQ1RMU1NtekpDckNqQ3c?oc=5",
       "date": "2026-12-17T16:30:00Z",
       "tag": "Lançamento"
-    },
-    {
-      "id": "n-894d755acea4",
-      "title": "Sensacional: GTA 6 conquista idosas em casa de repouso na França",
-      "summary": "",
-      "source": "Tenho Mais Discos Que Amigos",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU1I5dDNXNElYREI2c2VJbkNTX3hKVVV6TFZxbzNyMkZOZjRRSnRGdzZIR25LSjdmT0oxbi1weGx4NklmcWVON1ZjRmhyNFN0Y1RidUFiMlREcDBCX2trV3lCbGYxVXpkd3dHbnRSRHJCc3UxU1l1TjdmcDJYbFNQQ1VQc0hhRUFMVi1Cdk5R?oc=5",
-      "date": "2026-12-17T16:15:28Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-d4bc2cbe3359",
-      "title": "China proíbe GTA 6 em sites de transmissão ao vivo, mas jogadores ainda encontram maneiras de contornar restrição",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUENEOTVua2VUVzFIM3dXMUFmcFBmQ2xTV2l4S3ZKU2R2dTBWZFdEdE5QYU03c1RLY21pOUg0RmlKTTQwaGNmVVlTWENscmJZVXVVeUdhRjI4aDFtcmN6WkllOU1WblBNaVNjN1lXQ3Uxa2JJQkZjbmRKcFR4Qm1sT1J4a2tJSU05aXFQRGt6MnU2a1BOSUl4dHNXMnJma3RqVDVySm5sRTNmcndVRi03OGxEb1ZGLW8yT2xpVEQ4OHJxN1BXTmR0NDUwUF8zQTd3WVpoRmxsYlVKcmVtZkhR?oc=5",
-      "date": "2026-12-17T16:13:23Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-8887df3c9261",
-      "title": "GTA VI domina rankings de consoles em novembro e lidera lançamentos do ano em receita",
-      "summary": "",
-      "source": "Valor Econômico",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNXzgycE5Ta0U1UXpzSTFrUDdqejZVeVVUYjlsbk5Vc2dfQkRaT0NWbTl4VnZGdlg2YmJ2bFQtRjRxS1JXclNCRmtWaGc2cnZRcE1SUnEzOFRVOGI1MkJZQTRmVl9FZzlVcl9OMURKTzIxQnd0UnpkNjNzT1QtdXo2T25Eb3l5Sm9mTWpFX3pnQmIxQjBfNlBycm9NczNlOXcxWjBNZ2VWbkJTZS1tYXQ3QUVSSVRCR1dIM1pkOFBGYkVHMlhaS2JZQ2pBdG5FOTdVNXZNMjZjakFMNVnSAeoBQVVfeXFMTUlCQ0ktUllwWWEtSGlBNDQ4YVByZzF2Z1dQTzFtVk1JTmsyX2NrQ25NTWR3b2xGc0hCbktoTWFVOFpWWWhxSm9XcUREWFlGWm1WZ0dkWS1LLTB1UFJ1WENxbTNfX0I0dHhlUmJVdS1vMk1mOGNUX3FveXhQLWRXNmZEQXRSR2ZWX1BZR1NFRFl4aERSeV9IYlVpU29FMldxM3IzUkhidllYeWpJc3hzaWNXWGJESDNjRkVXMUxIbGxTRm1ZX3h2Z1g3UGhrTWtoeGkteXcyWHgtVXVzYjltRXdlb2tEa1lCcUdn?oc=5",
-      "date": "2026-12-17T15:36:45Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-01d691b27ec3",
-      "title": "GTA 6 é zerado em menos de 22 horas",
-      "summary": "",
-      "source": "Arkade",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0JLcmNVVjBocU9FUEZCOGlCemR4NzlFLXhBamp6SzRoeGNWeDRYYTl1bnNmRVd2ZDZGNTY4bFRrMkZLczY3bmtyZEE1N1ZYU193Z05jMUVHZ3Z3TlRWM1NlWkNaYmNkSU95WGFzamRqOUxoTzBScVpzVjlTTkJwNXhtX3JPbXp1cU1MMWdneDZ3cV8waEtKM0VWR2YydnE2Z2c?oc=5",
-      "date": "2026-12-17T14:30:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-0f1e5c17c763",
-      "title": "GTA VI e Zelda fizeram mercado de games bater recordes",
-      "summary": "",
-      "source": "MeuPlayStation",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTTBOTmU2Slo2WFNGQzRKeFYwbmJ2OVlKMDlXYUZ5dmw5MkI1cVB2X0cyZ1BGdVlOTlNRY2dKaFFQOUhGUmxwSFlNanlyUWZwZm5iLWd4Q1RXZzNFMmNCQzVMeGc2cDhnVm1nU3NXRk1XV2lTSzVPLXJYa1VZM3ZxVzVHLXFNeXBXTWItZGln?oc=5",
-      "date": "2026-12-17T14:22:25Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-91c816af2518",
-      "title": "GTA 6: jogador zera história em menos de 24 horas no PS5 e bate recorde",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3I5YTRpdGlmLWExYU5SSHhyZFQ5bmtUdkFhTXE4SXlWTE5FUXY2dWdMVXhIMDZWMDVMNlRoZDBWQW5UQ2NmX3NzV2dpTlBvbUpnWWxMUFVhWGszV3dzZWtINEJhbU9LOTdkcjN6Tkd0NmJPT0hGTFRnQk9BVXZjeXdCa3ZTLTNyNHdQV0ozeUY1bllaWkVOdEthVUdMU3BsbHpuaGhB?oc=5",
-      "date": "2026-12-17T13:50:40Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-86abcf574b47",
-      "title": "GTA 6: jogador zera história no PS5 em tempo quase impossível e bate recorde",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3I5YTRpdGlmLWExYU5SSHhyZFQ5bmtUdkFhTXE4SXlWTE5FUXY2dWdMVXhIMDZWMDVMNlRoZDBWQW5UQ2NmX3NzV2dpTlBvbUpnWWxMUFVhWGszV3dzZWtINEJhbU9LOTdkcjN6Tkd0NmJPT0hGTFRnQk9BVXZjeXdCa3ZTLTNyNHdQV0ozeUY1bllaWkVOdEthVUdMU3BsbHpuaGhB?oc=5",
-      "date": "2026-12-17T13:50:40Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-42a6ebb8ab80",
-      "title": "GTA 6 é banido das principais plataformas de streaming na China",
-      "summary": "",
-      "source": "Adrenaline",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWlliVk1nNnlVY0thZ08yWWt6U293ZFJvWkdEUkN0eUJLd0dROHc3djhydm5OcktHUm1sZFVveDVKbXR6Y3MzYW5SbkhmU284bE9CSHJ1ODhyOUVBMUFBaUFfN1dTWnNBZ3Mza0t4UXhFSXI2bXlVY1FESDdJaFdQMEdsVUdUQkxuaVptVlpRVHU5UW9ZcXVLcGExMzNFeldVRGc?oc=5",
-      "date": "2026-12-17T13:46:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
