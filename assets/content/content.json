@@ -1,12 +1,39 @@
 {
-  "version": 202612200309,
-  "updatedAt": "2026-12-20T03:09:38Z",
+  "version": 202612200937,
+  "updatedAt": "2026-12-20T09:37:49Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-6974078b5d97",
+      "title": "Irã proíbe videogame GTA VI por conter violência e nudez",
+      "summary": "",
+      "source": "O GLOBO",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGRzUzBORkRLai0wdWUzeVlkLS1OUmhjNnRxZFRldzlMTUR0NjI1dmNVZGxxODY3VDZYaXFwbDFPbDJ5TXpzTmxJNUJ2cnNVWUlPV1dKNU02a3ZKRmRVM2RGLUd2X1NnbGxNekVERTcyQnQyUHYtZndURldlMjN3OHRqZ2laQVl3SF8xMWhxTUJja0JKazEtdGlWVHhNTGJjbDljX3BqaVB4T21sWmRsOGI5elFUNElhX2NyU1ZyMVgzeDVH0gHTAUFVX3lxTFB0UDgyWXNnMXI5ZE41a01wN1Bhb3hZUXFscUxPamRyU3JrZDZrT2xEblA5QndCYTMxTXJnRDRKZGl2Mlh4WG02cUdUSTBSdTNEOHNhTXJ1cElucGtSa1JpQnRVSW9QeDk3OHh2bHRGRFVxZ1loTkFBbUhpblRIcGlDSTMtMFpmUmN4UUR5LU1mNVNGSTNDT2pUbWZ6aFMwVlF3c2M1OXZkV1Y5OVkyampwUzZsM2d1TV9qcjBQOXZHWDV3cmpBajRLTGNVZnFOTnNUSEE?oc=5",
+      "date": "2026-12-20T07:11:48Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-797071afae0e",
+      "title": "GTA 6 é proibido no Irã por violência e nudez",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPazY0b0Fpa0JpdlFfM0hwT1NRT3lBSm81cjBSMUd5T3JYQXBpM0RnZG52RTdHbTRnR2dRYzM5ODc2TUlGQWp3ZlNlOXpFVUUzUVBKMU5OWmVLbzdSZXhhMkpwdWJqeFZIYnBkTUViaGR1aFQxRTRRbWRDOXJiU3l0cEtrZ2l5cjdXUkhxUXR2dmdyZ1BNbnfSAZsBQVVfeXFMT3ZLTHpySVBJbWFhQWkyMU4tYVhYakxlMzVpbWFhd0hydTM4Vy0yaWloR3FlOTFydHc4ZENhT3pyWkJqQlJiOTBSOHFlOE1hVWxJVFRPb0V6cXJoeEdZdXRkMUVFdGgtdU9ocnBPX0JnOTVQYko0MEo1WUFabTRfWkJmRFRUTFZnT2FxajNFUEdFZ1RhSGt2cm5oeHc?oc=5",
+      "date": "2026-12-20T07:02:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-4c07ffe216d3",
+      "title": "GTA 6 Online: quando será lançado? Tudo o que sabemos até agora",
+      "summary": "",
+      "source": "Pizza Fria",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03amJvSmRtN1dva016Sm5NQ01UTERuTi0ybDFBOGRrWUp4bUpyRzVCdGtaMXljQy1sSjRCZ3hkVnV3SWhadUE4LUNqb2lHTXhnRE93ZWZDczNKanZEakVRNWZ0YTltU3I5YXVzVVhIWjJ0dXlnRlMtdw?oc=5",
+      "date": "2026-12-20T05:59:35Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-392972f4f8a7",
       "title": "GTA 6: O que aconteceu no primeiro mês de lançamento",
@@ -60,6 +87,15 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX25iN0JNOFY1MDNudW9CMmNwMWJWbHdEX0g4VnRNS2x1bE5LZlFOZ0dLQnl6Y19GMkZ4NmU4S3czNWJVZ2FfWkM2ZExIVG81aXhTTjlvM1Q0cmMtaW5CaFB2ZTFUQmFUQmZyYW9ReDNtbXpqQ1hPLWZ5QlFKQ1JQcA?oc=5",
       "date": "2026-12-19T17:54:42Z",
       "tag": "Gameplay"
+    },
+    {
+      "id": "n-bdfe5d65e271",
+      "title": "GTA VI chegou: aproveite as melhores ofertas de jogos Xbox agora",
+      "summary": "",
+      "source": "Olhar Digital",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2c3bUkwSEg3cExCQ001ek5BanhEWmhPM2NOWHVRTVpXWVIzT0JfN0VoR0tZSEtlQ2lFTks4X2JLYktOc0kwN3BWOG90MkN4Vzc4UWw1VUdJaURYLVhZMEFGY1RHTFQ3bU9QNUduMlE1cXRaRU4xMmNGdGFjanR2dXYxbDNpa0JCNXV5M1hDS0FRcVlBRXZtczFvdG9SSXUybk81WktjSldFZmZkSVlIMQ?oc=5",
+      "date": "2026-12-19T17:52:17Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-878c9e7714c9",
@@ -689,42 +725,6 @@
       "source": "GameHall",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40anMwWFRPOC1adE1CWVVXOUNfSHRyMy1TWEgzc0ZNWkxpRTViYXNzMXhiZENON28xNEswUlFRV0RLQk5STmYtUmdPQV9KcWE0Tk1tWHVka1JoZ9IBYkFVX3lxTE9uYU56WTQ4c3BzLUxrRl9LSmlrYmxSNklXZ1IwSnpoX2pKRXBSdVdPS2lZN0djbVh1LTd0WHB3ZVBEanh5VzFPNkRXZ1cwSG8wLUFtMDhPQWVUN2VBaklKLVBn?oc=5",
       "date": "2026-12-16T22:10:48Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-5c45dfc21633",
-      "title": "‘GTA 6’ pode ganhar modo online em 2027, diz relatório",
-      "summary": "",
-      "source": "Rolling Stone Brasil",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeGt0SUtNalU1a3UtQ3h5RlBpVm1HY0kzcWZRMHYyVXVyczNreWQwQlM3N0NkdjUyb0hLQlBoQld1UDZuTnlUSkVnU3Atc0lGdkFxcVpyZVVPYTlSaWdkQTVFZEFXR0JwYzIyUnlMV1NyQ3FndUJaR2N0YzJhNTNwQnF6a1FzcWMySnlYQUhPVERrSENu?oc=5",
-      "date": "2026-12-16T21:20:48Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-3a459c3a0dad",
-      "title": "Quem é Lucia do GTA 6?",
-      "summary": "",
-      "source": "Pichau Arena",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DS0JiaU5lalJzYTZSWTJOV1VfZzJ0WkxuVUdFZnhaOFZCU3g3cEdfM29yUjJNMks1SkEyYV83dnZFYTFVaFV5WnJrckNLaW1SNW5yWVNmLTB2ak1kUHNUeHNYVFJhTS1sbVBF?oc=5",
-      "date": "2026-12-16T20:54:48Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-551513f664df",
-      "title": "GTA VI ganha oito prêmios no The Game Awards 2026, é eleito Jogo do Ano e chega a dez troféus",
-      "summary": "",
-      "source": "Agora RN",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfX29QUUFlNHk3aVdBdUxSS3g1WHJBdzVJWjlPYWdsMUpjQnVkblV6LUswNnNfZXl5MThtQk5SRmtKZVY0QXJTXzFQelFJX1haTkNuN25qN0J2VmxHelNGdXhndUkzS3lzZWRyeQ?oc=5",
-      "date": "2026-12-16T20:10:00Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-4b202951f3d5",
-      "title": "GTA 6 | Como pegar o Zorrusso lendário de pintura exclusiva",
-      "summary": "",
-      "source": "Cromossomo Nerd",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEE2UmxGUHpxd1Atb3hsTEd5MFdzZThTTHRBUmNXVWZZM3RqVjh2NldVbklSZDlaR0xEdTVLQVlCNzZfV0I2enEwWDNldE1fbG1JNTd3SjBJVXRNM0xqSkNkVUduWFdGTThnZnRmekxXZkhQVzFEMlBENWVsSGkwUDA2UzBpaEpTemNzNmg1T2dPVEVr?oc=5",
-      "date": "2026-12-16T19:55:41Z",
       "tag": "Notícia"
     }
   ],
