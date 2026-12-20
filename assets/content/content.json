@@ -1,12 +1,48 @@
 {
-  "version": 202612201529,
-  "updatedAt": "2026-12-20T15:29:39Z",
+  "version": 202612201930,
+  "updatedAt": "2026-12-20T19:30:20Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-80d6f5cc7044",
+      "title": "Irã proíbe venda e distribuição do jogo GTA 6 no país",
+      "summary": "",
+      "source": "SBT News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFRBN0tDZi0tU0FscmR3SDZHUk5Ua2tHTlhzUUJERFQ1SlZSZi0yUzBFWVNuanJGaHNrV1A1WjdmS0JRT3hEUDBMdXlzeEN4RkVad3lEM0hnM0U3TmpIdUFId09WckV6YkxqUWVwdUF1ODRSMkVUVURpQmNxU1p3Znc5Z3BNc01zWE1GSHo0Zi1XVGtIV3hKWDdB?oc=5",
+      "date": "2026-12-20T19:14:26Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-2db3f63a04ba",
+      "title": "Irã proíbe venda de GTA 6 por cenas de violência e nudez",
+      "summary": "",
+      "source": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNWVqazZsel9KdUppX1BOaXphUF9RWFRzSkJ5NnFnM29Jc0g2RXBJRUl5NEhJUFRiVm1XUlk4aGNaQnUzX3FiUEVYRVh6MFRmcl9tUlRucWxXWmh5VXZ4ajRqZkxKZzVtWDg0alF5M0x6cWpUcWp1d1dVT3RlZFJuMFkwM3h5akdYZGEwLUNQQ1l3ZHVfaWV5Q3FjNjkxVmZNa3ZaUjFtX1BLZThLbU1KR3A0OWJxTDJQRjVqQml6ZElGaG9BOFBSM0Y5NA?oc=5",
+      "date": "2026-12-20T19:10:32Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-84d7f6fa1743",
+      "title": "Compra do GTA-6 por menor de idade pode levar à responsabilização de pais",
+      "summary": "",
+      "source": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVUdueEJlMU96QTVVakdVZEVEUTZZLVVjZUhoNEROZ3ktVHphVGppeGR3THRibjBfbVl1S3hRb0tRMWhXbm5tMk1ScUw4aWhEMElCYkpHQ2lqQnFkR2UwSnBBZ252QnVEOC1za3NBdFRUWnF0TVpBZUt0SHdESHFvc2tFZnJ2eHoyZ1FsczdWbkFoczVFb0phN2diWFJEdzExaHFqVjFKZHQxdk0?oc=5",
+      "date": "2026-12-20T19:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-18b67847f3de",
+      "title": "Irã proíbe venda de GTA 6 por violência e nudez",
+      "summary": "",
+      "source": "Poder360",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUFg3bWlMc0lLYXhCS2dRN2dESXFoRjZ3V3JjbVJsRUdwblF5blR6YUJvUnlRMnVtZjBvN0ctTW5ZTWJvUWtkZmw4elQxTWVqZldKSUVNX1BRZzRDMVl5blc4MmJBaUVGWWhtRnNiM2tMTExlMXhESFppaW9laXdiMnNua0NzMDRoTXM5WVFZa2lfTWo5M3RDdW9fMm4?oc=5",
+      "date": "2026-12-20T15:43:09Z",
+      "tag": "Preço"
+    },
     {
       "id": "n-83453dfce049",
       "title": "Irã proíbe venda e distribuição do jogo GTA VI no país",
@@ -23,6 +59,15 @@
       "source": "Folha de S.Paulo",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSTQ4WXB1U1dMd2pyZUpCamF6SzlUNjlweERmcklmdVltLXJUeC1raEhkWGNwOU10NEVnckFpV1VEUEJ5UUo5MVZhVTNUWnpXRE9TQ1ViQjV4THBXbWVmVFRtdERmMFpqX1lfR0pWUHFmeU01MVkxbUdpc3JDVllmT214SmdvVXdneVg5VzBRWDNJQk5aRlFLQmVlVk1JQm9tbjc1N1RpN3BZNHUtb0N2c01oeDRCTnljMmhFaVRIQXN2U3BEeWtrcU5oUk9ud2Jn?oc=5",
       "date": "2026-12-20T15:00:00Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-24ffa2a3fc5a",
+      "title": "Irã proíbe venda e distribuição de GTA VI por conteúdo de violência e nudez",
+      "summary": "",
+      "source": "Rede Onda Digital",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdG5SQUtYaTZNa3RMUU9lUlcwenpWek1hbW5xWktEU0ZhVTNKQTVFZWxPZVV3dU1uTFZ6OU9JaHFfQi12YXZrWHI1NmpzVWp3R21OMXotZDRXR3BpU3huVWZQTVo2N2loVEdMNTdyX3VHLTZzRGlxWmpfRzhPX2liUVh4a0k3a1dMNER0eGFBaWdiYk9idTZnMzM0Tl94Z0JUTGNSemFXWWJUZnA0S3BpaTg2LVRmNGo4?oc=5",
+      "date": "2026-12-20T14:48:00Z",
       "tag": "Preço"
     },
     {
@@ -230,6 +275,15 @@
       "source": "IGN Brasil",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRk9zbDNmOF94TGxscUF5TGFxbXhJb3c1T1ZtTDRyN1R1T1VhV0t5ejhKaHduNHpNVDBja2czeFZKRzRyVi1GM2lGYjNpdWxUenM3eXRXT283TVZEd0d6WjhzR0N4dWVFS2QyUmF6NDZmVWs0THdVZ3Z5THRLdWp3eUdkamNSWmwzTVFiT05mQTJwNTBVUFdDQ3l2cHpLb0d0RUs5R1FXa3dySERwb3dXU2ZiZmkwVldJNUNodXdaNGVwNzFVV1NnZ3U0TkY0N0VPa1RWZFNsUmh5c3cwX28w?oc=5",
       "date": "2026-12-19T13:03:24Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-f57e6d7c732a",
+      "title": "GTA VI é eleito o melhor jogo de 2026 e entra para a história dos videogames",
+      "summary": "",
+      "source": "Coluna do Meio",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzVKYkNTVWFOakVuZS1PeWFKdE92eExtWWVnQU1WR2VLalN5Zm1ETTVldlEwSVUyaElYNEc5RFVwQ1NJbmNPdnV0RklZVE5xV0RXOTc3UUs1TllQUVdscDlSMnhJZXZOT3RabFdjRTFIaWtpTHZ2Y0dPUlV0U2dHcHhsT0pLMklZYTNLR2FaNUxKa1o1Z1dkdlczVFlkcTR1Yi1tbkdpeU9aaG4zS0JOUXpZdEpNUlk?oc=5",
+      "date": "2026-12-19T12:50:39Z",
       "tag": "Notícia"
     },
     {
@@ -672,63 +726,16 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWlliVk1nNnlVY0thZ08yWWt6U293ZFJvWkdEUkN0eUJLd0dROHc3djhydm5OcktHUm1sZFVveDVKbXR6Y3MzYW5SbkhmU284bE9CSHJ1ODhyOUVBMUFBaUFfN1dTWnNBZ3Mza0t4UXhFSXI2bXlVY1FESDdJaFdQMEdsVUdUQkxuaVptVlpRVHU5UW9ZcXVLcGExMzNFeldVRGc?oc=5",
       "date": "2026-12-17T13:46:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-c50f67f2bfda",
-      "title": "Recorde: jogador completa speedrun de GTA VI em menos de 22h",
-      "summary": "",
-      "source": "MeuPlayStation",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xeHJGR3BaY3NNV2tQQkl5TGxMbUYzbllrWnJWVmtMSV9TX0tCQnJDWlNRMFVGXzFFRzdRb0EtTTVRdHVwcUQxWFFFanVtblZFejdaRGRpZjZqQlRVNnYzYkNGeVBITms3R1Q0OFpNc3Y4a3BLcUoyLTRCemJtQQ?oc=5",
-      "date": "2026-12-17T13:39:46Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f17dc3dbe867",
-      "title": "GTA 6: comercial explica o serviço Scooter Bros",
-      "summary": "",
-      "source": "Arkade",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQRlJkaWpTSHhzLWNLeF9ISUtyQ29jeW5rN1hQVmhaYXNmWW1zTlR4TU9wXzNhUzBLTEN6T1dwTWRXb1RLamJwSlF6VzJwdlFvY3IwNHhxQWVSRjMzRGtrSFVlaVM5UTluSGFNcW80eDRQcENEOGxQYjBPaXRCbm1oLS1CMmVodGJOU3dVd1JpSnhvZDVNaURPaHMtRF9OZTJnblhNNkFIVGV5ektNYTB6MHBQRmdiYWkyRmNRZlJ4ZmdzTHBFb2U4NWViY1FrYlZYSlVGTXcyMDBUMllkRGJ3V1lRX095eGN2dm5ib0hIcXBMbjQ?oc=5",
-      "date": "2026-12-17T13:30:55Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-506d6c437353",
-      "title": "9 jogos ótimos que foram ofuscados por GTA 6 nas premiações de fim de ano",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMG15UDBZdHhiUDBGTjVRN21Ld0FWeDhMdml2VGFPR2ZxOHFDTmJNUDlxM1pYalpLRVlIelRHa05WRXNabFJfZzJPWm9oQ2loMEJxZjRjTlUwY1ZNWkZnSlpRVEcyV3ZlclVQQm9ZVFI2UnNLbHJ1MjJ3NDJrTXRUNG1uVlplQVEyckh0TGtiZTZtQ2RZamZXNVo3ZEd1dVJMTmVZekFTaUhGc3hKcThYTVQ4amh0LW92Tnd1WkhyT2tBdw?oc=5",
-      "date": "2026-12-17T13:30:39Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-d6fd8d8320c1",
-      "title": "GTA 6: Quem é o personagem mais odiado? Os jogadores têm dois candidatos",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQU1MRVlMek9NNldEWXJvWl9vS2oxVzFrWnFsNnJ5RTh0ZlR0b0U0M2ZNTzVFSWtFZzZZVkVHME9JNVZOZFYxOUJ0TXdtMEhDaXFKeVhMRHdsQXJ0NlhZZ0FQME1MMjk3WFhhdkhCa2pvZnBVTDBEbGpxOWdTb3ZXbTRuWVJMRlI3Z0pTZDJyS0h0bHZHNnVaZmFaME1IRy1JLW1NeUtuMTBpV1lzRzY4NnNOMW1VZnc?oc=5",
-      "date": "2026-12-17T13:27:00Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-388781bb00eb",
-      "title": "Atriz de Peggy em GTA VI rouba a própria scooter no jogo e a reação é hilária",
-      "summary": "",
-      "source": "MeuPlayStation",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWo4OVNQaWhiRXZDX25HaVN2TXhSa1Z4WnZ4VEc2UmVOMHg5ZzBrZDlPS3BPZGZIQmdZdUlFbWktbmc4b1F5eEFUX2djUlIxWVlzZnFnVDlMV0FJYXRiSm1Nc0ItcWNuWTQ2cmVOUC10bmxISFp0VzhueGZGVXVKaVlPWmRkQQ?oc=5",
-      "date": "2026-12-17T13:07:21Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-e3ed14cb7a7e",
-      "title": "Pela primeira vez, jogador termina GTA 6 em menos de 24 horas",
-      "summary": "",
-      "source": "Eurogamer.pt",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSjlSVjRPWW9aNU9Jc3lJRGRXUEFXbXZuSU50ZXpNQUZTem1RZEhyM0NzNWNtTUpaQU1UOWJMTE5tc1h1aXd3WTZpc1ZqTlkxcV9MOGMwbWlnNGVyU3BnQmx6RzBSR1Z4QXphQV9uTk0xVDZLNmJPOHY0bmlFdU5maExGSFBlTTktcnhJ?oc=5",
-      "date": "2026-12-17T12:44:30Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
+    {
+      "id": "yt-Ycl1pTmiDzc",
+      "title": "25 anos esperando pelo ÚLTIMO SEGREDO do GTA 6...",
+      "channel": "Cellbit Lives",
+      "youtubeId": "Ycl1pTmiDzc",
+      "date": "2026-12-20T16:06:08Z"
+    },
     {
       "id": "yt-h6Nnror7K_4",
       "title": "a IMORTALIDADE do meteoro era real no GTA 6??",
@@ -1003,13 +1010,6 @@
       "channel": "Cortes do Flow Games",
       "youtubeId": "_43xRSClfSI",
       "date": "2026-12-03T22:00:25Z"
-    },
-    {
-      "id": "yt--T0OOFL-9W0",
-      "title": "JOGAR 1 BILHÃO EM QUALQUER ESTÚDIO FAZ UM GTA 6? A DEFESA À ROCKSTAR!! ft. ⁨@CanalPeeWee⁩ #flowgames",
-      "channel": "Cortes do Flow Games",
-      "youtubeId": "-T0OOFL-9W0",
-      "date": "2026-12-03T21:30:09Z"
     }
   ],
   "characters": [
