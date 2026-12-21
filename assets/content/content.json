@@ -1,12 +1,111 @@
 {
-  "version": 202612210820,
-  "updatedAt": "2026-12-21T08:20:11Z",
+  "version": 202612211803,
+  "updatedAt": "2026-12-21T18:03:22Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-2a1895766ff4",
+      "title": "GTA 6: rumores e pistas apontam para DLC com três novas regiões; veja detalhes",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXlTRUI5b3g1dGpHNmZrTTBqM2g2RjJQR2hxQkdqcVZCS0ZHclZFMmk5ZzVYTEZReE8zeFBDQzRnUjdLUXFiVFd3OUdreDEtT1JHM1NkZ0tpS1p4TXpFZTFHeC1NUjY5Nkd0SUNvYUNKZmJxWUgzcXhqbzNMZEZTZ3I4Q3hvU3NiVXdCYXBTWXBmUlBhQk9HZFRwelRnTXRqMzJ6aGlBMVo?oc=5",
+      "date": "2026-12-21T16:30:42Z",
+      "tag": "Rumor"
+    },
+    {
+      "id": "n-b3d6657ff579",
+      "title": "GTA 6 Online pode acabar com uma das maiores limitações de GTA 5",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTHF0UUlMel93OGVVM2g1TXAyZWotM1c0Wm5YRld3MExoTWRkeWVBbVdWSUNzTHdJYi1uRGNiY1NXT2l4ektWci04bnlGdGc5LVd4bDdVMTlzdGJDUFkwSEdTTnBHVDhHRDhtS3pNcGlha2hqU2VsUW96aTZaTDZmRlVPUFZWWElZdk5IamptY09xZ3RlLUluYVEtaWtkU005NDhBTmRxZGF1eEFjdE9sN1R3VFlvaXM?oc=5",
+      "date": "2026-12-21T16:05:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-dde65340f4d6",
+      "title": "DLC de GTA 6 pode trazer três novas áreas para o jogo, segundo rumores",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXBoLTk5VGdsbnFWd3FyS0NjdzNHREZjeTV5SEhHcWJxRHR2b01paUNibUx6NzBXVVBJX0I0RFN4cjEydVlUUGFWUGt1R1dTU193bld3X3A0ZTZhMDY5aklUNmE4TlNXM0xfd2tkeFFxSE5DZHgyR3RMREgwdy1URjFYQUp3dmpfVEgxZllsSlVfeHNMZTJIWmNMeE9aUHRfdHpiOGRTU1dVcW5PZkJDY2tn0gG3AUFVX3lxTE9yUmtveDlZYUxhbGJkNHZZUjc2VlNNcWtOeFNxOEFkblhCMC1pWHdCdHNvYW5uOFROTDRZNTd2Z2hPWmYwRTZ0Z1hpU3JBeXRTSlcxSFFnUU1pREdXVlJBdGl1TU54bGxrY0VQQi1VUEo1eWd2bl9RQzZyMFR3XzQxSG5lcE5iemJOQUhicXI4aWRWOGFGbHZ6bnllQmRHMWd6blBabklGNmFnUmdxTnZHbnNDS2duYw?oc=5",
+      "date": "2026-12-21T15:00:00Z",
+      "tag": "Rumor"
+    },
+    {
+      "id": "n-939ea50ac86d",
+      "title": "Mod faz GTA 6 atingir até 120FPS no PS5 Pro com geração de quadros",
+      "summary": "",
+      "source": "Adrenaline",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2d1OXA1WnhJTmZGaEZ2WG1feC12Rk5MQkhiVFoxODUxbXFCOE1ZRWMwWERQUjN0LS14ZHZ6bEIyRkNsX3pGX1BPbGlVeGNseDZvTUpxRUpVU1RwQks5bENRTWdyRWlOSHZTTmtadi1qamtWUnhpMUpweXlZeWdIRnQ2czNsbUg4NWxnWExhTm5Pb09JSEFiVzFXNlJLQmdqVGhub1dJaWhWNjhTcng0bG5zUWp5QQ?oc=5",
+      "date": "2026-12-21T14:28:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-71e0035ed140",
+      "title": "GTA 6 chega a até 120 FPS no PS5 Pro graças a novo mod",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXYtRWtfMUpCZm16NUJ3TG5CSWtadUtGZXNuRjN5VDNhUlBUWXN6WWt1Z25HVlVSSFJVTkppWXFrUG9uR2t4S0xZVkx3eV9xODJBV3pPN0ZXRENzNjNDYjBBOVB0M1hwaG96OWxLUEc1T3J2OU1oZ25tLWQ5ZldtN3NMdUFjVHZKOFgzWFBIeFE4VmtxY1QzQVg1el9mMFRBZXc?oc=5",
+      "date": "2026-12-21T12:40:44Z",
+      "tag": "Lançamento"
+    },
+    {
+      "id": "n-71276f693fcc",
+      "title": "GTA 6 é o GOTY do PlayStation Blog; veja os vencedores",
+      "summary": "",
+      "source": "Flow Games",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNDJOMUJNRlF2UGN4TTN3TmZHdzFITklVZDg0bFpYQ2VnUVQxVUh3dDBqV3BpN0hwWE9ySWRNamZGRVJVQmdaWnhoVUI2aWdjZENBYk1Cc2RIdG16bU9ZR05XS21wd0MxM0NpaEVUbG1WbkdTY3F3VFh2akcwaV9NRA?oc=5",
+      "date": "2026-12-21T12:31:47Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-82b6b2fd3aa5",
+      "title": "Jogador consegue rodar jogos de PS2 dentro do GTA 6",
+      "summary": "",
+      "source": "Oficina da Net",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnMzZVZtNXVjcmhfUzk3Y29Rd2cyWGI2cG90dHRYM1ZXOUhLLXo5WWFYdW1teHNZa0ZVYWN3TnI5Zjk4OWFveEpHSVVXRTNYTHVrS2VjOW5OMVNiRGsxZkFwREZfQTdHMWdvVWhHd2otTFd6NFgyQ1JEdHlOY0R1YlJ5bVMzSlJfNXAxbGJLSTQ5N2vSAZgBQVVfeXFMT3ZyQVBLd3I1X1hXVlZTS2VyWnlqSC1UREdmUDB0VTRMWE9DWk1HQmFmS1RzRVpDR2YyV1RxaE8zeEJYRW5HYUI5YTVuVlBOdHhYOTRLcFprZElmU3lrTVRod1RxX3c4QjNSUFU4M3c2YzRpMHNrOVVBVDFmUHhObElQaU9aNkhLbzExUlZUVmpHM3pRdHRuOTc?oc=5",
+      "date": "2026-12-21T12:01:08Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-69893f08e610",
+      "title": "Travis Scott e Manni L. Perez, intérprete de Lucia em ‘GTA VI’, são vistos em gravação",
+      "summary": "",
+      "source": "Rolling Stone Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVljeF9JWS1vbnR6YVhOODN3M1ZlTWJMc1dnWkRDTWs4SHN3VUdvTW94cndmd0ZkeXRxZmE2N1ZOcWtrMGdHdGU5cTZtMWlRT09SVHQwSl9vX1VSdUNYUl93Q010a0Q5SjVWcmdrVHdacTluUnJfTVFCZW5yZ1M5TUs5VmhJaU5mTVlReWtySkQ5WHlocVhJRWp2eXJnU05LVWtXcjkxaXB3YlJnUUtyQnh2Y3VjSUc4N3RzZQ?oc=5",
+      "date": "2026-12-21T11:31:26Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-6ff5f8961f0c",
+      "title": "O que esperar de GTA 6 em 2027",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWdMRDgxLXBMeTYtMDJ2NURlaDJMU0ZKNDdqQXExUDNCVkZzMjVFVEsxUW1MLWRHbzRFZk9vSUxKblg5cGpYUGZ0R05RakxudUZ0X3ZFSHVISHJ4eDF3MEROdHRyTGZVX0VOYnZ1d3FMSmYtd1hjWHMtYWNyWGU2ZmxRQVhiSE0?oc=5",
+      "date": "2026-12-21T10:50:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-3eee05a0b1a5",
+      "title": "Quanto tempo leva para zerar a história de GTA 6 e alcançar 100% de conclusão?",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHpWaDdJT1FMdEZWY1FIQ19nUGRQQlBzRGFDU2xSMjJRWWgtMGNVQ1ZQV19EUVF6U2ZONlJhNzg5Z0FiWXhQOTZrWS1GNmxjMmtCc3UtTFEyNW9tZm9TcmVGV0d2ejF5eUFyNlR6TEVyOHp0N2o4RkRPcHRfSkVhQ3ozMDMwTjBwSDRXWk9rVVk2VkN1NUdzNXlUbjhYR05PdExPQmUzcEh2T3RGbFRucDdXa3RsaFFuLUk3WlRYSQ?oc=5",
+      "date": "2026-12-21T10:03:44Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-6a7ed4a04a04",
+      "title": "GTA 6: João Pichau engana Skorpion com pegadinha sobre edição de colecionador",
+      "summary": "",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EWi1Pbmdsb09QdDJPdGN2UjJNbmQ5R2pnd2I0dnp1bzNCNnVNRzNWTGdySlFseENFc1lKM095UWJWWjBYMExnZHd5MmJLN3FWbm5HTHZLWjdvV2liek9PZ1BBamV0TTZEWnFSc0NZcGQyRF83Ym1UV3lUUUd2cG8?oc=5",
+      "date": "2026-12-21T09:00:51Z",
+      "tag": "Preço"
+    },
     {
       "id": "n-15fc5c39ca1b",
       "title": "Como pescar no GTA 6? Veja como conseguir uma vara e pegar peixes",
@@ -199,6 +298,15 @@
     {
       "id": "n-ae4e60c17a68",
       "title": "GTA 6: jogador zera GTA 6 em 21 horas e bate novo recorde",
+      "summary": "",
+      "source": "Flow Games",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wRC1PM0FxazU5U25qVFdNRG94b1IwOEU4dzVwSEZZWE1UUjBacFRTZl83bkw3ZEFNWFdzUjRIUkNCMTdZbjZtVWNtMVNSTjJ4S3B0aUlZQmJMR3pvVkpyWXRTR3otemt6dTdabENzX2VCWDd6UjYtdVc2QQ?oc=5",
+      "date": "2026-12-20T13:00:04Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-940628f8c9b1",
+      "title": "Novo recorde: jogador zera GTA 6 em menos de 22 horas",
       "summary": "",
       "source": "Flow Games",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wRC1PM0FxazU5U25qVFdNRG94b1IwOEU4dzVwSEZZWE1UUjBacFRTZl83bkw3ZEFNWFdzUjRIUkNCMTdZbjZtVWNtMVNSTjJ4S3B0aUlZQmJMR3pvVkpyWXRTR3otemt6dTdabENzX2VCWDd6UjYtdVc2QQ?oc=5",
@@ -449,15 +557,6 @@
       "tag": "Notícia"
     },
     {
-      "id": "n-506d6c437353",
-      "title": "9 jogos ótimos que foram ofuscados por GTA 6 nas premiações de fim de ano",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblg0ZUZrZWFVRkpWenNxYzlTalNmcDgxeGxseDdsQ3MzMnJaeXVOc1hkekFwNGJDUTVkM2IyOHlVQm9RX3RhZE9XQ1RZZFAzY05IbjdSQmdZUUI3NWVJMlZ1MThTRkg0SVdCVlBKdUViUFpPZXU2bkVMaDVBNmgzRVpNY0FERXMyLTEtLVFhZWkwSnIyQjl3dzl4VkZNZjMxV1hfYjNkVnVuUF9tSGFXY0ZFQ3hJcmPSAbwBQVVfeXFMUG9ZVHZDUUY3ZC1WdTZ5eHpMeFBQenZUM3hCMVdtNTdRYlM5cFpQbl9qVlZDaDhONk82WXJlR3d6alJhMnVVZG5vdXY2VE81aXE0Q1Y2S0x5NjRHN1paUWFYcGkyUlhMak9yNmU5cjZ1NHVYZXIwc1FSSGZPWnZ4UThvUm1BMWp5SUNRYmt0Y0RIYkNxdG53OWNTY0lOOVZQYXpjMG5HUFJQZEFJblQ4NVJnR3VieE1UYmRuQ3A?oc=5",
-      "date": "2026-12-18T18:35:56Z",
-      "tag": "Notícia"
-    },
-    {
       "id": "n-c3137392f8fc",
       "title": "GTA 6 vende mais de US$ 5 bilhões e se torna o maior lançamento de um jogo nos EUA",
       "summary": "",
@@ -620,111 +719,12 @@
       "tag": "Lançamento"
     },
     {
-      "id": "n-a633616662c8",
-      "title": "GTA 6 quebra recordes, veterano retorna a Halo e mais notícias de games",
+      "id": "n-506d6c437353",
+      "title": "9 jogos ótimos que foram ofuscados por GTA 6 nas premiações de fim de ano",
       "summary": "",
       "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObzZDRGZtSl9fenVianluZE5KRmhTYzVIYWVQRDljM3FHaVNlRWtVMGRRZWJrNkVfcjlPT1NZelpmYVJncjVscXc1MlRaaHFFTkNjMFlMa0V3eVpTSXk2WXdSSzBzbUpoNGNZU0wwck9CWW1DTS1RSUFNU2JwREotNk9WTGJ3d3BWQ2ItM3liZEw5UzRFWDFLMEFfV3ZQVFVWaDhGZHh1bm1GQ2VSY1JKT0xScUxCMF9PZUx5SnJ3ejgyT0h1SnB4dmo5RGZyd0g0NmIxTTBQOFZGa1g2a1p6TEZraw?oc=5",
-      "date": "2026-12-18T00:02:05Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-973427b136d0",
-      "title": "Sony exalta a confiabilidade do PS5 após relatos de que GTA 6 deixa consoles PlayStation inutilizáveis",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQUZOeU5lQXFXc0tFQURUcTE1c1BIMDk5cW1hZElOVnVPZjlrLXVwTkMzM0FzMTEwb0V2SFBPY1YwU2tfVmtMRVJLUE9IUGhHR2lIWUhmaWlVb1JmRnZIUkg0Z25QVXM2cVg2LW53WUlGUGRUZUUtU1FOUUsxSHNyNnpRcVV6R043cTJkR2xLNUVHWXdqNHQyeElFa1Q3UG1wblQ2RG9OLVBHWkpEYnBHb1N0bTJkWUxqbzlnYWVvenV6N29JdlAtd0Q0MjAzeHhkMVZCLUs5WXFDNGRJemxIdldB?oc=5",
-      "date": "2026-12-17T23:39:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-d89ecf7864e7",
-      "title": "GTA 6 faz história na Billboard e mostra o poder dos videogames na indústria musical",
-      "summary": "",
-      "source": "Tenho Mais Discos Que Amigos",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1hmSDZRSEhza0RRdFJPRnhjTUJqcWN6OVQ5OG44aU9LYV9mUkk2ZmwtS0pGTEFmTko3XzlzXy1IZDJ3YUx1OVotWlM1QXIxVk84ZndhUVpHQmFHUHo1SXYwaUcwWEprUGVwWnJXQlZDYlpWT0NqSHlnc3p4WWdyZ2pZdEVyWE5XZ1c4S0VpNFN0cUZiOTNmNQ?oc=5",
-      "date": "2026-12-17T21:38:46Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-45b91a74e570",
-      "title": "China proíbe lives de “GTA VI”, mas jogadores driblam o bloqueio",
-      "summary": "",
-      "source": "Mix FM",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZ2ptbjREUFMyYnpGV1hEdjZaM3RvOUZkMmM5OEtyUmM4UVRjUFpkYkY4RGJqbndNYUQ0WndZVU9nZGZrbWM5aEVCOVpEVnNfazkyNjZaQUlYLUZHbWJLVkFn?oc=5",
-      "date": "2026-12-17T21:00:56Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-769db02ccc1b",
-      "title": "GTA VI por R$ 418,41 e PS5 Slim em 12x: vitrine gamer da Amazon",
-      "summary": "",
-      "source": "Painel Político",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQXlSXzRnbF9KVGE2QnFYOXphNFE4YU1Sakp2UDhMNkpEdHdXcUpPRm9SeWZZdU4xeUgxSkdUZnFHOXNudVRKUjdzNUZ5Vl9UY0hObldPN1J0dFMySE5zVENleUc1T2VkSTRoU2NqdDc?oc=5",
-      "date": "2026-12-17T20:35:42Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-c2c79da27f65",
-      "title": "GTA 6 tem referência envolvendo P.Diddy? Entenda a conexão",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMURnOUtPWEFTeHhfRmJuSUxEUzFTOGZsN2MzWFFsanc3Q01wNGI0Qko5cnBKdEVxeUdsOFplSlN0WWhCVHptaDJ1NDl4UFcyYmQtVTQzdk5OUnJZMTNRTmFOVTItb2FBaTVKT3QwdzAwM0FwbGl2Vm9GU3l0S092SUFxeWJnLTZFWThOSWZHTUdwNldsNnJmakp6YzdKV2Rf0gGmAUFVX3lxTE9nUy1vQnNpVkF1YWxDQ2NmZXFRQjg5RFZCM1NMV0g4QVdBX2VYS1B3Z2tUQkJycnp4clVnaUpPQmh1REtKQWFEOHhzbHZWUllkOU4zVGJQS042U1FPRncycWExaTRyOWJtaWtTYXIwcF9OT09WRnBYR2ZFbFVYQjhXRTZ2NDFZNjlCQUFiMEVIVUg3Z3BPVy1VVWxmbV8tSXdJb0kyWFE?oc=5",
-      "date": "2026-12-17T20:30:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-8682da635d54",
-      "title": "‘GTA VI’ e ‘Zelda’ impulsionam aumento de 31% nos gastos com games nos EUA",
-      "summary": "",
-      "source": "Bloomberg Línea Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelZNN1NYaGlmN3BEaUN3UXJxaDFnaUpmSXZlaWhzRXAydmgxU1FOcTJnTFZlVXF4dGRCY1NZRmNTcVlFb2RqUGpwSmtlNTh2V0ZKTk9pajN0YUxRT3hmT21BcmlEeFg1ZW5CVi1Pel8yR0RKYUdndE5EVHFQVEZ1RFp6R3d6VElvMTVfem1QenFQNWZIZzZrcmRjejRSMlYxU1k0QkVxSmQzUXVxZmJRSERkMNIBxwFBVV95cUxNV09xb0lXU21MZ2NLYWhIM2FWenk3NDRicGtGWnhVQV81cmp0TC16QklvZzlfM1NhMXBIYlpQck1oS0xsMkdYR19UMnU2OTkwbS1kbE0yYUJ0UVdXVVljS0ZZc1pkN21jcW5yaG83S0NxbjhYRm1La3hsWE4teFBSR2toWXNMU05fTmI1eU9LaDkyU0ZPRTY3NVI2UGtiY1pBWkN4N2t0NDlPRzJkVTNDQ3FETlU5OC0zaWFzbHRPRzZKUFc4Slo4?oc=5",
-      "date": "2026-12-17T20:09:58Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-ccca36964655",
-      "title": "GTA 6 e Zelda puxam gasto recorde de US$ 7,1 bilhões com videogames nos EUA",
-      "summary": "",
-      "source": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUtZYzBBMGRPaDlNVGtLNDBYcG9TczFCbldFM084UkVhMjhrTVhBMUJjLWpNbXlyd0hfdWtxOWUyay10VmROanZlTUdkTXlJcTQ5bEFOUkJ2Z1kzb2VaemlpbHFPbVV3eXFmazFadUpqem0ySzJrYXZWekFzN0JGaDViVmhIVDlfMm16WWs2MDZaXzRqVHZERkNYemRKMWtmazFxc0J5TWRCMHlGV2c?oc=5",
-      "date": "2026-12-17T19:23:05Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-b8168f8ba985",
-      "title": "Speedrunner zera GTA 6 em menos de 24h ignorando namoro e pulando de carros",
-      "summary": "",
-      "source": "Canaltech",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV0p6REc0SzZycEZWRXk0b2RobnBtRFBYZDRiTGZOU2lBNVd4UUs2TFY4UXNmTTUteHZ2WTdlNnlPdVQzdW5nUW1peEF6UnBpLTJ4eG1SRERieXozXzlaMVZSYVhhV3lfX09UZF9IbWVMd21Dc1Byb2hGZmYzTmstX2ZSMUFUZENBYjdYRnhmQ3Z0OU82X3FhWEcyX0ZPTHU5Zm1teGlqdGM0TzQ?oc=5",
-      "date": "2026-12-17T18:28:00Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-a2cd58dba2ae",
-      "title": "GTA VI e Zelda impulsionam recorde histórico no mercado de games...",
-      "summary": "",
-      "source": "Combo Infinito",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHB5MXh1d3NkajdkaWtRZVA3TzQyb05UdjBpRnB3RGtLZThINjRNcXZPeG9kSWpmRTBVQ3lKenlhUi1JSUNEZHhUR19kMktyNjI1aDZSX1pfbTBranJ5TnExWWNqLUN4RkMxaG43VzRDbmEteWlZRjFnMldMUEM3MHJyV0JNZFZWTGZBdWFxbFpYVk9JVWFr?oc=5",
-      "date": "2026-12-17T18:01:16Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-0545ee4f6f1d",
-      "title": "GTA 6 é zerado em 21h38 no PS5 e bate recorde; chefe da Rockstar levou 80 horas",
-      "summary": "",
-      "source": "Oficina da Net",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LZTVVTjRKMFNnYXdWZGNuNm5fa2JWVmZYWlhFUmJDS3JNUTZXOTlvVG1Ic1dwRDlxLVpaX1dCMTVKc1FvR1E1MmV4LU54VWxZbmFMUzZZc3hlb3VvY3VfdjduNmpUdDdkeFBWY2lVWXPSAXZBVV95cUxPVl9tbXJ4RWp1RE90cEo1dExZdFc4UkQyVWhuV1lJalBEWFBuYXZtdm9sMTVPdGRsTGhVbGNlUzBhR1B4MGtEVUwtS2d6TFRJOS11VEVobHJVYTFGNmhrTWc2MU5ILU1NMGtoR1g2UWhrVzNRNW93?oc=5",
-      "date": "2026-12-17T17:50:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-805e64c754fb",
-      "title": "Tom Hardy atrasa produção de Terra da Máfia por “obsessão” por GTA VI, diz site",
-      "summary": "",
-      "source": "O Vício",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkw3LUsyeXdKaUl2X080Q3dyOVBtaFkyZ0xDaDhIc1p5cWF5S0Y0aFZpX01CVlA0elhRWWF1blVwWTZEdnR0NThOd3VVampBbjZhVzlLbjdpRFJRdWxhYXlGclExcU1GeVd4aHY1UC1ENnNwaENiempIOGdWYzJ0VGtDZWh2dkpyZnZwYWFIa2lucFZPVGlydjd2MlBmU0ZN0gGmAUFVX3lxTE9QMEo0TUprXzRQblVIbEgtNy1Eb3Y3M010bm1iSW1tektCeTZCZFFhUkJ1bWktS1IyV0JTQjMwUnE1eWhJRUZrY3BFSkRZdzZ0bjNlS2ZFV2htZjdCWnpKTUJkV3VDWlZ1YzlCdWcycXJOS1NKXzY2WUF6TmcyVUZ5U3JmaFBPYXREWXptbTExQlQxYmJaMll2V2h0c1pZOEhfZ3EwNkE?oc=5",
-      "date": "2026-12-17T17:32:44Z",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblg0ZUZrZWFVRkpWenNxYzlTalNmcDgxeGxseDdsQ3MzMnJaeXVOc1hkekFwNGJDUTVkM2IyOHlVQm9RX3RhZE9XQ1RZZFAzY05IbjdSQmdZUUI3NWVJMlZ1MThTRkg0SVdCVlBKdUViUFpPZXU2bkVMaDVBNmgzRVpNY0FERXMyLTEtLVFhZWkwSnIyQjl3dzl4VkZNZjMxV1hfYjNkVnVuUF9tSGFXY0ZFQ3hJcmPSAbwBQVVfeXFMUG9ZVHZDUUY3ZC1WdTZ5eHpMeFBQenZUM3hCMVdtNTdRYlM5cFpQbl9qVlZDaDhONk82WXJlR3d6alJhMnVVZG5vdXY2VE81aXE0Q1Y2S0x5NjRHN1paUWFYcGkyUlhMak9yNmU5cjZ1NHVYZXIwc1FSSGZPWnZ4UThvUm1BMWp5SUNRYmt0Y0RIYkNxdG53OWNTY0lOOVZQYXpjMG5HUFJQZEFJblQ4NVJnR3VieE1UYmRuQ3A?oc=5",
+      "date": "2026-12-18T08:00:00Z",
       "tag": "Notícia"
     }
   ],
