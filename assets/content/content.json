@@ -1,12 +1,39 @@
 {
-  "version": 202612220714,
-  "updatedAt": "2026-12-22T07:14:34Z",
+  "version": 202612221512,
+  "updatedAt": "2026-12-22T15:12:02Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-7bb98c6415fc",
+      "title": "Somente 11% dos jogadores de GTA 6 completaram o jogo desde sua estreia",
+      "summary": "",
+      "source": "Adrenaline",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk2UElBYjlqcTlCTkpZcFhEVXdTaERZS0RNZDJDbU9ZSFZZU2J5OGpESVgtcUc5VHlZbjdyNTJQSXNPVy1OUjZseDl2VWF5Sl9IdnZlaXFvLVpZaFo5SUFobklCamRuRlBZY2tIRnkzUXVEZVFVUFdqUVVMd0kwZGNwR0dIRURiMW1QTGJkYTFJUEhPeERfalMwWGZXT1NGd2RZeFhxYndlX1U?oc=5",
+      "date": "2026-12-22T14:29:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-1b873db82e18",
+      "title": "Zelda supera GTA 6 na eleição de jogos do ano da Famitsu",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xaUtjTWhQYUdTQWljMW5yUXRWc1gtcVhkQ0JjLWdYMmNYUWlFYm9iUlFSWS1TN21yZTY2TExHUUNIVFZST1ZmRlR2Zy1ibEJLeDRYbXRWc1ZkSE9wc3cyUklKdS16bGltWVM0dnVtSEVQd9IBekFVX3lxTFBpR0JXVjJzcHQ4ZnVxUTU1Sl83T3FoVTB1SWVsX2NyVnRSV3VnanlldEtHcmw0cVVvWThwa0pzTXltY0pOTVRPMk9HRUkxZnd5LWhKZkV5YkE4SFFrdWRWekJsTjNYY29zbTdtVm9VR0xxVEJ2NWVSQmdR?oc=5",
+      "date": "2026-12-22T13:35:03Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-f7fb93e0609c",
+      "title": "Apenas 11% dos jogadores de GTA VI concluíram a campanha",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVJ6dng0MjlXZGd5RmQ1RjFpbExuSWVLWHNUcFlSTEZqSmlaalJwU3p3OS1ZdEo3ZXhoVXI4YmlOU2I5QlNYZW5VSEYwRzIyY2lQZDhwc1hoeVZXN3BXaXdOVjlyZEZrTzd6RW0waEdoX0lYTGhZRDdNdDgtT1RlNnc5UDbSAYoBQVVfeXFMUGZtdVVLTkZGOGktRFU4ZUtvV3VZcFlhUk5RendNMVN0OThoLXBRUHE1VHJwRTlXWDFKNjM5ZGxhdmk3RlY3ekRuVGJFVE95Yk01S2x3aXRYQnJFZ2RSOU9BdFROVlBlU3ZLN0p5bHp6ZDkzTlJiX0xUcVJUU1F4RXlaemtzZ1lhS1hB?oc=5",
+      "date": "2026-12-21T22:35:36Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-68d10fb672c2",
       "title": "GTA 6 é eleito Jogo do Ano de 2026 em votação do PlayStation",
@@ -42,6 +69,15 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdXdBT0NHMEJTeXJrNWpLaktLMjBCOXppZEtpVU8wS29GVTZsTnR1UGFTS09lcFZGLUkxblpFSUFtTXdGeTM5bm5QcGs5YUVPVWNyak85TWZ0R3hRM3F1WWltbnlJN2prUWg1a1hLbEZsOUROZTJlY2pERTkxM1VjQ0FLa2RRTlNjVkpSNnNmX1NnWTJSWXlQZUlWbkVCVDR6MEpCREpXODlGRXZHM283Ry12WkJ0Z094OXE5UTlwdnFsR0wx?oc=5",
       "date": "2026-12-21T18:19:35Z",
       "tag": "Rumor"
+    },
+    {
+      "id": "n-ea4d9abc3c81",
+      "title": "Novo glitch no GTA 6 “revive” o balanço de GTA 4 e catapulta um caminhão pra cima como nos velhos tempos",
+      "summary": "",
+      "source": "Arkade",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjdoZTgzcEhUdFhPVXFvc0Z3V2pZanFMX2Y4MVhscE5qQTlMMjlqQmZkVTN2MndMbDU5QmxKN1pJLUs0WEhSRWFCNXBlN3lFZzV3S0MwUkE2cXQzQnhoemMzaDFucVZ1WFFsTUxTQ3plcjlYREFaV3VEUWptMGVOSEV6a2xtR0xoR0VnUV9NS2d4SmQ5eERMTUVycGp4VjRvZkNxTmd6LWk3OEFIOFRrM2V3UHhHNlU1a21EekdLcVN2QnM?oc=5",
+      "date": "2026-12-21T18:00:20Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-b78203c09ac7",
@@ -303,6 +339,15 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUFg3bWlMc0lLYXhCS2dRN2dESXFoRjZ3V3JjbVJsRUdwblF5blR6YUJvUnlRMnVtZjBvN0ctTW5ZTWJvUWtkZmw4elQxTWVqZldKSUVNX1BRZzRDMVl5blc4MmJBaUVGWWhtRnNiM2tMTExlMXhESFppaW9laXdiMnNua0NzMDRoTXM5WVFZa2lfTWo5M3RDdW9fMm4?oc=5",
       "date": "2026-12-20T15:43:09Z",
       "tag": "Preço"
+    },
+    {
+      "id": "n-bb03db89d58e",
+      "title": "GTA 6 está entre os presentes mais desejados no Natal; jogo já arrecadou bilhões no lançamento",
+      "summary": "",
+      "source": "Folha BV",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1lmM2Z2RnBKU3JmS0Mya3J5SDRMeGN5SFlKNW1KeDJIeER5TE9EWVFWVzZ6SHJSZTlpRVNlZGZxTzBfZ25VVDIydlQxbnBFT1AtM3I3dlNkRmR4eDRuSUVUangyUFFGZVlqeEJVQy1qZTFZVlpmYVI0Mms0Um5pcDNSZ1l0bWY2bURiOHk5RXktSUkyV1gzVkJ1N3B1bDQwTlhQRG0yWXc3T01EbEV2cnMyNTNkdmR3OTFuREpGQTd5MDdzVHJNdWZZMA?oc=5",
+      "date": "2026-12-20T15:37:45Z",
+      "tag": "Lançamento"
     },
     {
       "id": "n-83453dfce049",
@@ -681,51 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGlYLUxfTkpDWm8taXhXN0FHN0xOelBwZ0ZWWDIwTkFWeW91emRpeGRyaF9Ta0kyelUxeUkyYjRGVHlReXFvdDNZRmhqQWdWOHRqMTNrRnUwOFlweTJPVHlVdVlTb3h3V2drckpkZFpkRTJCRmFnbTRab0NtLTBxMzNRX1hxQzJPNTlibVdOb0YzYkVBa00xR2o3YmlFd3J2M05lZWZ5ellySzB3OFpkdjAxT2M1UdIBxAFBVV95cUxNWHd2VU5yMEdraUNCbmQ1SlJyYnVBVmhGalM0X1lRcDZnZXlsZ2RqbGs5dnVzcG41eGJXMU5XZXY1bFJrNzhPeHR4eFc2RjV2cDNhLXoyY0NLTGxxMHYzSmk5S2pnS1BPSW8tamJRRHVaaV8xemZIQmo4QkY3NTVEbGM3WjhubzFLU2hhM2NPZS1nZG9lbGRXa3BpLVlmZDJxcUVOb3FKY1FlVGVvRndMVmF3Q0VmNmdwUS1HcnUwQy00THpp?oc=5",
       "date": "2026-12-18T17:20:04Z",
       "tag": "Gameplay"
-    },
-    {
-      "id": "n-3999090fc5b7",
-      "title": "Devs de The Witcher 4 estão ‘impressionados’ com GTA 6 e admitem que não vão se igualar a tudo",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2d1OV9NRFJHamh2S1JGeFVsZkVMYkpXbXBZODVPMTFrQ1BVbGQzMk9WZlQ2QkJVRUo4OVcyN2JlTFJ2SmhSSUs5amtpcExXQUxFMTFVUFhTT2o5aHlzQzdlR3lvV2JqdEtra0xRQmxHWWdtZnpadWlfaVk1MnNma3NlWnlmZFd4eWFPcGFqVDVNS2gtQXR1M1BvYzBGVG9MYWNvSngtTVZMVFpFd3RlcUI5LVQxMll6aEU0M196LW1jTlNmdW1PNmdOeGR5VmhUdVBF0gHYAUFVX3lxTE1HMmh6b0dLVjRXd2p3RjJhYUdjQUdrWDNrek02amxJYnRSUlhvTF94TG1RVGdPZkg2d3JTR3FIZEYyaGxfb3RHcHFNRnpiOUw3T3dPbmtyUWU1SlJtdl9aLTVQTm5pSkhrcTNoUmZJV1FLRmtTRG1jNnBzM0dOMFREbFBSUlNqcjB4TWtQSUFxZ2dTZGNxNi1iSEg0Z0prT0pXX0xjV2VxMjhldlh2YWVfcnl6cDFEM0RSUW1qZGVLbTJJSTU4UWN2NGp2ZjhoRFUyTDJLdjI4Yg?oc=5",
-      "date": "2026-12-18T17:17:44Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-e9997b7d1ef9",
-      "title": "GTA VI no Xbox e mais: confira uma seleção de jogos em oferta agora",
-      "summary": "",
-      "source": "Olhar Digital",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVV80WUZoMmp3WTFNZFdMSHR5QjBZcFNmOC1rUmVfdVVKbmZqbmNOQUJ4UTlOeDYwMnltMHFUTHJEaTZtMHlVWHhyaWpqMDZOcXdPWWcxc3RiSkgwT1BDX3VzTHlVTFBhLTh5NGQxVkhmdG1hWjluRFlmWFRkek95SW5vMF9hQ1R4VWo2UFFGbkJybG90WktjWlBLbThKc3hsczNwbGkyRnFLemVHUTFnSHM1YWo?oc=5",
-      "date": "2026-12-18T17:06:05Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-23459458aa1d",
-      "title": "GTA 6 para PC já tem servidores online, menus de mods e roda acima de 40 FPS; entenda",
-      "summary": "",
-      "source": "Quero Bolsa",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclBELTd5Ml9GbFFGQnRWZkVPNXpvUTN0UDdpWGdkOW5RX2t4OU5LOVFrUWM0YVR4TmdsRTVQSk9mQ2pMT2ZxaFBNdW5MLXZUdFdEdVgtRlVPZHdyVjA2TldnRW82TkRGZVEtOXRmdFhDU2oxT1lvdHVTZ01Ua0hRWFRZXzFtc2d3emVIQWg1ZjNGU2F5V0hBejVRRXNmYUdxNGd2R055ZHR6OXh0N3c?oc=5",
-      "date": "2026-12-18T16:50:36Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-8c7f166a3937",
-      "title": "GTA 6 registra o maior lançamento de um videogame da história dos Estados Unidos",
-      "summary": "",
-      "source": "Olhar Digital",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFlVRFJfT3phTFM5eDFnQlllLXBCWS1VaWl5dmx6S2dTRlNJQlNZc1p0MUFyWU5Ba0hwUFdBV1FXV3l4ZDZRZ09GMm5XZHc3WE5DQjlxcFJydlpzNzNYQ0dGUmNxQ095V2tQUjhXZVFVd2VyS2FoYzlIbEY4X3lOdE9PdzlrX1JpT0hRcmVDalBNMktxYXdtZlZ2cnd5VVJ5blhhai1KNDFDekFtVU5F?oc=5",
-      "date": "2026-12-18T16:00:00Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-d15e2e29bea7",
-      "title": "Samsung libera GTA 6 para jogar em Smart TVs sem console",
-      "summary": "",
-      "source": "GKPB - Geek Publicitário",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DZ3FUNWJwdTZVdlpCd0hPcWxfcjl2UkNXNTNFSUU0TUZtdk02REdSdXBob0dySEVRMFVrYXh0MmY3dmtfN3RNV1lFQngtbXhDV0Zj?oc=5",
-      "date": "2026-12-18T14:31:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
