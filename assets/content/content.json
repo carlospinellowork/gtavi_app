@@ -1,12 +1,66 @@
 {
-  "version": 202612221512,
-  "updatedAt": "2026-12-22T15:12:02Z",
+  "version": 202612222056,
+  "updatedAt": "2026-12-22T20:56:16Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-66362440e681",
+      "title": "Atriz leva PlayStation 5 em viagens de trabalho para jogar GTA 6",
+      "summary": "",
+      "source": "UOL",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1RwZFZ2Q2NnYl9ZZ1FtNC1IaUxWS2dmeThCcko2VmF0NC1vNHVEMVF5RTlDUzhaR1BUY0kwNEQ5SVFfR0pOZGo1Nk4tTHF1amo2eFJJUDBZNllNZlRaRlc4LWN2U0dLMWtMSUcyU1ZXN3NRanUzdmZ6YXZjTHJuUXlFMGFLMk80ZWIxZy10ckxPYXB5VlFHVGc3al82VFIwMjVRXzBlbjVSckhCa3Y4RmljcjBlbzN1VUE?oc=5",
+      "date": "2026-12-22T20:41:13Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-5b9bfe1e0a32",
+      "title": "GTA 6 pode ganhar cinco novos capítulos em 2027?",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOci12SjE0Vzd2QWVSUVZrUEVpcGFCU0RGUmI1dVlrdlUyVkk1YjdBNkdCcGlLMnJFQ2pLUE1DVF9lMDB2WktScllYaFRPbTlmWDJBTmZ3YXN1eng2dFphZDBTU3FHckMzUGJwY0JRT3BDTWk2N3ZESDNiRS1yOVRGcU5pR19JUV9OZlJ3OUc0d2F3dWUxOS1JNHpPYnFyTDM0?oc=5",
+      "date": "2026-12-22T17:19:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-667b98b07437",
+      "title": "XBOX sofre apagão global, derruba Game Pass e barra GTA 6",
+      "summary": "",
+      "source": "Canaltech",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3I5a1lwcGhvZVc0V0xYYjBmNWdiM3dkSS1OaW1oODVoMTdKZExtdzE5UmJXdFdkdUp2SHJ6SmdGek5taTVBdU9FdWp3VWFxVWFEYXZReGY0d1lORGxkclJTMkQzdTRRa0R1OVdvQ01YQ3ZSTUJyS2pNaUR5OEh5LUtjZDAwLWtqSVViSVFqUW0zUQ?oc=5",
+      "date": "2026-12-22T17:13:55Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-5924cdb555e3",
+      "title": "Sobre um GTA VI criado por IA e outros delírios",
+      "summary": "",
+      "source": "Meio Bit",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeDhIQ2JzQ1lqUmg5Qzc0WWVXNlhlR0Fza0ZpNnRuZm9oaWVXdndZMVJ0U3hwS2RKTkhPQUhyQkRpYnYwZ1ZwV2pVTzRvaFJMeGlkTjFfV3VWTndKUjNxSkZOeHJEdDRmbGdOUnIyNV94TVh5QVdJdENGODFua05kSGVuTm54YjQ0d0hfM3RDUlRYWld4YWw0bWhFNA?oc=5",
+      "date": "2026-12-22T16:41:24Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-58637ea12bfd",
+      "title": "Slideshow: Exploring GTA 6 on Foot",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BdGhXMUxqZ0xiMG9GVlJSeWF0bl93cWQtWGRsZURtSDdWcC1QaFlZY1V4eXo0TDhyeXZEaVRTUFAxZThhaUZtcEdaYjFhaGFXUjdZZzBFMEp6U3BpazF5S3BMZDRhdkJwS2xNR3N0TmdXay1ObmxzcA?oc=5",
+      "date": "2026-12-22T15:51:46Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-6429ef53b3ec",
+      "title": "GTA VI é o primeiro jogo que entregou uma experiência de nova geração, diz criador de BioShock",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMEtJdTRKNUJtR09hLXY3OFlJY3hMM29GS2xKUnZUSmR4YUdQNjVtdTRHRFQ2UDJJdE9JeTZtZm1QejVMSGFIMG95b3pORnVkMVh1UDRleFQ1SzRNOEtSbGxqWWRpelNvbUdRZUM1R0JvdExialhJTlc5MnJiZFlnbVBjVXc2ZXNjM19kRW1QUEhMMkhWMW10TnNDbjduUWJZN09QOTlwaTdyOGdSejBnTVRHOHF4dUXSAbwBQVVfeXFMTThSWmpSMmdyMUNIOWwwUEpHMGl3YW9abWFQX21sY3d4elQ0QktrV3NWOThIQ1JvRXlxeVFWZERiWUNhNnQ2ZW9wQy1hUllQSm1kZ0luMF9vRjBJVDN4RFJuSTgweHJuOWFDS3Y3VGVqcTRfUUlJalcwSTdTa0NmSXhDTl9SWmZ2RktObmtSaDUtT25aVWZzSXU2ZnctWE5JY3lJX1pIZ0FvUGlfOC0zbGRlWGxQVFNEWTlMVlM?oc=5",
+      "date": "2026-12-22T15:30:16Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-7bb98c6415fc",
       "title": "Somente 11% dos jogadores de GTA 6 completaram o jogo desde sua estreia",
@@ -95,6 +149,15 @@
       "source": "Pichau Arena",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYLVhBMEFCLVM5R0tMQm92Sm0xMUNUQVdyTy1NTk4zRGktak5MTW05X1lhR3FpdmY0YUFFX19VdDNsNTc1MU9MaU9GTjdCNzh0ajg4VUUwMHFFaEl1UlYwdUh1RE9tR2tkSHlGQWtkQUE?oc=5",
       "date": "2026-12-21T17:00:35Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-97ce7461629d",
+      "title": "CD Projekt RED exalta GTA VI, mas evita comparações com The Witcher IV",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTgxRlpTbnR2dHE5WTI5aWdhN0NBWDlGcjNrUUNib25jeUJUX2pDZ3o5RGFiVnJiSkpIVldCUHhyUW9aUlpfdTZLQjEtLXlrT1d5dWs5bkhJd0V6UW92QktBZE9NX29hZUJXVVV4bGRJejJMeGV0QWtiVnByWEVuNDg2ZzUwMHVCS2Z4XzA0WE0xRlktXzg00gGcAUFVX3lxTE9lRmtrUU5aRkdNem82MnN6WFF0Y0hybEhVZ2JHWkp3Rkk3T1p2VXVncDhLbzdVdVYtV1hZS0xhSy1vQUwtUUdJYkJxTF9zYnhqSHY3dWZNSnZTaU8xcXU0a3diVUthblVqZmJlMjFnWWF5MW5OS0lGNk02RE9pdjQ4bFZWbFd0T3ZDU0JZYkJWanRmbGJYTTNWRzktdA?oc=5",
+      "date": "2026-12-21T16:43:41Z",
       "tag": "Notícia"
     },
     {
@@ -258,6 +321,15 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVllUXdLTkhoUC0wak5sQ2hQUlRWbXk1NjNuWGlLUHFKYnZQTVE3QXdFTTVRU0RBelFyTkVhcUdwaUtVSDQ2eF9LWnRwN0E2WHRRQ0l2Mmh1aGYtVnllNmY2RkFuM3NvUFl5WEM4UDhTcmx2ZlJhU0U5a1Bpa3VJOUpmdWRleUM5bUJnd2I2cDRwY1hpZnFzQXJzRFN4U24wZUZqQ3Q0aExhVTBaZUQ3OXNZb3ZQVWJNQWpVc1RQVWc?oc=5",
       "date": "2026-12-20T20:00:00Z",
       "tag": "Preço"
+    },
+    {
+      "id": "n-bcdb94d134f6",
+      "title": "GTA VI chegou ao Xbox: confira uma seleção de jogos em oferta na Amazon",
+      "summary": "",
+      "source": "Olhar Digital",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY0s4YTktN3pta01IOTQ3YmRHUGxYX2NSU0EwMzN0aWkwcnIxRzZGVUJRdEdFdnVKdWxvejFud2RJeUxFMWtLVzllaHRYOUp4YTlfdk43UnZlV0l0Z0EwcWczTWlQSFZxQzM1OFdEeHlJZlprQ1FWaUVabjhrbUhsaExxM3pKeEJHb2lfUWVEdTc3c0RkbWxvU1AwbUxaaE5RREU4WDl3dXNZWUNoTjBCc1QtMm80RFE0UGc?oc=5",
+      "date": "2026-12-20T19:52:06Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-80d6f5cc7044",
@@ -503,6 +575,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-6465f58e96b8",
+      "title": "GTA VI: quarto misterioso em Tallaloko pode esconder segredo perturbador",
+      "summary": "",
+      "source": "Pizza Fria",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DVEZxX2hweGVQSHlZcUljaUpyS2VhR3l6X3N3NUZsSVpGb2pMNmFaODNpSGYyVHRseElFeW9WLVNyclEzZ1c2RThkMVNQM1BaUkRES0RSdTA1aVFQalRxOXpGZ3VkZUtFYTl6SUczV1BCdnJhczBnVG1KQWg2QQ?oc=5",
+      "date": "2026-12-20T04:48:29Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-392972f4f8a7",
       "title": "GTA 6: O que aconteceu no primeiro mês de lançamento",
       "summary": "",
@@ -611,6 +692,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-e50fe566d751",
+      "title": "GTA 6 é eleito o melhor jogo de PS5 de 2026 na votação do PS Blog",
+      "summary": "",
+      "source": "Cromossomo Nerd",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3h0Yk84ZnpySXNIcmQzaGpheGRhdjRrbWlWZGpJVWhuV1BnNGpUWXk3TW5BSEF1RWN5SmhjSl9NQnhpV0pFVE5UNXo1VWZCcGVPSXpuN1JXQk1lMFllUHdHT2VyRGx4dkl3OXF6YWJSY3ViVDFyZXc5bFZ0cGR2aUpkY1A1Z0w1TXhyQWR3UEw0VHg4SE0zZnRYTTJISkVqX3lhTQ?oc=5",
+      "date": "2026-12-19T12:45:19Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-184e4541f635",
       "title": "Jogador de GTA 6 descobriu que Jason está sendo perseguido no Capítulo 1, e os fãs têm uma ideia de quem poderia ser",
       "summary": "",
@@ -629,103 +719,13 @@
       "tag": "Lançamento"
     },
     {
-      "id": "n-224997d72351",
-      "title": "Após sucesso de GTA 6, The Rock diz que adoraria estrelar filme da série",
+      "id": "n-d21d309ccfea",
+      "title": "GTA VI une mundo aberto com um amor bandido; veja review",
       "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFNBakFWQW1EaEc0dDUxQ2JmbExiQUNRY3d2ZktXSHk3V2dKUHIyY19FTHdwSGVSTUMteGFnbE5PNHJISnY1MDlpeHNnWDRnQl9SVTlQcW5QS1Bhb19NazVYTjdmZy1EeGtDY01GblFldnhJeS0zc2J5R2ZnSGdzU29ZNWhjbnVDS3ZDNkJaN090V19vYXRVV19uNFh5TDhlekQ3aw?oc=5",
-      "date": "2026-12-19T10:02:57Z",
+      "source": "O POVO",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWdCT1p0aGJ1M1dDYnNBN0J3VThURWN2Um5zbkJUYzNmbXJnWEpSNXNMMDgxUDhxMjNkS0JMUG44TVA0V1NENjVWTXFUMC1iOXp1b28wdDFSUDNobFVZNGpNVVp1U0t6azBMWnlQUzVNSkhXRG1RT3VSbXpHR0lMV1VyWHF3aDhZVWhUVFV6T0w3MUZxM0ZiZ1RNNUtRTWlaUEs1Y2UyMlZFdTlLejAyZzJHdzNTQzBrbHVTQ3lB?oc=5",
+      "date": "2026-12-19T11:00:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-75e117ff53d0",
-      "title": "\"Isso é uma traição\": fã de GTA 6 descobre participação secreta da esposa no jogo após dois anos",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVGNMTGFOQnRLZWlRYl9lMk9ldkptMkxSSWl5RWZ6R19iSzYyN2xwb3g3QVNRRjFLWEpfajQtSkdkOGozSmVXT01zV20zQmV6UnFjWWV6dWNyRU1NS3ZfZUNGamhvNE1kOS1iQzhfTXNSRlFkQlJpS201bjlMM3hHUllXdks1R3U5RWpUSUtxOElqQWh4MGNrajdWNURVYlNUTWlQMjBXdkRhbU5PWWF2MzBWNGhRazhUcURVMldEM19fbGktQzB0Q05EeHlhc0lfVEFQVXRB?oc=5",
-      "date": "2026-12-19T09:04:22Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-2c87bc34ce15",
-      "title": "Emerus em GTA 6: veja como conseguir um dos carros mais rápidos do jogo",
-      "summary": "",
-      "source": "TechTudo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdVJveXpPeGpmNnBhN0dMNDlyYmk0dld2aGZxNElld3Z1d0FLcDA2UkpLWWtKQ2VMWWxNLTk3TnBWczFCNDVpWVNSM1VIWW1RRWkxLTN4V1Jxal80X2JQS2ZvR056bFljQVlCeHI1QVJtendvNzQ3TlZSbmhCLWg1c0IwNGdVaUtqMHE4eHZJLURxVlI1ZGF4R3pzSUt5S1J6RzhNbTUxcFQ1cEVuVG40cVdTRmFBQmFtdHY4VTBna3ZnY3c?oc=5",
-      "date": "2026-12-19T05:02:01Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-b8b64a193ced",
-      "title": "Como versão pirata de GTA VI, exclusivo dos consoles, chegou aos PCs com ajuda da IA",
-      "summary": "",
-      "source": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeW1YR1FMQ0J3eVdaVEt3bFJsc0lqaWg5am5HVW1UWmlPREU5S1FQWFBaLW5Ga2NyMlQ0VGZESDFhel9uMjNrVWFUX3Mzb2t6RklxOENEbW83TGJBbTZFd0VBVjhxQ3NHZm9venY2bDRQVU9zdzJ6a3JXeG5JT3FmLUZBRWthU3ZCb3JKbTVZX0M5cU1zdkhZTEdhOUxhREs3TWlXT1NpYXczaTdiZU1qS1pSTnpWTGhpUHhUOFVIU2NZSXM?oc=5",
-      "date": "2026-12-19T04:31:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-da3b36fa8673",
-      "title": "GTA 6 é eleito melhor jogo de 2026 pelos fãs do PlayStation; veja todos os vencedores",
-      "summary": "",
-      "source": "Adrenaline",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZWEyR0k4SmsydEJhWnVQZE1USWdzbE5aZXZ6YjhRV3QtTG1xeUtYMTVZMEc0RXNJY2NWek5RaFB4enJCNGRSNlJMem1TMFNXaUpyT2dteDZsV2FINzBtdF9Rc1A3ZkVUekl4WE5RVGJfbldzNDVDeDJoUWFBYzhsRi0wRFhGRTJJSGpFYXZ2dnRSelY1TUEtRWVSWWwybmY3dGZIWGdmMURfTVl5V1V1SFRWdzVfNnNhcEpoUC1B?oc=5",
-      "date": "2026-12-19T01:56:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-beb4b207e82f",
-      "title": "GTA 6 tem incríveis 62 tipos diferentes de pássaros",
-      "summary": "",
-      "source": "Flow Games",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QQkI5a1JjUWdIRzlqYkVmME4xYkdCak80MnlkWFRwXzZaM2NjekVudXZBazFwNnNrNTg1aERxSGdhRTJQV3NNMndMVnB0U3VTRzNzWDBUQ2lEZFk0cWI1WnVJcGFrakROSnBnTmlSX1ItMmhTakE?oc=5",
-      "date": "2026-12-18T21:32:35Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-e11ee8301d87",
-      "title": "Após um mês, GTA 6 mostra que é um dos melhores jogos já feitos, mas ainda é um videogame",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM1pMcjAtZ2E4T2VJNzNPUU5ZTDFlelRLUGh2c3A3ZG9WeVpwcVZ6N1pUZ0htZWIyLVFqRVI1RzRNemUyQmJTRFBtU2Nwalk1NlltLXFvbGtyRGY4cGttdUhtclNQaFBrbFRkaU1pcldTNzF3WWNWQlhScXZaSWlTZXZUMTVSYU9qMFNIZ3p6UWtEWGhUTnJBVXNOM0JueVo0dllkWWt0eGh1ZzdJRWxFZ3dJZ0xfOVBwSWZnUmZyamdrWmxlM29YUEFR0gHPAUFVX3lxTE5oQVlBd09PLThxU3U5RDREcWNVTDZfMHB5REF3VjRpVWVDVnlOMmdsbmM2MnEzZGItQmVQWUdMZERKdHlCZkxfNXJWdERhWjNkZmM1UkZSTF95M3drdkNRVS1YMnBYZmdMYWt0amdOd0NMNnBNLS12N21MSXZUYjl5eW5Rak9YbG1vUWM3VV9lQW5RcFdwb1k4aGV0NUNzYTFucDhDRUxvdmp0cmhsUTNraGR3VXFvQTAwLVBzdGVhUnN1eWlvWjVPNUZyTmZkUQ?oc=5",
-      "date": "2026-12-18T19:00:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-c3137392f8fc",
-      "title": "GTA 6 vende mais de US$ 5 bilhões e se torna o maior lançamento de um jogo nos EUA",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDFCT0taUnlaTExXcW5xSWJkYkliOHJjRDBjOXU5eWU1ZHRqaFNUVUVrM2tHOHcwMm9TeWsxcFNEdXZsdWxUSksxaS1ybDVEb3VuLURMNkRFcnZUTXRXNGVYcVVaT0tTNHpDU2IxUjZDYTR3MEVsMEpsOTJZSHExc1NmTFQ3Y2RtSDQyUXpTU1ByT2Z0N1JaUFBpZksweVl2aXE2TmJmYw?oc=5",
-      "date": "2026-12-18T18:32:46Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-4582bb082cf3",
-      "title": "GTA VI sem console? TV smart permite jogar na ‘nuvem’; saiba como",
-      "summary": "",
-      "source": "Diário dos Campos",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaTRMNmNTcXFEelNsMmFEaWhJTncwcWE0MFNMbHFJYW1PdllVZ002Y1BBYVFleDZIQUIwSzB3U05MMHlpQ0U4c0YzLThTSHg1SlRNQnh6Q0oxU0dfYWN5UUFJNHo3OUMwY0tpWHVENVRhaG5MQ0VhcFBHdktUNTk2ZExnTjhoVmdTRkFkeXZ1QUtOOUNVUGfSAZsBQVVfeXFMT0tzMTI0TlprSUJfMjJYdE1IZFAwdExWOFlsdU1uenY5U1NUUDhfNElwTm9FdDMyMzI3YnhWYmVIMWN1Ym96LU5xQlkxbEV0NEViRF84azFsVThkSVJwc0R4ZEN5UjZvdm0tR05TcWc0dVZoMEU1djV4aFdxUm1FS1lTTW0tLU1qN3NIZl9KdDVDaWd4a0NuSzJ2a00?oc=5",
-      "date": "2026-12-18T18:12:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-01b899b31214",
-      "title": "PS Blog revela vencedores do GOTY 2026 com domínio de GTA 6 –...",
-      "summary": "",
-      "source": "Combo Infinito",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUE9kRmF2LThnOVBtZU5pXzdodWxrTTB3cllPeHE3VjZ1Q1czQ3hYTkVRSFZtUGRVdHVzVFQ4N0dxdFlmWWxVb0JwNDBaaGxtcmxYUWtQZHlGQjVmV2pHOHFCRkFJRFhzSzJFUU9lMllFTjhSbUhBUUxIaEYya3FFR3dhSTU?oc=5",
-      "date": "2026-12-18T17:25:04Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-2ea681db5d29",
-      "title": "GTA 6: como recuperar o carro apreendido e chamar seu veículo",
-      "summary": "",
-      "source": "TechTudo",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGlYLUxfTkpDWm8taXhXN0FHN0xOelBwZ0ZWWDIwTkFWeW91emRpeGRyaF9Ta0kyelUxeUkyYjRGVHlReXFvdDNZRmhqQWdWOHRqMTNrRnUwOFlweTJPVHlVdVlTb3h3V2drckpkZFpkRTJCRmFnbTRab0NtLTBxMzNRX1hxQzJPNTlibVdOb0YzYkVBa00xR2o3YmlFd3J2M05lZWZ5ellySzB3OFpkdjAxT2M1UdIBxAFBVV95cUxNWHd2VU5yMEdraUNCbmQ1SlJyYnVBVmhGalM0X1lRcDZnZXlsZ2RqbGs5dnVzcG41eGJXMU5XZXY1bFJrNzhPeHR4eFc2RjV2cDNhLXoyY0NLTGxxMHYzSmk5S2pnS1BPSW8tamJRRHVaaV8xemZIQmo4QkY3NTVEbGM3WjhubzFLU2hhM2NPZS1nZG9lbGRXa3BpLVlmZDJxcUVOb3FKY1FlVGVvRndMVmF3Q0VmNmdwUS1HcnUwQy00THpp?oc=5",
-      "date": "2026-12-18T17:20:04Z",
-      "tag": "Gameplay"
     }
   ],
   "videos": [
