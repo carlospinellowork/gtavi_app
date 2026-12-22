@@ -1,6 +1,6 @@
 {
-  "version": 202612220055,
-  "updatedAt": "2026-12-22T00:55:28Z",
+  "version": 202612220714,
+  "updatedAt": "2026-12-22T07:14:34Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -926,6 +926,14 @@
       "date": "2026-12-08T15:00:09Z"
     },
     {
+      "id": "yt-I89Eyg1SQfg",
+      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "I89Eyg1SQfg",
+      "date": "2026-12-08T07:14:34Z",
+      "approx": true
+    },
+    {
       "id": "yt-QcLU0dMBa-Q",
       "title": "A VERDADE sobre os 60 FPS no GTA 6 foi REVELADA!! #FGN",
       "channel": "Cortes do Flow Games",
@@ -982,22 +990,6 @@
       "date": "2026-12-05T05:55:16Z"
     },
     {
-      "id": "yt-L96yUYLC_BA",
-      "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
-      "channel": "IGN Brasil",
-      "youtubeId": "L96yUYLC_BA",
-      "date": "2026-12-04T07:37:10Z",
-      "approx": true
-    },
-    {
-      "id": "yt-Ze7INSsTKeY",
-      "title": "Como funciona o relacionamento de Lucia e Jason em GTA 6",
-      "channel": "IGN Brasil",
-      "youtubeId": "Ze7INSsTKeY",
-      "date": "2026-12-04T07:37:10Z",
-      "approx": true
-    },
-    {
       "id": "yt-atq1UC342QM",
       "title": "CELLBIT JOGANDO GTA 6 E O MISTÉRIO CONTINUA",
       "channel": "Cellbit Lives",
@@ -1010,6 +1002,14 @@
       "channel": "Cortes do Flow Games",
       "youtubeId": "_43xRSClfSI",
       "date": "2026-12-03T22:00:25Z"
+    },
+    {
+      "id": "yt-L96yUYLC_BA",
+      "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
+      "channel": "IGN Brasil",
+      "youtubeId": "L96yUYLC_BA",
+      "date": "2026-12-01T07:14:34Z",
+      "approx": true
     }
   ],
   "characters": [
