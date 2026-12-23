@@ -1,12 +1,102 @@
 {
-  "version": 202612231440,
-  "updatedAt": "2026-12-23T14:40:41Z",
+  "version": 202612232022,
+  "updatedAt": "2026-12-23T20:22:16Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-a34b3190eb4e",
+      "title": "GTA 6 no PC: Take-Two derruba rede de 2.441 repositórios do GitHub",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLURWc29jT2JYWUVyZ3NZT0VjRl9JWjVuWVlEanRoVHlCX2NudE9HZHBwaGtFLWZCOVFQZFNHMmZHVG5yS0luOU5vUHFoZEVTODBiR2R2MHZrcXdTSmVRV29ybXZ4aTYxbHM2aEVseVpUTldLRWkwREluTVBsbGpJODA3WlRiOUVPYjU0S092MkZnN3Vf0gGcAUFVX3lxTE4wSHhjakRad0FOUW80dFgwb1hIYkxON2kzWHV1enVnM2pWSUI2aVJvX1ZCdWFKTUdTY2VnSVJ4UkRWbTNDVFMtVXk3ZUdaYTNPendiazVtWEUxYTVCRDZzemFia2tob1FrenMwZWx6WmpUMmc3M3RWR1RIZ1lOeWNZdzhKSDNaem1QUUpNTHAtLVNQTEhSUVJZcmZMUw?oc=5",
+      "date": "2026-12-23T18:49:10Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-86a4289d4497",
+      "title": "Travis Scott vira \"substituto\" de Jason de GTA 6 e divide fãs",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUFVUQktqUnREZGNSOG1QbFJTei0zcExxTEozU2FCalZ1V21uOVpzc2RCOW9FMFVDRUtkMmpHVEJfYUQ1MWJjekZ5bW5vT3RRRXdXczhIRUFGR0gweXhxYVpBdTdoOUk4a1dOejNjSERhUWlPMVo3QU01SkxMYXhoWkFIRGlyUUNHUC1IRlF3Z0hfZFkxQzJqMWZsejJMbTFENFhMZ3M4Q1hUajdNQ0Npbw?oc=5",
+      "date": "2026-12-23T18:46:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-32008217a9a2",
+      "title": "Quem é a dançarina do GTA 6?",
+      "summary": "",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kZkhaUkJPd1BrZE1LNWVSandMMEJjdWMzSERRbVVPWm5xYnNLQmtybHo2V2RJUkN0VnZLT1BsczVUMzAxQ1dRdjlWM1BLZDBCQTduTjQyZ2E5Nnpxd0taSTF5Z2tZTnZnc1U2bzVrLU9LeGs?oc=5",
+      "date": "2026-12-23T18:00:33Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-887d4cd83e23",
+      "title": "NerdPlayer GTA 6 - NOOBICE E DELÍRIO EM VICE CITY!",
+      "summary": "",
+      "source": "Jovem Nerd",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTBoVEdxckNmRHU1cko0dUhJSV9pMi1oUGprb3k2WGltS0FJV0llQXFBVjM1ZUhFQjA1R1JHS2JQSlZmTFFuQ3JVVUpNWFJ2YXB3OEJ4czBaUkNjTUozbTJtRklhSUFFbWpfTHZWZXBocHEyc1JTM3VDMmxLNkdreGFIcnAzZW94MFktYWZWcmtrUkpM?oc=5",
+      "date": "2026-12-23T17:41:27Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-501584832468",
+      "title": "GTA 6 já foi lançado há um mês, mas maioria ainda não chegou ao final",
+      "summary": "",
+      "source": "Fast Company Brasil",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0lTRkU3RlRSblNPWFBfeFpPZVZKYS1YbjcyQnltWDVlOHhYSVM2S3hYV0RXcG1KMkE2SWxMUFJfOGlUNFNPb2FLMVdBWGpwZFZjcGlxRjREOW02YThFWlpzNjIwemFvUFNFclNXU1B6aHBacXJyZmVNR29vQlhEWlRCaUYzQ0FOcGJZR0lCSEY2S2tKQ3ln?oc=5",
+      "date": "2026-12-23T17:35:55Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-f1cca6ee27c1",
+      "title": "Para além do ‘GTA VI’: 7 games incríveis que passaram batido em 2026",
+      "summary": "",
+      "source": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUt0ZTFEeEVZWEtESG1rbUZDTTdWcW5TUkN6enNULXJaZWo5S1RmQXNmUUdzV0J3VDctZ0wwQjhNRXRvT1Z3WUNYTWxWY1NNZkxlRV9hOURWTnUzeG1JbjAtLTd4elZCR3o0Nzk5MjlRcGotMHZ3MHRDN0laelJTUUJJOThuT09Jel9mbUZFOXlGaV9ySm5Vcm1TMEtPMDZIdjZoNnln?oc=5",
+      "date": "2026-12-23T17:00:40Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-3c62a71ebd14",
+      "title": "Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia",
+      "summary": "",
+      "source": "Canaltech",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUU1kR1FxTG5TOWRRNml0OXB6a0xkQURpck41REpqUmdDU0RtV2JDM01QUS1zVWJTakZZTmNTWGptTjVIdmlKNVZ6YTFqNnAyYU9ndFBkYV93cnl1cGxKQWJwOXB1TWxiN0o1S0hzQVlrU0ZRbzc3Y0V3Q0tzbUN6RGlGNkx3eFVRbS04VHFtc3p1LWdvSlkyRkdrQQ?oc=5",
+      "date": "2026-12-23T16:48:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-9f21bb76eae9",
+      "title": "Manni L. Perez leva Lucia de 'GTA VI' para clipe de Travis Scott | Diário do Grande ABC - Notícias e informações",
+      "summary": "",
+      "source": "Diário do Grande ABC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekEtbkxGZHJVYktmS1VtbGx3MnZpbXZJVFRiWnFudnhmVVNXSEtwZU9hYndpQVRiWElBaklyVjFGUC1aOTRacXlFa1IzbDJORGJ5R1lpMDNvV0RUakdVQkh5Zk01NjJGNjhFV3E1N1dXZFhmOGRneWhqMmFlWnFyX0VMT21tR19PRGM0Uzl1YUJZWHVVdm5DdGhHZmlJc2JGVTNoQg?oc=5",
+      "date": "2026-12-23T15:51:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-0f23def0dbbb",
+      "title": "Por que montar a trilha de GTA 6 virou um impasse entre a Rockstar e os artistas?",
+      "summary": "",
+      "source": "Rolling Stone Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEJJbF9PTEg4bmx5Wm1rdElxUC1XOWl4cTNIaDAzUk9KZlRaZEZRMEJVb3U1SGpKc05GZkZvNTFZN0poY1huejNXbVhRRWtkaVBFWDQtRXozVEtDT0RZVUY1dmZ1Y011OFJicHZaTmVDeHMyNDFjUTE1YWlJNzI4YUEtdS1VT1NUaVBvc0Q0S2F4Uk1mQV9HLVRpUTVyM2RnZzJFM2VUN0J6R3FuUU9ITXMzTDVsTnlvRnBN?oc=5",
+      "date": "2026-12-23T15:12:02Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-759a7935c874",
+      "title": "\"Não foi planejado\": Rockstar revela por que trouxe de volta AQUELE personagem na história de GTA 6",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjNSeHljazQyVnRSUUNUWGdENVpRcWFNaU8tcHFjbHFtTmp1Uk5icVczSUstN19VYzgzX0tMaFJwTmE3TUV6bmFiZ3YzSGgyZ2RzVHRPd0d3a3RMN1Z0Q1hON0JCamhlOWQ4eVBJUzFfRFRZcjZEaVYtZ09DNWtzdDhmWDJ4NFVCaElJZ1FWd3FGUG9fNWk5TVVQa3B2aExxcjdQWlRGMllQWGJodG1zZnZleW1iV2RMOGhsSTJ1c1dqbmpaSDR0QkxhR2p2Z3A2VDlQc1YwZnd3dw?oc=5",
+      "date": "2026-12-23T14:44:09Z",
+      "tag": "Gameplay"
+    },
     {
       "id": "n-91348e7d1408",
       "title": "GTA 6: Travis Scott se passa por Jason em videoclipe e vira alvo de piadas dos fãs",
@@ -23,6 +113,15 @@
       "source": "GameHall",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fOExqdVpoR2FWdVpFWURncTVqaXFZbVh2QUJmQnFaVVp0bldmaXZGU0JyS2UwZ0VjaXlsNUwyRG82Q01NaXV3RWJHUDlEbndsOVZKTG1KUE9JU1ZyVVVNRVNxNjdjd1cyaW1tMNIBdEFVX3lxTE1JLXZERURRSTM3SnFkaXFEem10eWVrX1Z6UmJtcFRmdkFxbHl2bmNKdnZGTTM1czR2RW1Fa1NhLXRDX3lUYjlWbFJaM2ZMRzRHRjZETjV0YzFwTG9GcEcyajNyZ2RlQ29QNGc2RlFSZUc5SXVX?oc=5",
       "date": "2026-12-23T13:20:29Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-481d05912e0a",
+      "title": "GTA 6 no PC: Take-Two derruba 2.441 repositórios no GitHub e atinge port que batia 40 FPS",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ0g4NENpT2l0NE4za2NsNWItUmZQcXhsX0p1UGNpX0txUExMaTlHdWh1M2JkN3lxUkVMQ05SaXB3T011MG05aEtHX3NyVXYtOUN3c0prVm54TXMxdFEtbWR4RmtFV1d6NDRFcG0zU1lPSlhmczJmbGZtTTVGempyM2lFcGJCVUc3d3NQQ2RwUk5CQ3ZsM1A2aFBfSFZrR0RBNnc?oc=5",
+      "date": "2026-12-23T12:58:46Z",
       "tag": "Notícia"
     },
     {
@@ -104,6 +203,15 @@
       "source": "Critical Hits",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnk3UzNsY2NWNGhGWnAwZzVBZnBWNGlVMUtmdVBzd2tCUTJhNWhRSkE0TXI3TkJ5dmF3Sm9WM0pOek1Ma19oNTRQMVU5Q2Vla2RKeHNDM1B3RlFQQ05nV3F3S1BUd1dHbTNLaFlpUU5wYWhGRjlhS3N3SmFhTjU4dTBBbE1BZ3dXWnNsQ2pB?oc=5",
       "date": "2026-12-22T19:25:42Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-fc8c4324bb2b",
+      "title": "GTA 6 usa C++? O Grok respondeu com certeza #Shorts",
+      "summary": "",
+      "source": "iMasters",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SUy10TU5FSTBHR3hSRWI3MGoxc2wyN2tOVVZrSzZsaUVQbUYwOXpzaFNHa0dmLVc1QS1NRTNfLVdpRDVMeW81bkRGVUNfNlYyNFhnR1FB?oc=5",
+      "date": "2026-12-22T19:21:13Z",
       "tag": "Notícia"
     },
     {
@@ -618,117 +726,16 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOR1lmM2Z2RnBKU3JmS0Mya3J5SDRMeGN5SFlKNW1KeDJIeER5TE9EWVFWVzZ6SHJSZTlpRVNlZGZxTzBfZ25VVDIydlQxbnBFT1AtM3I3dlNkRmR4eDRuSUVUangyUFFGZVlqeEJVQy1qZTFZVlpmYVI0Mms0Um5pcDNSZ1l0bWY2bURiOHk5RXktSUkyV1gzVkJ1N3B1bDQwTlhQRG0yWXc3T01EbEV2cnMyNTNkdmR3OTFuREpGQTd5MDdzVHJNdWZZMA?oc=5",
       "date": "2026-12-20T15:37:45Z",
       "tag": "Lançamento"
-    },
-    {
-      "id": "n-83453dfce049",
-      "title": "Irã proíbe venda e distribuição do jogo GTA VI no país",
-      "summary": "",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcThESzkxVU55dGJpVUsyZVg0YS1uTnhVTkk0eGdwTU0wbnB5akZvdUJBaVlmR24xV2xOVkw2bjhYdURxdDlEVjVhOUlCZ3RvQ2NRN0Fqem1UUHJDa05neG9qQjdXeDRCeDBacnJOYm90eFRxQmdXbm1XeUVNTDN0QlFnZ3NXZk5fOXZNMWhiLVI0RE1PS01SeUpmVV91MVk?oc=5",
-      "date": "2026-12-20T15:16:33Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-b3452c16b5a6",
-      "title": "Irã proíbe venda de 'GTA 6' no país por violência, nudez e relações 'fora dos padrões'",
-      "summary": "",
-      "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSTQ4WXB1U1dMd2pyZUpCamF6SzlUNjlweERmcklmdVltLXJUeC1raEhkWGNwOU10NEVnckFpV1VEUEJ5UUo5MVZhVTNUWnpXRE9TQ1ViQjV4THBXbWVmVFRtdERmMFpqX1lfR0pWUHFmeU01MVkxbUdpc3JDVllmT214SmdvVXdneVg5VzBRWDNJQk5aRlFLQmVlVk1JQm9tbjc1N1RpN3BZNHUtb0N2c01oeDRCTnljMmhFaVRIQXN2U3BEeWtrcU5oUk9ud2Jn?oc=5",
-      "date": "2026-12-20T15:00:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-24ffa2a3fc5a",
-      "title": "Irã proíbe venda e distribuição de GTA VI por conteúdo de violência e nudez",
-      "summary": "",
-      "source": "Rede Onda Digital",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdG5SQUtYaTZNa3RMUU9lUlcwenpWek1hbW5xWktEU0ZhVTNKQTVFZWxPZVV3dU1uTFZ6OU9JaHFfQi12YXZrWHI1NmpzVWp3R21OMXotZDRXR3BpU3huVWZQTVo2N2loVEdMNTdyX3VHLTZzRGlxWmpfRzhPX2liUVh4a0k3a1dMNER0eGFBaWdiYk9idTZnMzM0Tl94Z0JUTGNSemFXWWJUZnA0S3BpaTg2LVRmNGo4?oc=5",
-      "date": "2026-12-20T14:48:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-43b52035c263",
-      "title": "GTA 6 Online: quando o modo multiplayer vai estrear e o que já sabemos",
-      "summary": "",
-      "source": "Canaltech",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOEduYkR4b2Z5X0x6Y0NHenlfN1lqQktvRWQxcDNYaW1JYlZjb3BLejltY3NQSlJVT2N1dElDb2tHOEhza0h5R1p0RlpxVzlVa0lWWDlaQ2ZRNVNtaTgwcjBVa3hJTEpMb2lXNHNqckZ2TU5kMlc4VERnSnVYbWJMTnhn?oc=5",
-      "date": "2026-12-20T14:30:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f3f5e15a14e3",
-      "title": "Irã proíbe venda de GTA 6 por violência, nudez e “relacionamentos não convencionais”",
-      "summary": "",
-      "source": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVZqRk9makFvQ0RLeEdxMlMyT1JDR19DQUtXR1JNUU96V2VwalNLS19KaC1nSFFvQU5DVldUTDBSR0k3NzhnTlhybFkwalg2OTktd2l1WEROVWpGVWIweVUzRENqUVJBWXdZMVkycDdMT2h1aVp3aER3Q2VCUmlsX0JsaUxQYUYxS1Uybk5RcS1NaGJQYjRnRGpOeXFTWEQ0VU9ndC1ocVh5cVBlZG15TVo3UlBpeF9C0gG-AUFVX3lxTE1XbFR3OUlBbEFIOEY1Tk5TcDRMMDl0aU41VUJKaU5Fb18xZ2FnbVhRLVNHczZfc05OU1YtclU5b3ZxbnlnTnBUdVQ4dHozWWlnQ1lTVmhTejRZVjRYYmRhQ2RyOEM4a00xUUlneXdFVWdFb1QyMVpoY25zX3F0T3BYYzJUNVIwd3MtX3IwRlo3YlI1MnczSUxkVnBlS2hoblFRaThKR25CenZMWEtKQ2RhSkZqUC1MR1l0Y3pGZmc?oc=5",
-      "date": "2026-12-20T14:17:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-397bbfd9af1b",
-      "title": "Os motivos citados pelo Irã ao proibir a venda de GTA VI no país",
-      "summary": "",
-      "source": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXlTbVVWYlM2RHZEQUh6YTllRzQ1N254QXdzTmlVZnp4dDA2TThqVEtpaWZrQkRpZVVDOHU2VGtVRlF5Tk13cXZqVzlyMkRvcVpYUkctbmFDRi15SW1NZGgzeUhiQ0pkaUU5MGYzZnNBOWF1a0lfZ2xuYnVLd0ZjYm0wM2lzVWtUQ2o4aGtla1VBVTh2Vnp0RkdBbEwyQQ?oc=5",
-      "date": "2026-12-20T13:32:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-88d43d5fde08",
-      "title": "Irã proíbe GTA VI por violência e nudez no jogo",
-      "summary": "",
-      "source": "Correio do Povo Penedo",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3p3cTRqd2NEbmVuYVR6MGNLc25mRVpuelF1Zm1idTRqYjVNbGV6WWVSVjh3dm5PVGlpdXQ3UGZIQm9xZ0VVVGhmYjh0TW01WTZ6U1prS3JQSjNhcjRjMU1RRjVMMzlZMmtBNVRoWlRVYjBoZ1ZvX1NleTZSUGU3eFRqUV9xNTlQVzFzVTlCdXdpZ0NUTEN2dGdmT1pNblU?oc=5",
-      "date": "2026-12-20T13:31:05Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-ae4e60c17a68",
-      "title": "GTA 6: jogador zera GTA 6 em 21 horas e bate novo recorde",
-      "summary": "",
-      "source": "Flow Games",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wRC1PM0FxazU5U25qVFdNRG94b1IwOEU4dzVwSEZZWE1UUjBacFRTZl83bkw3ZEFNWFdzUjRIUkNCMTdZbjZtVWNtMVNSTjJ4S3B0aUlZQmJMR3pvVkpyWXRTR3otemt6dTdabENzX2VCWDd6UjYtdVc2QQ?oc=5",
-      "date": "2026-12-20T13:00:04Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-940628f8c9b1",
-      "title": "Novo recorde: jogador zera GTA 6 em menos de 22 horas",
-      "summary": "",
-      "source": "Flow Games",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wRC1PM0FxazU5U25qVFdNRG94b1IwOEU4dzVwSEZZWE1UUjBacFRTZl83bkw3ZEFNWFdzUjRIUkNCMTdZbjZtVWNtMVNSTjJ4S3B0aUlZQmJMR3pvVkpyWXRTR3otemt6dTdabENzX2VCWDd6UjYtdVc2QQ?oc=5",
-      "date": "2026-12-20T13:00:04Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f0e488c5df3f",
-      "title": "GTA VI: Irã proíbe venda do jogo por conter 'violência intensa e realista'",
-      "summary": "",
-      "source": "Exame",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORktTcl9ZVWlVSlV2dWFLTnYwMHRxRnlzNW1JOUFNaVlaeF9fMnN4SUtiYVZNWnZpTVc3UW1WOXZfT2VIeGZpZ1laY1pVUWpTT000WHFYa0xrOUh2WGNsRU1OVjhrTDJUcGNvS2YybUtHTHpSaGpFOTVXZGtBWHVnRTNsUzlPNzdQVWdpajlYN1hWQzlGV1BxR2RlYWo?oc=5",
-      "date": "2026-12-20T12:01:53Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-d8c8953a1938",
-      "title": "Irã proíbe comercialização de GTA VI por cenas de violência e nudez",
-      "summary": "",
-      "source": "Jovem Pan",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2szeWxLbXlCTTJiS2NsQ29FRkswMVNfcndGQ25WLXFoeWFqRmxVZVVBRy1PNC1LTHdZdzd5NDQ4bXlCSmpUN1l1WnVNWXhiTkx6SGRNNTNVUGthRUFYSmtvRDJlcUpLb21wTVJZTURkRzRIREhHUlpjV3dHemtDTnpDOWVWTjd5OTBocFp4Y3ZzWC16RmZReWw5SzN5UFU?oc=5",
-      "date": "2026-12-20T11:53:48Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9e8ed0314c2a",
-      "title": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
-      "summary": "",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXJ6WVJ2NmpmUnYzX041TnJJcUMzeC02NUlkRFNhTk44OG1ISGpwZzVnV25YRDJRSUZBc0FBeFlUT2pkeU9EcDhQSGFqMzk2cGgxRnBSX1dZdEktT0dkbDAtd2M5ZWhJc3haaE1VY1ZRajVwWkV2RkNKRG01NEVVYlRQMm5jRmhOMTR2bHNTVW5nWEtUV3hJZnJYaEtsSjFnSmYzRmhfV1dLdDcyM0dkZk9RWWY3cjd4NU1EY3Zhd9IBzgFBVV95cUxNS1lkQ2tETkFxanZINXcyNWU4VGNxM2tDcVJCQXJjb3AyX3liRy1Va01kb0lVVHdoSGpRN1lWVEJhVTdVeWR5QWxtdElha3RLaDZfaUtWcTExY1liU3E5VDdaYlp1VzUyMXUwRWpzVEdoUEJNUGNfQzMxbUxldDVaWVZOTlRxN2NNa2RBS3R4cWV5a0VHZ2NoM3VFVzdrTlNjWHp2a2Rfbk1uUUFtUjE3YzZTQ1ptN3dNME5nbVlYVllxek1HSmtsVzdiTkNvZw?oc=5",
-      "date": "2026-12-20T11:16:21Z",
-      "tag": "Preço"
     }
   ],
   "videos": [
+    {
+      "id": "yt-foYRAI8OSug",
+      "title": "Como eu SALVEI um MACACO TIKTOKER no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "foYRAI8OSug",
+      "date": "2026-12-23T15:00:33Z"
+    },
     {
       "id": "yt-yHMhICOCOcQ",
       "title": "GTA 6 deixou o The Game Awards 2026 sem graça? 🏆🚗",
@@ -1002,13 +1009,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "atq1UC342QM",
       "date": "2026-12-04T06:03:29Z"
-    },
-    {
-      "id": "yt-_43xRSClfSI",
-      "title": "GTA 6 MERECEU a NOTA 99 no METACRITIC?! ft. @CanalPeeWee #flowgames",
-      "channel": "Cortes do Flow Games",
-      "youtubeId": "_43xRSClfSI",
-      "date": "2026-12-03T22:00:25Z"
     }
   ],
   "characters": [
