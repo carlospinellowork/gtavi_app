@@ -1,6 +1,6 @@
 {
-  "version": 202612222056,
-  "updatedAt": "2026-12-22T20:56:16Z",
+  "version": 202612230059,
+  "updatedAt": "2026-12-23T00:59:20Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -8,12 +8,39 @@
   ],
   "news": [
     {
+      "id": "n-281db8607db4",
+      "title": "Jogador retrô joga GTA 6 no SNES enquanto o lançamento para Switch 2 segue sem confirmação",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUdxcGp5VW1aQ29fdVV6VXhoVzB5UTlkd0R4eFBDUGVVZWZsZmhYNFBTaFQwanJfbEtxdE00aHpnbjg0bjFUdXd6VWszaUQ2OThDX1BlckEtRXBnbVRKTW1LYXZ5dTV2MU54Z2x6TVdyRTJBUEc3cFRpRG95V0dPM0pzV2NtOUF6dWRka3dSSFo3VWFIRjQ0V0VxVXc2Z1Nyb09FdTZNd3loOW5PYWJJY2t1U2lLejZ4cFBzV0JHd2xMNW55T2dVSy1HeFAxVG1jdkE?oc=5",
+      "date": "2026-12-22T23:30:00Z",
+      "tag": "Lançamento"
+    },
+    {
+      "id": "n-9cbde4ed63f4",
+      "title": "GTA 6 vai ganhar colecionáveis oficiais em escala 1:6",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSXNqOG04Zmwybkk5Wl9NTXlmZXpoZXRkVXFZTmFJYUIzQ2xmSVlnclBOWXdleXc4cDJ0X19NQkZwSHV2WHlzQXg4MFdUYlRTUmlkcEdSVk02Vm8xME43MVVKaHRDekJvRms4S3pjc0R3bWZUUENfSHJhSGlJUWxlVG5fOA?oc=5",
+      "date": "2026-12-22T22:10:14Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-66362440e681",
       "title": "Atriz leva PlayStation 5 em viagens de trabalho para jogar GTA 6",
       "summary": "",
       "source": "UOL",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1RwZFZ2Q2NnYl9ZZ1FtNC1IaUxWS2dmeThCcko2VmF0NC1vNHVEMVF5RTlDUzhaR1BUY0kwNEQ5SVFfR0pOZGo1Nk4tTHF1amo2eFJJUDBZNllNZlRaRlc4LWN2U0dLMWtMSUcyU1ZXN3NRanUzdmZ6YXZjTHJuUXlFMGFLMk80ZWIxZy10ckxPYXB5VlFHVGc3al82VFIwMjVRXzBlbjVSckhCa3Y4RmljcjBlbzN1VUE?oc=5",
       "date": "2026-12-22T20:41:13Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-1933e522dd1d",
+      "title": "GTA 6: Quem é a Lucia na vida real?",
+      "summary": "",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qVDVycU5YSXFob3dQUWVVVlVaZFlGWGZOdnIteHdxMjBhempNeVd6QlBZVXd0bnZoUU9uVVMwYTVrNENsSUdOY19jNVk3VmhVWHo3RE1SblI1TkdwMHc5SFM3ZU5ENlhaRk8zaURWZGp4QUF2bEZ5cy12SQ?oc=5",
+      "date": "2026-12-22T19:00:27Z",
       "tag": "Notícia"
     },
     {
@@ -53,6 +80,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-c6332c66fd9c",
+      "title": "A maioria dos jogadores de GTA 6 está levando o tempo que for preciso para zerar, com apenas 11% dos fãs tendo concluído a campanha",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR28xRGFqcjJDWFROdE5DUHd2UkJEX2NJLThPV1M0Q2lOc2tVTHpKR2FQSDgwU0xtYk1kMDZTQ0dSVkJHVHplY05mZXpOMERWYTVZb2hCUzJ5anRTZWk4Y3g3cUUxS2ZUN2VubVdrMjhxR2lydnM4VGlna3VibTNib1BMUlRaX0ZIWGtyLV94V2dZOVh5OFpUNTJZbVozTGktQnRmVHJDVi1aQm1Zc3FnRHQ3QktCemlqVHdaRzJPZWxubXRjSlRZWVpyMGdOTmRReTFubUlvNFRpdDBTd01r?oc=5",
+      "date": "2026-12-22T15:48:48Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-6429ef53b3ec",
       "title": "GTA VI é o primeiro jogo que entregou uma experiência de nova geração, diz criador de BioShock",
       "summary": "",
@@ -77,6 +113,24 @@
       "source": "GameHall",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xaUtjTWhQYUdTQWljMW5yUXRWc1gtcVhkQ0JjLWdYMmNYUWlFYm9iUlFSWS1TN21yZTY2TExHUUNIVFZST1ZmRlR2Zy1ibEJLeDRYbXRWc1ZkSE9wc3cyUklKdS16bGltWVM0dnVtSEVQd9IBekFVX3lxTFBpR0JXVjJzcHQ4ZnVxUTU1Sl83T3FoVTB1SWVsX2NyVnRSV3VnanlldEtHcmw0cVVvWThwa0pzTXltY0pOTVRPMk9HRUkxZnd5LWhKZkV5YkE4SFFrdWRWekJsTjNYY29zbTdtVm9VR0xxVEJ2NWVSQmdR?oc=5",
       "date": "2026-12-22T13:35:03Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-49766d80d06e",
+      "title": "GTA 6 roda a até 45 FPS no Steam Deck – com concessões, mas de forma nativa",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzA3YXptNWdSQTRsMjhwMDR1UGlSY0FyaTJra0xaU29qS3daNHR6eWdlajNBN05iTTBCTXVvN1NJa2JxVHF6dGQzQTBkNFdwM1Y4QWxhZm5HUFFtdDJScTQwLV9wZHlsbi1OTEtDYmlaTnpQYS1VX2NISXJqODA0WWlwTXIzT0djRDgxUFM2Ml9Fd1ljbUJubEd6dk1OenRVVUM3MGx6WHBkc1RkYVlvNERaUjhGSWEwaGc?oc=5",
+      "date": "2026-12-22T11:19:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-77da100177ea",
+      "title": "Grand Theft Auto VI ainda não perdeu fôlego contra FC 27",
+      "summary": "",
+      "source": "Meio Bit",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3BBNlVFWUh4R29oa2tUQnZlaDJ0WFpkYlNCTVFrLWd1OHgzRW9RZW03a3k3QUpFTnlJdjJWY3RxQ1BIUXhBNGZuMi1OS3hIN2NkSjNQUDhOcU5Wa292anRSbElodlduRHdZaVAyNjBUNEQxLXFuREtJYUFVRS1TS3g0YXFrUlkxOXhiRGVPUFZYNFR5STNhelhQdl9DU2xuQW52X1BKLXpFaWR6OU5WRw?oc=5",
+      "date": "2026-12-22T00:10:58Z",
       "tag": "Notícia"
     },
     {
@@ -212,6 +266,15 @@
       "source": "Flow Games",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNDJOMUJNRlF2UGN4TTN3TmZHdzFITklVZDg0bFpYQ2VnUVQxVUh3dDBqV3BpN0hwWE9ySWRNamZGRVJVQmdaWnhoVUI2aWdjZENBYk1Cc2RIdG16bU9ZR05XS21wd0MxM0NpaEVUbG1WbkdTY3F3VFh2akcwaV9NRA?oc=5",
       "date": "2026-12-21T12:31:47Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-9b4e311a1095",
+      "title": "GTA 6 ganha versão não oficial para Linux e já supera os 30 FPS",
+      "summary": "",
+      "source": "Adrenaline",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkxpeDQwYjBYd1FWaWR0X0oySUR1STRDZV9sYk1UZEdjNE1Td095OHRPdU5CdkJCOU5hZWdYZlEybWRGQ2hjYjVtX19keDQtaThxMTJiNGhOelVoNHN1WmdYN3lxQ2RhNFlVcVVsTjZMVERZUDhlWlkyaTRkMGhFY3pFSUM0NU0wMUFuQWhRTQ?oc=5",
+      "date": "2026-12-21T12:23:00Z",
       "tag": "Notícia"
     },
     {
@@ -663,72 +726,16 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVUs0cjN6am93VmhDNEstMDJtNlhTelFrenk5cDVBVTBEYnJHdEcwTEdXMjExRnFrRzd4d0g0WEJWajBhOUtadWY4YkpkNkM4WXRUanpUSENEU2p5Z0w3QkJMWE1VMklISG9wem1uT2pSNmQt?oc=5",
       "date": "2026-12-19T16:00:12Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-c1a0db5037c4",
-      "title": "Fds - O que esperar de GTA 6 em 2027",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZWdMRDgxLXBMeTYtMDJ2NURlaDJMU0ZKNDdqQXExUDNCVkZzMjVFVEsxUW1MLWRHbzRFZk9vSUxKblg5cGpYUGZ0R05RakxudUZ0X3ZFSHVISHJ4eDF3MEROdHRyTGZVX0VOYnZ1d3FMSmYtd1hjWHMtYWNyWGU2ZmxRQVhiSE0?oc=5",
-      "date": "2026-12-19T15:04:26Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-1a4771e70ee2",
-      "title": "Indústria dos games teme futuro pós-GTA 6: é provável que os próximos jogos de mundo aberto sejam insossos",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRk9zbDNmOF94TGxscUF5TGFxbXhJb3c1T1ZtTDRyN1R1T1VhV0t5ejhKaHduNHpNVDBja2czeFZKRzRyVi1GM2lGYjNpdWxUenM3eXRXT283TVZEd0d6WjhzR0N4dWVFS2QyUmF6NDZmVWs0THdVZ3Z5THRLdWp3eUdkamNSWmwzTVFiT05mQTJwNTBVUFdDQ3l2cHpLb0d0RUs5R1FXa3dySERwb3dXU2ZiZmkwVldJNUNodXdaNGVwNzFVV1NnZ3U0TkY0N0VPa1RWZFNsUmh5c3cwX28w?oc=5",
-      "date": "2026-12-19T13:03:24Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f57e6d7c732a",
-      "title": "GTA VI é eleito o melhor jogo de 2026 e entra para a história dos videogames",
-      "summary": "",
-      "source": "Coluna do Meio",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzVKYkNTVWFOakVuZS1PeWFKdE92eExtWWVnQU1WR2VLalN5Zm1ETTVldlEwSVUyaElYNEc5RFVwQ1NJbmNPdnV0RklZVE5xV0RXOTc3UUs1TllQUVdscDlSMnhJZXZOT3RabFdjRTFIaWtpTHZ2Y0dPUlV0U2dHcHhsT0pLMklZYTNLR2FaNUxKa1o1Z1dkdlczVFlkcTR1Yi1tbkdpeU9aaG4zS0JOUXpZdEpNUlk?oc=5",
-      "date": "2026-12-19T12:50:39Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-e50fe566d751",
-      "title": "GTA 6 é eleito o melhor jogo de PS5 de 2026 na votação do PS Blog",
-      "summary": "",
-      "source": "Cromossomo Nerd",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3h0Yk84ZnpySXNIcmQzaGpheGRhdjRrbWlWZGpJVWhuV1BnNGpUWXk3TW5BSEF1RWN5SmhjSl9NQnhpV0pFVE5UNXo1VWZCcGVPSXpuN1JXQk1lMFllUHdHT2VyRGx4dkl3OXF6YWJSY3ViVDFyZXc5bFZ0cGR2aUpkY1A1Z0w1TXhyQWR3UEw0VHg4SE0zZnRYTTJISkVqX3lhTQ?oc=5",
-      "date": "2026-12-19T12:45:19Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-184e4541f635",
-      "title": "Jogador de GTA 6 descobriu que Jason está sendo perseguido no Capítulo 1, e os fãs têm uma ideia de quem poderia ser",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWC1zOW1UZ1lDYzVMVVh3eTJUSDA4QUpPYlgzWGJpT2NFYUs0UVNSMHJ4UF9hQ0p6azF3SGctRzlZZUU0akE4WmhHOG8xZ3V2TnhWODZyWlI0S3pTVjBHNS1nTEVEUEthVUQwVnFVSmc0bDJfdDlRMk5qTlNWMHlBQWtZdjA4YUU4VEFHdlM4N3B1Y2ltYVFLeW02NWt5WHJCenZ5dkc0WTdSLWs2dl9qMlg4aFFPcDcxUmUwRGx5aHBlM002eE4wZndjUEtPQkcwWWJBdHJTVHNxUVVrT0Uw?oc=5",
-      "date": "2026-12-19T11:03:26Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-1318c8b003bf",
-      "title": "\"GTA VI\" é o jogo com melhor lançamento de todos os tempos nos EUA",
-      "summary": "",
-      "source": "Notícias ao Minuto Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2dGclNydWxwMk94YWp3dDZaNmlwQUs3NW5SNGhzdXZwMjVsdHMyRG9QcFhPakNuTDRvVmNJb3pWX09QZEJmdVowclJDcGN4Ty1uY0hFelZsUTVwOG5XSVZqNjNSbGgxeFFKY2UyQXRCcElvRUN2TWE1cG0tS0w0X3Q5cGRJUERSd21zWXdkRE9HRzdUS3VoenZBMUdTQ2RKUDhpak42WjExWjZwQkZTeEpnQQ?oc=5",
-      "date": "2026-12-19T11:00:06Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-d21d309ccfea",
-      "title": "GTA VI une mundo aberto com um amor bandido; veja review",
-      "summary": "",
-      "source": "O POVO",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWdCT1p0aGJ1M1dDYnNBN0J3VThURWN2Um5zbkJUYzNmbXJnWEpSNXNMMDgxUDhxMjNkS0JMUG44TVA0V1NENjVWTXFUMC1iOXp1b28wdDFSUDNobFVZNGpNVVp1U0t6azBMWnlQUzVNSkhXRG1RT3VSbXpHR0lMV1VyWHF3aDhZVWhUVFV6T0w3MUZxM0ZiZ1RNNUtRTWlaUEs1Y2UyMlZFdTlLejAyZzJHdzNTQzBrbHVTQ3lB?oc=5",
-      "date": "2026-12-19T11:00:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
+    {
+      "id": "yt-yHMhICOCOcQ",
+      "title": "GTA 6 deixou o The Game Awards 2026 sem graça? 🏆🚗",
+      "channel": "IGN Brasil",
+      "youtubeId": "yHMhICOCOcQ",
+      "date": "2026-12-22T23:00:07Z"
+    },
     {
       "id": "yt-Ycl1pTmiDzc",
       "title": "25 anos esperando pelo ÚLTIMO SEGREDO do GTA 6...",
@@ -1002,14 +1009,6 @@
       "channel": "Cortes do Flow Games",
       "youtubeId": "_43xRSClfSI",
       "date": "2026-12-03T22:00:25Z"
-    },
-    {
-      "id": "yt-L96yUYLC_BA",
-      "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
-      "channel": "IGN Brasil",
-      "youtubeId": "L96yUYLC_BA",
-      "date": "2026-12-01T07:14:34Z",
-      "approx": true
     }
   ],
   "characters": [
