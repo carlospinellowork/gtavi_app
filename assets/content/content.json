@@ -1,6 +1,6 @@
 {
-  "version": 202612230059,
-  "updatedAt": "2026-12-23T00:59:20Z",
+  "version": 202612230657,
+  "updatedAt": "2026-12-23T06:57:58Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -15,6 +15,15 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUdxcGp5VW1aQ29fdVV6VXhoVzB5UTlkd0R4eFBDUGVVZWZsZmhYNFBTaFQwanJfbEtxdE00aHpnbjg0bjFUdXd6VWszaUQ2OThDX1BlckEtRXBnbVRKTW1LYXZ5dTV2MU54Z2x6TVdyRTJBUEc3cFRpRG95V0dPM0pzV2NtOUF6dWRka3dSSFo3VWFIRjQ0V0VxVXc2Z1Nyb09FdTZNd3loOW5PYWJJY2t1U2lLejZ4cFBzV0JHd2xMNW55T2dVSy1HeFAxVG1jdkE?oc=5",
       "date": "2026-12-22T23:30:00Z",
       "tag": "Lançamento"
+    },
+    {
+      "id": "n-15bed9d70df1",
+      "title": "GTA VI pode receber “mega expansão” com 5 capítulos adicionais, diz rumor",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmxQUWhhRjQtNnpxT1BJNElUakRhOXVLQ1hucGx4M1NreGRGWkFXZ0Z2YWc2VDU1Wkp5VjhwV05BY01YY0c5a29hVXdlV0N4THZINi1rLTRoSXVuM1hoWkhUZG11QUtRZFZhbm5LOWh0MDN1OGpCS1JmVG9VZF9NVlNISDBFeExFb2R6Z1dFTlJod21LdXhPR9IBngFBVV95cUxOM0NjbU5zNWRrZjZMQVBQRWlOWHhzOXlMMUF2QUFhU3VfQjNqc3RiR2hnaDNFZW9yVXlzUlZtZk5NR05LVmNpN1R1aUN5WkdxXzVkc2M2ZUtHaGIwb0F6VDItcG9zc083c3hIbHVFUVlsZDhjeWlYano4UzJVc1ZCbkpFeUZESlQ4NmNveEJ3VGVGTHBkVFNBU09GRlgzZw?oc=5",
+      "date": "2026-12-22T23:11:01Z",
+      "tag": "Rumor"
     },
     {
       "id": "n-9cbde4ed63f4",
@@ -35,12 +44,39 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-fa77188d933f",
+      "title": "Rockstar explica o retorno de Niko Bellic em GTA 6",
+      "summary": "",
+      "source": "Critical Hits",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWnk3UzNsY2NWNGhGWnAwZzVBZnBWNGlVMUtmdVBzd2tCUTJhNWhRSkE0TXI3TkJ5dmF3Sm9WM0pOek1Ma19oNTRQMVU5Q2Vla2RKeHNDM1B3RlFQQ05nV3F3S1BUd1dHbTNLaFlpUU5wYWhGRjlhS3N3SmFhTjU4dTBBbE1BZ3dXWnNsQ2pB?oc=5",
+      "date": "2026-12-22T19:25:42Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-50a3153e7bec",
+      "title": "GTA VI: o jogo do ano realmente merece nota 10?",
+      "summary": "",
+      "source": "GameBlast",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0hUUGdrSHY1STdhR2VqTmlnTnNDRFo3UnVxempkSHVoQ0pEQno5RU9ZWmM5ZWxRMDZlRTI3ZVJTS1M2U3Y4YlJ4eWZVRVcyWHJwblQ4Ym9SaXZ1Xy1Jenpuc3BTenQ4a0YtQmRRLWJCbkZpWDVNNTYzZVJwa3k5TWhuaUhpQVk?oc=5",
+      "date": "2026-12-22T19:03:14Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-1933e522dd1d",
       "title": "GTA 6: Quem é a Lucia na vida real?",
       "summary": "",
       "source": "Pichau Arena",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qVDVycU5YSXFob3dQUWVVVlVaZFlGWGZOdnIteHdxMjBhempNeVd6QlBZVXd0bnZoUU9uVVMwYTVrNENsSUdOY19jNVk3VmhVWHo3RE1SblI1TkdwMHc5SFM3ZU5ENlhaRk8zaURWZGp4QUF2bEZ5cy12SQ?oc=5",
       "date": "2026-12-22T19:00:27Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-27ab8dee3bc5",
+      "title": "GTA 6: o jogo estará disponível para Nintendo Switch ou Switch 2?",
+      "summary": "",
+      "source": "Sortir à Paris",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUUN0ZGtVbTdsLUZZNk02b3A1aE5yQUlRTlRpcnY2dmxmWl8wTDdnLTBaSllkT2piRWF5UFRQc19TZTM4WFRsZzBsLTg2R0NqeGtmb0dDZk9VM2xWRzFXb0NNV3ExS2ZZRzBYMHoyblZETE93WHhkY09wdWF4aG45czJKM1U4cUllRjhVSVB0cFU4QWowN1QwSDNmUGR6YkRlWWRyVnZNMHJycmxXdFpoTWZsWG9xczZIdGhhd1V1VHZRZk41S1l5VW5iT0l6TC05b3piWQ?oc=5",
+      "date": "2026-12-22T17:26:49Z",
       "tag": "Notícia"
     },
     {
@@ -68,6 +104,15 @@
       "source": "Meio Bit",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeDhIQ2JzQ1lqUmg5Qzc0WWVXNlhlR0Fza0ZpNnRuZm9oaWVXdndZMVJ0U3hwS2RKTkhPQUhyQkRpYnYwZ1ZwV2pVTzRvaFJMeGlkTjFfV3VWTndKUjNxSkZOeHJEdDRmbGdOUnIyNV94TVh5QVdJdENGODFua05kSGVuTm54YjQ0d0hfM3RDUlRYWld4YWw0bWhFNA?oc=5",
       "date": "2026-12-22T16:41:24Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-c81dba1d7c9f",
+      "title": "Coil Raiden em GTA 6: como roubar, registrar e recarregar o “Tesla” do jogo",
+      "summary": "",
+      "source": "Arkade",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlU1YjBCbWtKV0FqMkVnMXU5eURxOGhVckVoQTUyNS00bjZWRWV5eXhLdVoxQWFTb2EzbVJUcXJ1dnkzUWpiR0o4S0FyWGRXdTZmV3VwLUJtT1RoUzNMd2djTHltOEN3c0VvanpJb1dMd2pZVkhLLU9YXzhmUHpSMmhXdjR3TlUzbVBudWlTZ1ZIZGgxdnRSaGd3?oc=5",
+      "date": "2026-12-22T16:00:34Z",
       "tag": "Notícia"
     },
     {
@@ -123,6 +168,15 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzA3YXptNWdSQTRsMjhwMDR1UGlSY0FyaTJra0xaU29qS3daNHR6eWdlajNBN05iTTBCTXVvN1NJa2JxVHF6dGQzQTBkNFdwM1Y4QWxhZm5HUFFtdDJScTQwLV9wZHlsbi1OTEtDYmlaTnpQYS1VX2NISXJqODA0WWlwTXIzT0djRDgxUFM2Ml9Fd1ljbUJubEd6dk1OenRVVUM3MGx6WHBkc1RkYVlvNERaUjhGSWEwaGc?oc=5",
       "date": "2026-12-22T11:19:00Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-a7de09779447",
+      "title": "Como achar os aliens no GTA 6: missão secreta completa",
+      "summary": "",
+      "source": "GameForFun",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EVTJOOXk3NGNFN19jZDd2TS1BQkwwaWVLbUg1YVh3aUVLSHBEYlZaT1ZWdnpuQzluUEwtaHdKODFkbldCR19GMktSZDhFekJDTExZb2RiY2ViNTJBcnJxVzNrY2NIcGQyZjV1MFlMUVgtS2s?oc=5",
+      "date": "2026-12-22T01:54:42Z",
+      "tag": "Gameplay"
     },
     {
       "id": "n-77da100177ea",
@@ -332,6 +386,15 @@
       "tag": "Preço"
     },
     {
+      "id": "n-ac8dfdcf37d4",
+      "title": "GTA 6 pede cerca de 50 horas só para ver o final da história",
+      "summary": "",
+      "source": "escutai",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10YU5lWVR4Mlh1WEJzaUVjVVdEai1FMEJOcWZ3bUN5TkdFc2ZTSTJScEJXWVBJUFRKOVlYUDlZSXlVUFpreGZGS191akQybUJIcVk0SlVrTS0?oc=5",
+      "date": "2026-12-21T05:09:14Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-15fc5c39ca1b",
       "title": "Como pescar no GTA 6? Veja como conseguir uma vara e pegar peixes",
       "summary": "",
@@ -348,6 +411,15 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDh3amt3eFZ3cUlfb0hVa3VpSHhzNktiQTA1V2Z2TnVuSlFZQ1ItczJ5Sm82TUJmem9uS2hZZUtub3lkUENvN0ItTmJoTF8zLVozOU9Xc1VIVHpocmJVbTBTa0xZOGdHR1hxTFppUzc5VUJNd3I1SWpMd3N3b0V1TGlvSXpzcEhhMnZYUFpHeGtxWlhTSGhFVU42Q2xFekNFeTZTbnQ2Um1ZNUxwamxld283SnEteGpDUTVrRtIBywFBVV95cUxQRUVrT2NSX3Y1b1JHSUVrV1NGa3pYdFVFTkl5TWtLY0NLcmhZQlJuUlpqWnNKVzZPb1FkTVRnRFY4M1luU1dndGNPSklpd3ZQLVNycEtVMDJOSUlQa1J0c1NtUEdEOVRfZjIyaG5oQWpCNXd5cFZZbGNocVliXzFwODdIb2l1NTlxdDlNRHd6UGFNLTEtdHRValNPdmxhdEpibnA0Uk1nVFBjZGNpYTRqWEdrR0gwQi1LTVFMUFRwYlhpQldlcFh6WlJ1NA?oc=5",
       "date": "2026-12-21T04:01:02Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-88581b63f5d6",
+      "title": "Vazamento de GTA 6 Online revela crossplay entre PS5 e Xbox, jogos de azar e assinatura no lançamento",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYWUwUkNUQ0ZBTmVBTEoyX3E0QW9nRGdJekd6Vy1tOUVYckk4N3BDRHRBMXpPdmVsWjVCc1JOTjRaeFp2WEtxRlNHaVJldUxxSUNvVURLVm9ZS1AxWGJteHY0VnBSTjd4a1V1VTFjWnpnV3NGYzY3VEZ3eE16WGthbEM4emFIWl9IQmpEWldLSzJoY2I5SGkxeGJ1eTBXY014WFZ4RlJtckhMbVZmRThMQ05VQzhrWE5vcU9WYS1obzZrbkY4a1lWWjBfdDM2aDVzU1YwYi0yN2JNOFpGQUhZ?oc=5",
+      "date": "2026-12-20T23:04:00Z",
+      "tag": "Rumor"
     },
     {
       "id": "n-5e690bc5cd29",
@@ -438,6 +510,15 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaWRnQzF2c2FLOFA0bkZQWG1IQVFmNjJMN192UWFVeXpscF9WX2ZPckU1MFVVczJkc0JVWHJDZzhmZWFEdmE4SnZSMk1KSlNGWnR4NU9yMURxVXNZLWJjNWh3bTQ2LU5ldXBIMW9RRmYzVGNTbndPTGJCU19sTGppTldwN1EyT2tHM1QzYmcwLUdvQXFQYVlJWmFaOFFzUWNydG52S0NqQUV6WUZiS0lNVXF3aGdnc2U1RmlkQW1BTVhTX1hJN0FYUmNGYm1GUllKTlJteEViYnRCZlY3OE1lZ0RUazlyN1hB?oc=5",
       "date": "2026-12-20T18:21:00Z",
       "tag": "Preço"
+    },
+    {
+      "id": "n-9623749cee89",
+      "title": "GTA 6 no Steam Deck: jogo recebe port para Linux, superando 30 FPS e com 97% de jogabilidade",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa3FOM2p1azFzSjNxOHdBTC1tQnpmLXhPa21maGhnNWI0Wi0wQ1ZHMlVNNWd4cWpqcFZUV1VTUzlKVXVxV1VfSW1sUHJiNGd4UUhhbWlicThOUks0ZVRCUk5SZXVwU04tTnpjWXF3M0IzQlA5MDVhdXoxa2dXemVic0hla1ROeFpnbE41bnBGLWV2SjBnZkF3Qk1HOTNQM2lta1Q0ZVJlUGkwUkk0Qmc?oc=5",
+      "date": "2026-12-20T18:14:28Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-b8099219f014",
@@ -645,87 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DVEZxX2hweGVQSHlZcUljaUpyS2VhR3l6X3N3NUZsSVpGb2pMNmFaODNpSGYyVHRseElFeW9WLVNyclEzZ1c2RThkMVNQM1BaUkRES0RSdTA1aVFQalRxOXpGZ3VkZUtFYTl6SUczV1BCdnJhczBnVG1KQWg2QQ?oc=5",
       "date": "2026-12-20T04:48:29Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-392972f4f8a7",
-      "title": "GTA 6: O que aconteceu no primeiro mês de lançamento",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbnQ5WV9ZX2g2S2lsb0phRUdmZzB4N3dQMV9MalF4bU9HRUtrei1fTG84dUhCVUZjOGNLb0s2MHJjQzU2UDhidXVubGpUQWRjT1BEd2dqUjlwb09mdnIzb0Z4NTJELV9GeTFqZWdhLVExM1ZObDZOdk9BSEpDSm9hZUMzVnU1emtfb0dfSVhxY3BRT3ZxajBnNXJDcFZKbkRIZUNyY1RManA1R09EMEIwRlpWZFUwQWxLVk02NGxCa24wWkVYMWJkUnZSY3lUVGZYV2JCMndQeWUzQQ?oc=5",
-      "date": "2026-12-19T23:06:05Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-de3ca626ba1f",
-      "title": "GTA 6 completa um mês de lançamento; saiba tudo que aconteceu com o jogo nos últimos 30 dias",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQclcwODRxTi1mZU44TnY3VHhXRFEzUWlmZkVhVEQ0LVdIbVlkcmRTYVNSWHdud2tWNlRaR1BYbWo5WlB3dWZFVDh0UE1aNGVhVDN3SlI4VndSMXRlVFNEd1RjMDdubnZCREI3azBlMkdMVVgxTVh1cFJETktCZzZNN0JSSWZiTF9jODJXQ1FzSnJZU0ZfN29BckRONWNfdmgxWVNIeTZxS2F2RTBNamNDZUhXakFiSHZBOG1EOXpYMW8wUzM0RGhUN1Q3Tnl1TXfSAdQBQVVfeXFMTnVGMmNkZXVkMWRNUmFvV052QV9tNG5KRHJ6QkhMZjhTcUJnWm1SOXdJdTQyMEZlcTZiUjhFMzVlRl9YaDItTTlTRVY5V3Q4Nm9iSXEwX1BxSWZiTmRoS0Z2c2hSeEJJOWIzSUcxMzlwLVVQNlNNbWpfYkhZVmVwVno3S0RyMklobGZXVE0zSVdDLVhxS09wTFIxWVVwUXk2elNvUGxKSjgyQm1IcTRjMHZ2aEJmbG5oVVV5SlBnMjBSSnlyaGVCZjZia2RQaGU1NkdqeHU?oc=5",
-      "date": "2026-12-19T23:00:00Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-f0253edb0ac5",
-      "title": "Análise | Detalhes que mostram o realismo de GTA 6",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeG8wRVNaTTB4R3JLY2w0NjRWeFVoaUVqS1J4UERlcW5HNnpBT184cGJIY1lJMGlZTGZpOE92VHYyWDk2WXh2d3VLR2hQbDVSOTBBcEU1VmpBenlsV1p0SlRTMVlib283dzN5V2g1bFByTnE2N252dDlyRThWYXNnSEk3bXlwTm9fUTl1ai1FdGZobGlwOWhidFB3?oc=5",
-      "date": "2026-12-19T18:16:43Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-168c4d86ad54",
-      "title": "'Fuck These Hoes', música de 'GTA 6', é lançada oficialmente no streaming",
-      "summary": "",
-      "source": "Terra",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUEhRcU5JQkQ5ZDNtWXNRUkRId0Rkb203RlQyWkRta295QmxBbWtJQU03NEpVVVl2ODhTUUI0WVFBVUFOaGtjNElJWkZJUTROeUVPRmtpNzNXd2dBejFmQUhGblVlVWZDcVBvRWp2UUJPVXlPUFNyX19HeV9xYnAzTUxlNWlwdXZfUUxtQ3p5blBvZnBlbkY4MUJMNmRNc0oyWHA1bl80TUwyOWdjUmxuZEE5Szh5TVUxN3JURWFFSm5SOGN0dEVmWHplRnZsTWI1RTJZU2RScnhub3AwQ0wwMTRRRUpiM0ZzRWc?oc=5",
-      "date": "2026-12-19T18:07:00Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-0342899cd918",
-      "title": "12 detalhes que mostram o realismo de GTA 6",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjZaMFlOZmt3VlQ4S0pxLXkwNFlLTk52Z2tTUXdSTUJlRjgtUW1aWWpYTkc0X296SEpxWUY5cklLVVNEUWM0VDFPTFgzRHR1SEMyaGNRR0hQV2lhbTJuc0NVN096XzNORTZLY050NnQ4ajJRbnEyc09VV2RseUZEbUNJZnZuOEE5YTdta0xLMNIBlAFBVV95cUxOUFppWl9xQkdLeEV4Q3FiaGFlR0JDZzl4T2lkSlltV1NGNzBFa1hodktpWFR1NGZGaWlpdlhTLXQ3QzNSMHRXWjFaY3pTWDJ0SUFWVm9jNVFMR0FrUFZhMldQNXRIOFNOMFNzSXo1M0hHaTl5M3JxRWtmc2NwRjc1dnRhTWU2ajAxdXFURXJ6OGZoTzZV?oc=5",
-      "date": "2026-12-19T18:00:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-e120f5deacfe",
-      "title": "GTA VI: 3 locais secretos para conseguir armas, dinheiro e um relógio",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX25iN0JNOFY1MDNudW9CMmNwMWJWbHdEX0g4VnRNS2x1bE5LZlFOZ0dLQnl6Y19GMkZ4NmU4S3czNWJVZ2FfWkM2ZExIVG81aXhTTjlvM1Q0cmMtaW5CaFB2ZTFUQmFUQmZyYW9ReDNtbXpqQ1hPLWZ5QlFKQ1JQcA?oc=5",
-      "date": "2026-12-19T17:54:42Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-bdfe5d65e271",
-      "title": "GTA VI chegou: aproveite as melhores ofertas de jogos Xbox agora",
-      "summary": "",
-      "source": "Olhar Digital",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2c3bUkwSEg3cExCQ001ek5BanhEWmhPM2NOWHVRTVpXWVIzT0JfN0VoR0tZSEtlQ2lFTks4X2JLYktOc0kwN3BWOG90MkN4Vzc4UWw1VUdJaURYLVhZMEFGY1RHTFQ3bU9QNUduMlE1cXRaRU4xMmNGdGFjanR2dXYxbDNpa0JCNXV5M1hDS0FRcVlBRXZtczFvdG9SSXUybk81WktjSldFZmZkSVlIMQ?oc=5",
-      "date": "2026-12-19T17:52:17Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-878c9e7714c9",
-      "title": "GTA VI: onde encontrar os furries e conseguir a submetralhadora exclusiva",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94c3ZxY1hRUTQyZ3UxYmhvUHNhQUZmSUwtLXVUekZuWS0zUV93NXpMSnN6cHppSEFhMUY2NklFQXhiZ00zYlhyUVZld2pFRldVQ1RiUkZNT1V6LS1PUkhmd05VZGNkR2ZiaDN3THYwN1pic19ubnYyU0tlSWg?oc=5",
-      "date": "2026-12-19T17:46:39Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-3e61ad050646",
-      "title": "Top 5 Arkade – 5 coisas que faltaram em GTA 6",
-      "summary": "",
-      "source": "Arkade",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zVUs0cjN6am93VmhDNEstMDJtNlhTelFrenk5cDVBVTBEYnJHdEcwTEdXMjExRnFrRzd4d0g0WEJWajBhOUtadWY4YkpkNkM4WXRUanpUSENEU2p5Z0w3QkJMWE1VMklISG9wem1uT2pSNmQt?oc=5",
-      "date": "2026-12-19T16:00:12Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
@@ -898,6 +898,14 @@
       "date": "2026-12-09T15:05:21Z"
     },
     {
+      "id": "yt-I89Eyg1SQfg",
+      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "I89Eyg1SQfg",
+      "date": "2026-12-09T06:57:58Z",
+      "approx": true
+    },
+    {
       "id": "yt-MC9ZUX1ItkQ",
       "title": "HISTÓRICO: ATOR de RAUL BAUTISTA de GTA 6 manda RECADO para o FLOW GAMES!! - Flow Games Awards 2026",
       "channel": "Cortes do Flow Games",
@@ -931,14 +939,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "v90zh5EXjHg",
       "date": "2026-12-08T15:00:09Z"
-    },
-    {
-      "id": "yt-I89Eyg1SQfg",
-      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "I89Eyg1SQfg",
-      "date": "2026-12-08T07:14:34Z",
-      "approx": true
     },
     {
       "id": "yt-QcLU0dMBa-Q",
