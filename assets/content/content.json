@@ -1,12 +1,66 @@
 {
-  "version": 202612230657,
-  "updatedAt": "2026-12-23T06:57:58Z",
+  "version": 202612231440,
+  "updatedAt": "2026-12-23T14:40:41Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-91348e7d1408",
+      "title": "GTA 6: Travis Scott se passa por Jason em videoclipe e vira alvo de piadas dos fãs",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWxHZVpBdHcyUHZLT1JYbXZuMV9sWldMVDNwcnRqVHJoblRCbXIxM0owSGpjTk0tT3pEZkxmbVN2THdRVF9Ud285c3ByZEVDSWg1Y1dmQmNGSmtpQk9HSE9vUnlKV0tsOXJkNG5WUEF2WnNsX2N1UEk2aTJ5TlBsdW1SX3QtTXJ1UWFDOU5lODk4ZVlKYXVSZDY2elY2cE9JQnJLa2dRVm16ejV2ODNCTnJtZW5HbWZCejBSdFA0NG9TOWFtSWc?oc=5",
+      "date": "2026-12-23T13:30:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-850144bec0d9",
+      "title": "Cara Delevingne levou PS5 até São Paulo para jogar GTA 6",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fOExqdVpoR2FWdVpFWURncTVqaXFZbVh2QUJmQnFaVVp0bldmaXZGU0JyS2UwZ0VjaXlsNUwyRG82Q01NaXV3RWJHUDlEbndsOVZKTG1KUE9JU1ZyVVVNRVNxNjdjd1cyaW1tMNIBdEFVX3lxTE1JLXZERURRSTM3SnFkaXFEem10eWVrX1Z6UmJtcFRmdkFxbHl2bmNKdnZGTTM1czR2RW1Fa1NhLXRDX3lUYjlWbFJaM2ZMRzRHRjZETjV0YzFwTG9GcEcyajNyZ2RlQ29QNGc2RlFSZUc5SXVX?oc=5",
+      "date": "2026-12-23T13:20:29Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-127c3b10591a",
+      "title": "GTA 6: 90% dos jogadores ainda não concluíram o jogo, segundo levantamento",
+      "summary": "",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3FLSXhEcFdwa3gtaTY0b0NvX0FyTzgwWDFnUnlqdF9xcFR6UWllSUI2bk1rUVpGTWFZQVMzSkh5Zy01YVZaa01IeXlpMzcxZEpnN3paTkljNG9PbzBUTmZYLUFqLVZncFNTbzNCS2hXNlFwelp5YU5TRXlnMy1odG9tNk9WQ1JyNU5nOU1OZTU2azFtZEttdExHb1ByUFNwZTNsVFMzZ1pkUzlxNXpaeFlIWmHSAboBQVVfeXFMTUlUS3RfTTZKa1MzZzRFZ0JvbUE2cmhqcTYyMS1uN2Q4TUx6VzJ5YlB1cUhXUy1uV1hYRFFYdTFMRDg5RXExSVhnV2FhVU5hVmx1dUk0dGloVVBpR2drenYyX0k1dk51XzV5eHExZlhkQWltR3dpbWM4N2FuOEsweU11X1pubjVQcUdEMUZPVWNSaUJpOVQ1ZTFBS3VTY0dBN2daY1FkTi1fSlNJVjU2SlotMkdQamZOUkhn?oc=5",
+      "date": "2026-12-23T12:30:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-e94a133c9756",
+      "title": "GTA 6 no Super Nintendo: fã cria demake de apenas 4 MB que atinge 60 FPS",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRWhxSW5ueWRJNjkxR2J1cmZ0c0hJTjBjcnR6RVByNU1MWmJmLU5laUc1cmZTS3IxVHNzUm1XUXZ6VU5fWDJBS3VtSVpBRFJ5TG9Sb1lOSm16VWhwVk1ad3N2STlLNWNlSFRKbTA5VnhwX2lHd2NEN09jQTFfQVdrTEhGNWY2TE1mRXFPdWJvbWs3Y0VqOEE?oc=5",
+      "date": "2026-12-23T10:15:46Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-84589840ca97",
+      "title": "As 6 Ideias Mais Desejadas para GTA 6 Online",
+      "summary": "",
+      "source": "Critical Hits",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdTBGeks3cnBBSllpb1pkZkpwSWxFbG1RbUhTdkJEckRxaXlvZFk4emJDeFRZT1YydnFGakk0VVhWNnBUVXROQng3eFFnR0Jkb2NqS0RieDdpTF9CaXNqeEVPVDI3U1JCMEVKNGpydFpYeWs5dm5XVUFIbUhuOW5yamFxTDB2Zw?oc=5",
+      "date": "2026-12-23T09:44:58Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-5b9ba50d7e95",
+      "title": "GTA 6 | Carro blindado: veja localizações e quanto custa o registro",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSVZXamJZRXgweDBJTXZiLU5ZVFRFeWxtalpoZHhyRzU4SU04cEpFbUZmbjg3YjRFa2NpbjI3UUdWanpqWHJSMVAxTkhsWldsS1puekQzdERxVVpLUWxlSnlJTG92NFhMbXZYbDRlYjZJZV8xMWNHTk1VOHEtWEx4STUtQ0Q0ZnZ6Umg4Z1pRSXNySkhQbUNIUFg1ckNfWXpBcWV3eTRjS1hCY2lIZGVITW93Z245UTF1NzZfZ3doSdIBzgFBVV95cUxNUnNhaTlCU2RsS1BVaDFEOWVhZy1Qc3UwNzZzOGRiY3RQdDhPU00zSzBPNFA1QmE3a3hMTEwxemR6R1VPNnpsZ3A1SW4zOWxOMVVPUDRWLTFEZ0RvQ2s3XzFId3FNT3pTYkZ6amJVb2ZXZWtIZ2ZnbkdfZUQzSnFuWnJZOWV2dTJ3NXFMX1g1R1RaRGRiOVNub3FiMXVkNDkxUVp1dEctZ2d3YUQyZmZrT25TVlplSWtpM1R5Yk5rMUpDZjZfVmFBYWplYWZzdw?oc=5",
+      "date": "2026-12-23T06:03:00Z",
+      "tag": "Gameplay"
+    },
     {
       "id": "n-281db8607db4",
       "title": "Jogador retrô joga GTA 6 no SNES enquanto o lançamento para Switch 2 segue sem confirmação",
@@ -672,60 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUXJ6WVJ2NmpmUnYzX041TnJJcUMzeC02NUlkRFNhTk44OG1ISGpwZzVnV25YRDJRSUZBc0FBeFlUT2pkeU9EcDhQSGFqMzk2cGgxRnBSX1dZdEktT0dkbDAtd2M5ZWhJc3haaE1VY1ZRajVwWkV2RkNKRG01NEVVYlRQMm5jRmhOMTR2bHNTVW5nWEtUV3hJZnJYaEtsSjFnSmYzRmhfV1dLdDcyM0dkZk9RWWY3cjd4NU1EY3Zhd9IBzgFBVV95cUxNS1lkQ2tETkFxanZINXcyNWU4VGNxM2tDcVJCQXJjb3AyX3liRy1Va01kb0lVVHdoSGpRN1lWVEJhVTdVeWR5QWxtdElha3RLaDZfaUtWcTExY1liU3E5VDdaYlp1VzUyMXUwRWpzVEdoUEJNUGNfQzMxbUxldDVaWVZOTlRxN2NNa2RBS3R4cWV5a0VHZ2NoM3VFVzdrTlNjWHp2a2Rfbk1uUUFtUjE3YzZTQ1ptN3dNME5nbVlYVllxek1HSmtsVzdiTkNvZw?oc=5",
       "date": "2026-12-20T11:16:21Z",
       "tag": "Preço"
-    },
-    {
-      "id": "n-8afa68d26c47",
-      "title": "GTA 6: jogador de PS5 recebe alerta de expiração da licença após evitar atualizações",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOS1zT0M2UHhud2lfYTJ0SDJvN3FqeWU2WjFOOUJvRWg4d1ZaSm5iYjF0SjNzTzZiSzR3N2FqdUlLU0RjWDR1dmdIWTUzVExvZ0F4UUZLRFB6VEEtNUdYeTVjSjE1VUFqWm9yWWNDcER6ZzFncTFTVDNNVGJqV2w1dzNCaGNEb3JGakNLZ2hLaUdONWVtazU3RUV5UXQ0Uk84OHhNenNXbUR0YnlqZ2c?oc=5",
-      "date": "2026-12-20T11:00:16Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-6974078b5d97",
-      "title": "Irã proíbe videogame GTA VI por conter violência e nudez",
-      "summary": "",
-      "source": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGRzUzBORkRLai0wdWUzeVlkLS1OUmhjNnRxZFRldzlMTUR0NjI1dmNVZGxxODY3VDZYaXFwbDFPbDJ5TXpzTmxJNUJ2cnNVWUlPV1dKNU02a3ZKRmRVM2RGLUd2X1NnbGxNekVERTcyQnQyUHYtZndURldlMjN3OHRqZ2laQVl3SF8xMWhxTUJja0JKazEtdGlWVHhNTGJjbDljX3BqaVB4T21sWmRsOGI5elFUNElhX2NyU1ZyMVgzeDVH0gHTAUFVX3lxTFB0UDgyWXNnMXI5ZE41a01wN1Bhb3hZUXFscUxPamRyU3JrZDZrT2xEblA5QndCYTMxTXJnRDRKZGl2Mlh4WG02cUdUSTBSdTNEOHNhTXJ1cElucGtSa1JpQnRVSW9QeDk3OHh2bHRGRFVxZ1loTkFBbUhpblRIcGlDSTMtMFpmUmN4UUR5LU1mNVNGSTNDT2pUbWZ6aFMwVlF3c2M1OXZkV1Y5OVkyampwUzZsM2d1TV9qcjBQOXZHWDV3cmpBajRLTGNVZnFOTnNUSEE?oc=5",
-      "date": "2026-12-20T07:11:48Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-797071afae0e",
-      "title": "GTA 6 é proibido no Irã por violência e nudez",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPazY0b0Fpa0JpdlFfM0hwT1NRT3lBSm81cjBSMUd5T3JYQXBpM0RnZG52RTdHbTRnR2dRYzM5ODc2TUlGQWp3ZlNlOXpFVUUzUVBKMU5OWmVLbzdSZXhhMkpwdWJqeFZIYnBkTUViaGR1aFQxRTRRbWRDOXJiU3l0cEtrZ2l5cjdXUkhxUXR2dmdyZ1BNbnfSAZsBQVVfeXFMT3ZLTHpySVBJbWFhQWkyMU4tYVhYakxlMzVpbWFhd0hydTM4Vy0yaWloR3FlOTFydHc4ZENhT3pyWkJqQlJiOTBSOHFlOE1hVWxJVFRPb0V6cXJoeEdZdXRkMUVFdGgtdU9ocnBPX0JnOTVQYko0MEo1WUFabTRfWkJmRFRUTFZnT2FxajNFUEdFZ1RhSGt2cm5oeHc?oc=5",
-      "date": "2026-12-20T07:02:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-4c07ffe216d3",
-      "title": "GTA 6 Online: quando será lançado? Tudo o que sabemos até agora",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03amJvSmRtN1dva016Sm5NQ01UTERuTi0ybDFBOGRrWUp4bUpyRzVCdGtaMXljQy1sSjRCZ3hkVnV3SWhadUE4LUNqb2lHTXhnRE93ZWZDczNKanZEakVRNWZ0YTltU3I5YXVzVVhIWjJ0dXlnRlMtdw?oc=5",
-      "date": "2026-12-20T05:59:35Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-71576a0bd9ea",
-      "title": "GTA VI: 25 segredos que você provavelmente ainda não descobriu",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53eHpJUWxKdFR1R0FHQjQzNmt6MWhlUERadlRCSGswN290Nk94Y0hvTW0xdEtUX3Rpc3hSSnk3NlF2WWJMU3NyaklCNm5ITUN5QUM1eFMtMmNQdk1UOWhDZHp0V19FZG5tSFotR29SX3E2VFBUcUZ2d2N0Y2tTMkU?oc=5",
-      "date": "2026-12-20T05:46:53Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-6465f58e96b8",
-      "title": "GTA VI: quarto misterioso em Tallaloko pode esconder segredo perturbador",
-      "summary": "",
-      "source": "Pizza Fria",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DVEZxX2hweGVQSHlZcUljaUpyS2VhR3l6X3N3NUZsSVpGb2pMNmFaODNpSGYyVHRseElFeW9WLVNyclEzZ1c2RThkMVNQM1BaUkRES0RSdTA1aVFQalRxOXpGZ3VkZUtFYTl6SUczV1BCdnJhczBnVG1KQWg2QQ?oc=5",
-      "date": "2026-12-20T04:48:29Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
