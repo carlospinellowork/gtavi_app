@@ -1,12 +1,48 @@
 {
-  "version": 202612240657,
-  "updatedAt": "2026-12-24T06:57:14Z",
+  "version": 202612241439,
+  "updatedAt": "2026-12-24T14:39:04Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-d6bbb54b2e39",
+      "title": "\"Um verdadeiro balde de água fria\": jogador de GTA 6 descobre grande falha no novo sistema de procurados",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY05ZTWlSVDdWXzdRNnJUcjFpODIzWjFjeVZkUENUSlRWTmp5Q1RJRHNxT25mNm81Nzl5WEJRb2tjbjdVblJzSHNOMG1rTUNFV1htRXo4cW5wQXBaUFBIRVRNU3dBb2hfN3lxbnlZemhfLURCNUVyckJrdy1GOUlVMVNaS0ZZMWVYQU1pRGtWWmEybm1oalB2cmQxbVFUUmxFRFM2Z3I4ZDFveEs2T0VMRFRkUzdIQUlkeE5PWEk5bm90YTBwQUc3clk5enhUTFBiQlR1NTQzUFVHWHpicTZ3?oc=5",
+      "date": "2026-12-24T14:04:09Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-dc87b6f6fa21",
+      "title": "Fãs de GTA 6 ameaçam ator de morte por defenderem Lucia",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXVONU4zakdDdGluNzlQSjFFY1VLbFN5bk0tWjFGR19CUnpLdm5NUjBxWDJxMWM3OWRHQVZmN3VFVnNNQ2g5YnFYQjhjZTd4ME5fcVNBTWZoMGhDb19uZ1ZCS21ieHozeTZHQm1OWXFhb2pZeTE2LTl5S05wV0huV2ZaMnRHVEtIWFM4ZlVqU0IyYkhiUm5BZFFoenNaOFZRWUlLX183aUdzRXM?oc=5",
+      "date": "2026-12-24T11:54:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-024d742e8adb",
+      "title": "GTA 6: fãs desafiam a Rockstar e criam modo online para 512 jogadores no PC",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWYwMWpobHpXTGNUaGtuVTRjS3UycVl2ZDBUZ2pHeGM4ZEtZNEtkSUtDTVRlcGhobUZUVVNxQjdfSm90MWR1RWZfYTJMZVZVQTZTblBnSHdqdm1tLXBXRUxLTHJabE02YThPbHgwLUtSVjJ5dHhya3NrcjNrTTlpclZrZDRTMHJVeFVkQXpMdDNHczR0blVSaDln?oc=5",
+      "date": "2026-12-24T10:26:47Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-adfcbe9a8dda",
+      "title": "GTA 6 | Cortes de cabelo da Lucia: veja os melhores e onde conseguir todos",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGdyOVVaaEZYNlhqLVNKMlA2UUVGeFh3dkowMGRVbFlUMVpvakVzVC1zSGotb2wxZVBvSGFNQlY2WnR3MGlOb0U1azQ4dUNmOFFGTVk2YWM4OF9QME5vRkd0U1ZDSUd1eU4wTzByM2s1LTdYMHk5ckRFbjNfdllYSlRzMG5OZWl2ZUdsaEE4MVVNc1dTTGNTQWJLMU1mNE1yUDJGWVo3bHRoSVBFWlBFMUZtWWFvSU9semtfanZpTVAyWTFvdUlMYtIB1wFBVV95cUxNNllReVN0Mnc3TVZfTXJibXFkbkpQVHoxVkROOGJVZ0VPSmZXRXJvZklJVjdnY0JKTlY2cjhiSUplUkx6TlNhZGF4dEJnM2l0ZVhYSUN0ZElnc2U2XzA5azh5dExkR3BkNDI0YVNUSG5kTmdMYnBXQU1URmRzQzJDYXNnS0JyaUY0bnlLR1dqOGQyU1hoSjlRNk5FdjVaR0Y3bTlGeG04eW5MX0ExNWh4Y1A5T0JlX3daVlBqckx4U2lRRmU2RHd6eENYeEthU0oyZ1dVRTd2cw?oc=5",
+      "date": "2026-12-24T05:02:00Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-3ab60dab8537",
       "title": "Como salvar a Nicole em GTA 6? Veja o que fazer no Capítulo 3",
@@ -221,6 +257,15 @@
       "source": "Estadão",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3FLSXhEcFdwa3gtaTY0b0NvX0FyTzgwWDFnUnlqdF9xcFR6UWllSUI2bk1rUVpGTWFZQVMzSkh5Zy01YVZaa01IeXlpMzcxZEpnN3paTkljNG9PbzBUTmZYLUFqLVZncFNTbzNCS2hXNlFwelp5YU5TRXlnMy1odG9tNk9WQ1JyNU5nOU1OZTU2azFtZEttdExHb1ByUFNwZTNsVFMzZ1pkUzlxNXpaeFlIWmHSAboBQVVfeXFMTUlUS3RfTTZKa1MzZzRFZ0JvbUE2cmhqcTYyMS1uN2Q4TUx6VzJ5YlB1cUhXUy1uV1hYRFFYdTFMRDg5RXExSVhnV2FhVU5hVmx1dUk0dGloVVBpR2drenYyX0k1dk51XzV5eHExZlhkQWltR3dpbWM4N2FuOEsweU11X1pubjVQcUdEMUZPVWNSaUJpOVQ1ZTFBS3VTY0dBN2daY1FkTi1fSlNJVjU2SlotMkdQamZOUkhn?oc=5",
       "date": "2026-12-23T12:30:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-f5b4d5992865",
+      "title": "Ator de GTA 6 recebe ameaças de morte por causa de Lucia",
+      "summary": "",
+      "source": "Eurogamer.pt",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa1Jicjh0TDB1UWRsZy1Qbm13RWRaUzJ2aHV6UzUxWGpxUi10bURNM3puS1p2WE5hTTlkZmFndEh3aXYtcXpFQk9NR2FiNk5vMTZnNVdxVm1wODFGdWxoMFFNWDZQeVNTWm96WHVrYllCTmZYVm9heVpucUlfdFlKLXQ1MFB2bGFG?oc=5",
+      "date": "2026-12-23T11:45:30Z",
       "tag": "Notícia"
     },
     {
@@ -548,6 +593,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-a781a4dcbb9a",
+      "title": "GTA VI pode ter dado pistas envolvendo expansão; Confira",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlM5aGpuVjExbmthWGFHWjM5VEltZmQ0RDFCLVBnNmVWanlXTnoxbjU0RWNpQUU2b1BSekFOUllMY1JSaVpMS0toTTVDaUdndzZoZjRNeGVQdXd0ZjNjaVF2RmotZHBOTUY0dDJ2XzNEYU5vdFluQ0JXZk4yUTVIcVJHY08?oc=5",
+      "date": "2026-12-21T15:35:41Z",
+      "tag": "Preço"
+    },
+    {
       "id": "n-dde65340f4d6",
       "title": "DLC de GTA 6 pode trazer três novas áreas para o jogo, segundo rumores",
       "summary": "",
@@ -672,60 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVRPV1lSSWpOZXBnM2Y2cExKc0txRjVBa1hCUTNWTkNwRUNQZVpyYV9kV1N1MXllblNQcWphc1VEMEpqREx4TnYzcURnWGplenRLR21zN2t4LTU0YWF4QlBpcDBULUVSSDlyNDFJZE9MMEtDUW5BeGozMkh2LTZ1VWxPOTg0RFl2SGQwLURxWFZCUElaOU1uNFF4amRlaTJ4V1haNlIybGJ3ZE1qUUtYVnVFSWpfR3o0ZC1FWnVyXzhyUGo4VkZEa1FTd2rSAdsBQVVfeXFMTWxaS1FFZkFUUUZnV0RKTTdoWjR4bVFaa2QxX0JCdVhEQnkxQlg3MHZzVWo4ZTJHNUpMcFQ4cWF6Ym1KTmVMSUtHWFItRU9FeDNZcDNYdTFRYlY3elZzQ3hCdUgzb2JHWl9nMWRxNEctMGk5cjlIVVdpLTlCQkk0bzNHbjBiaWNtTkhSYUdldlFfOFFPbWdqWi1DQXctVGllSDlfQnBVZkE2OFJkRl9zU2JFQUI1U1ppMnpUOVU1TFprSkltWGxfQk9KNDRpWFpKYkJzQVBPRmhDWU4w?oc=5",
       "date": "2026-12-21T05:01:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-47f4cff83b5f",
-      "title": "Sexo e romance em GTA 6: como funciona a dinâmica de Jason e Lucia",
-      "summary": "",
-      "source": "TechTudo",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDh3amt3eFZ3cUlfb0hVa3VpSHhzNktiQTA1V2Z2TnVuSlFZQ1ItczJ5Sm82TUJmem9uS2hZZUtub3lkUENvN0ItTmJoTF8zLVozOU9Xc1VIVHpocmJVbTBTa0xZOGdHR1hxTFppUzc5VUJNd3I1SWpMd3N3b0V1TGlvSXpzcEhhMnZYUFpHeGtxWlhTSGhFVU42Q2xFekNFeTZTbnQ2Um1ZNUxwamxld283SnEteGpDUTVrRtIBywFBVV95cUxQRUVrT2NSX3Y1b1JHSUVrV1NGa3pYdFVFTkl5TWtLY0NLcmhZQlJuUlpqWnNKVzZPb1FkTVRnRFY4M1luU1dndGNPSklpd3ZQLVNycEtVMDJOSUlQa1J0c1NtUEdEOVRfZjIyaG5oQWpCNXd5cFZZbGNocVliXzFwODdIb2l1NTlxdDlNRHd6UGFNLTEtdHRValNPdmxhdEpibnA0Uk1nVFBjZGNpYTRqWEdrR0gwQi1LTVFMUFRwYlhpQldlcFh6WlJ1NA?oc=5",
-      "date": "2026-12-21T04:01:02Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-88581b63f5d6",
-      "title": "Vazamento de GTA 6 Online revela crossplay entre PS5 e Xbox, jogos de azar e assinatura no lançamento",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYWUwUkNUQ0ZBTmVBTEoyX3E0QW9nRGdJekd6Vy1tOUVYckk4N3BDRHRBMXpPdmVsWjVCc1JOTjRaeFp2WEtxRlNHaVJldUxxSUNvVURLVm9ZS1AxWGJteHY0VnBSTjd4a1V1VTFjWnpnV3NGYzY3VEZ3eE16WGthbEM4emFIWl9IQmpEWldLSzJoY2I5SGkxeGJ1eTBXY014WFZ4RlJtckhMbVZmRThMQ05VQzhrWE5vcU9WYS1obzZrbkY4a1lWWjBfdDM2aDVzU1YwYi0yN2JNOFpGQUhZ?oc=5",
-      "date": "2026-12-20T23:04:00Z",
-      "tag": "Rumor"
-    },
-    {
-      "id": "n-5e690bc5cd29",
-      "title": "GTA 6 Online: vazamento indica crossplay entre PS5 e XBOX, cassinos, barras de ouro e mais",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMVVCTEozY2N3b0N2bmpDWUdXUF9hcHN0clkwcmJ6Z0FmZWs5N1RxOTVBUnNvZ0RoUTB1bEVrdHgyQ040M3R3RG9Zd1pZbGhzcVpJZHRRamt1V09PR0FXMlZBQXpRUXFDdlZURE5XQWhwUnJGWkFwV3A0b0NSLXdQQVI2Mm9GNEctcWlkWVZEMWRlMld1NXdqZlIzcEJfWXViVU1wdk1HWjZRdEVh?oc=5",
-      "date": "2026-12-20T20:50:22Z",
-      "tag": "Rumor"
-    },
-    {
-      "id": "n-606dec0f4cf8",
-      "title": "Irã proíbe venda de GTA 6 por violência e conteúdo sexual",
-      "summary": "",
-      "source": "iG Último Segundo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVFNcU1wc3pPRWtzQVNyRnV5dkdUVHFNR3pJZmJmTk5sd0hLb2ZCMTlybm9hMkVSYncwU1ZlcUtibHpySldLdUI3SHNLRHFOTjZnbjViZTVFN2ZxMmRhY1c2RVY1RGdYaFJ5b0JHdWRrNE1ENkFaSGZhMEgzbmU3bzRFNEZhdWRwekJsaFNaWjNhOG4waExMRWNNd3VTbmtNRkgxd3NzVFpyTW5GenljVNIBtgFBVV95cUxPdXBUMmJuY3c0OU82Y0JOajVib25sWnlIRzc5dE1TN2ZMUk41VnBtM0dRdy1rRWJEczR6OERBZ1Q2UEhkZ3ZXX2FPdVVjelVGY3h6aG9SeTNaNmwwdkptaEZ6UzAyX0t1c2UyT25TV1psTlVXdDFVMklMdm8yclRQcHpiTzRxdFNZS2tYdm9ZZWhtdTNhNjMxVndzbVozRDEzcjc2T2t6bGl5NlZzVnVwZ3d6RVNsZw?oc=5",
-      "date": "2026-12-20T20:45:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-989ebdd31929",
-      "title": "Irã proíbe a comercialização de GTA VI por considerar o conteúdo inadequado",
-      "summary": "",
-      "source": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUC1jLWZGMnNyRUEzN1VYRjNqUnlJUGZXX0JGNHREMV8wT0tIM1gxQ2xmT09obmpLT29pbnBQa1ZXUElER2I5MHZyekFXSW1qYmUwcFBzQTdpejZUaExWY1BrREFVdzdIWmY1R1hCSDg3VUpaLWFuMTUxQVd0RDVaejlLZ2NKTXoxQXViZmpMM3RJbUNoTmVZTW1oVWpGSUgtZmlER0V1U1ZmdTQ2cWtEcUR2alE2dU52ZlNGZzNTcmVsblV0ZlBLUXd3RDg5RWF5ak1vZmw1cDVoUzluckE?oc=5",
-      "date": "2026-12-20T20:20:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-1580b95afe97",
-      "title": "GTA 6 arrecada US$ 3,79 bilhões em 24 horas e estabelece recorde no entretenimento",
-      "summary": "",
-      "source": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeVllUXdLTkhoUC0wak5sQ2hQUlRWbXk1NjNuWGlLUHFKYnZQTVE3QXdFTTVRU0RBelFyTkVhcUdwaUtVSDQ2eF9LWnRwN0E2WHRRQ0l2Mmh1aGYtVnllNmY2RkFuM3NvUFl5WEM4UDhTcmx2ZlJhU0U5a1Bpa3VJOUpmdWRleUM5bUJnd2I2cDRwY1hpZnFzQXJzRFN4U24wZUZqQ3Q0aExhVTBaZUQ3OXNZb3ZQVWJNQWpVc1RQVWc?oc=5",
-      "date": "2026-12-20T20:00:00Z",
-      "tag": "Preço"
     }
   ],
   "videos": [
