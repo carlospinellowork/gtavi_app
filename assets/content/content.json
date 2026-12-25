@@ -1,12 +1,57 @@
 {
-  "version": 202612250650,
-  "updatedAt": "2026-12-25T06:50:06Z",
+  "version": 202612251427,
+  "updatedAt": "2026-12-25T14:27:58Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-55b19426adaa",
+      "title": "Com 'GTA 6' e novo 'Zelda', games se dividiram entre o passado e o futuro em 2026",
+      "summary": "",
+      "source": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR0RPY3FUS2VObjBXczhSaGltNHIwUzYwbGRlaGR4YldRZE9kdlAyM0hxNmJCNENIcWhibjRMaEZ1Z3pHX3psNGtXMVZ1RGlCWkdjWEstR01hQXpnb1hnNmhmQm16N1dRbTIxZXNUX2xzTXdsdVl3VElyRGhkQVhwTjZtLW9uaVBGS3l6ZVBlR2hJdnF0Q3hnbl9BOEJGMDF4OUNEX1QtaFkxQ0xMZTdsZDJBcUQ4d0hRSFNXb0MwOVlMWVhZRVRFV1JB?oc=5",
+      "date": "2026-12-25T13:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-f93dc81457c9",
+      "title": "Folha indica os melhores games de 2026, com 'GTA 6' e 'Resident Evil'; veja a lista",
+      "summary": "",
+      "source": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVy0tVmVJaTVIQTZnTENMempEVTVJSEVLXzdFei0xZWE5MDQ0azdVVzk0VmhPSUh4dUVuQjNtSWx2R1ZXbzNQOUlTT0RDSHhZakRnY1h5UkdMUzlhdW9mT3Jwa2k1ekdIWU5DeTVtRmd5WVVjY3lrTGJrNU5SZENyV2xGMjRNQWVuOW5Gb3NCSlVWVjVJb0pRdTBXUWoxM3hMTjJlSWpOMzdQUlNuak03aFJEMVA1UnI1Z0Q0dkw1V3dUdENEZ0libVczQQ?oc=5",
+      "date": "2026-12-25T13:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-e12928c2d98f",
+      "title": "GTA 6: novo clipe de Travis Scott traz Lucia em live-action, assaltos e Vice City",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1JlVEdCZHRUR1ZhcWtULUQ1R2tBMlpWdVp2TndkcF91YVh4aVdySkttSjNRb3IzR1hORU14VUdCOGhPZFRvMjVkUmN2ZTFqVHE4VmM5YktBT2JxV21XZURHMGhZd00tNnVheFBHQlRETTJNV2NnM1NJU3c4RlN1ZDloSDJiWUZfNFBvbUxUdFBWM01IdExHcmdHM3FLSWtRTFdr?oc=5",
+      "date": "2026-12-25T11:02:19Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-bd9136760684",
+      "title": "Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza0VBQm9pZW1ENV9OVHRRWlJYeXRtWWFsQXMyMm9hV2VjaHJaMmV1XzhzRnczTENjc0NjU3V1M2VfTFdlVE9ZMWRJdzhLdm1xZkNUc1U4dW9mQjIwV1NfTVpVREl0Uk5ubDcxNHJ3RWhMTW9xMWdyYUtOSDQxemJaTlQ0NWdabEZROFFzM2hDa254dUliYUw1eWVnem04c3lqZ25uN2VLYVFDNVNNSDhZX2JNZDVucnJGZzEwZ0cwSmxTZldVN3E2V3M4dVZhNndv?oc=5",
+      "date": "2026-12-25T10:04:26Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-ad2624605d7a",
+      "title": "GTA 6 no PC: projeto não oficial Tequila ganha novo modo de ray tracing em placas RTX",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xWTBRLW9qNXFNNmU1QXhtd0hhN2VBXzg3ajF5SGMzMmk4ZWFyaVFnZ1hzLXg1N3JyRFc0V0syTUFmYnJxT2ZTa19PX19KWlhkZmJkZFBSanREMjNLYWU0WXNmYlJveVdCdERr0gFzQVVfeXFMT0RlN0I0Z29ZZkY0UkVIdGRwZHAzNkZmUG9Jb2QyYUVCRnZ1RkxMcTdBTzNLNDJsNmtPd25FRVVtb2xIOWNYSzYzVnN2Z1ZMVk1paHJlNnJhYUd2dXIyMmdqTW50b2hORGIyTkoxSFpYTWpmNA?oc=5",
+      "date": "2026-12-25T02:30:58Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-5ef365098197",
       "title": "Expansão de GTA VI pode trazer velho protagonista de volta?",
@@ -330,6 +375,15 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjNSeHljazQyVnRSUUNUWGdENVpRcWFNaU8tcHFjbHFtTmp1Uk5icVczSUstN19VYzgzX0tMaFJwTmE3TUV6bmFiZ3YzSGgyZ2RzVHRPd0d3a3RMN1Z0Q1hON0JCamhlOWQ4eVBJUzFfRFRZcjZEaVYtZ09DNWtzdDhmWDJ4NFVCaElJZ1FWd3FGUG9fNWk5TVVQa3B2aExxcjdQWlRGMllQWGJodG1zZnZleW1iV2RMOGhsSTJ1c1dqbmpaSDR0QkxhR2p2Z3A2VDlQc1YwZnd3dw?oc=5",
       "date": "2026-12-23T14:44:09Z",
       "tag": "Gameplay"
+    },
+    {
+      "id": "n-aec0506aa88b",
+      "title": "Com o fenômeno de GTA 6, como ensinar crianças a lidar com dinheiro no universo dos games?",
+      "summary": "",
+      "source": "Gazeta da Semana",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTGo1OWh1a1B2R1JyaEpfN2M0WVpOaVVJTko5U2lRSlRQVnRaa09XYVlOWkswTHhtR3Y4U3ZVRlFkbVZyazJIVllXT2pLcGdoMDB1TzZqTEpfRDFqNkNXbXFZSEF5c0trWVNZSmhFdS10QlBHcDg0WkxHS1pmSWdlV0dQQURCM01RSDFrc3ZPeEpWNk9oMkZHSWtHQ1U0Y1o0U1BmVUFseFJkRTFMME8tM2NqeHBRRjRZaU1XR0NUbW95RTFpSVdNQ3hxZzhRUQ?oc=5",
+      "date": "2026-12-23T14:07:05Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-91348e7d1408",
@@ -671,60 +725,6 @@
       "source": "Pichau Arena",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYLVhBMEFCLVM5R0tMQm92Sm0xMUNUQVdyTy1NTk4zRGktak5MTW05X1lhR3FpdmY0YUFFX19VdDNsNTc1MU9MaU9GTjdCNzh0ajg4VUUwMHFFaEl1UlYwdUh1RE9tR2tkSHlGQWtkQUE?oc=5",
       "date": "2026-12-21T17:00:35Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-97ce7461629d",
-      "title": "CD Projekt RED exalta GTA VI, mas evita comparações com The Witcher IV",
-      "summary": "",
-      "source": "O Vício",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVTgxRlpTbnR2dHE5WTI5aWdhN0NBWDlGcjNrUUNib25jeUJUX2pDZ3o5RGFiVnJiSkpIVldCUHhyUW9aUlpfdTZLQjEtLXlrT1d5dWs5bkhJd0V6UW92QktBZE9NX29hZUJXVVV4bGRJejJMeGV0QWtiVnByWEVuNDg2ZzUwMHVCS2Z4XzA0WE0xRlktXzg00gGcAUFVX3lxTE9lRmtrUU5aRkdNem82MnN6WFF0Y0hybEhVZ2JHWkp3Rkk3T1p2VXVncDhLbzdVdVYtV1hZS0xhSy1vQUwtUUdJYkJxTF9zYnhqSHY3dWZNSnZTaU8xcXU0a3diVUthblVqZmJlMjFnWWF5MW5OS0lGNk02RE9pdjQ4bFZWbFd0T3ZDU0JZYkJWanRmbGJYTTNWRzktdA?oc=5",
-      "date": "2026-12-21T16:43:41Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-2a1895766ff4",
-      "title": "GTA 6: rumores e pistas apontam para DLC com três novas regiões; veja detalhes",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXlTRUI5b3g1dGpHNmZrTTBqM2g2RjJQR2hxQkdqcVZCS0ZHclZFMmk5ZzVYTEZReE8zeFBDQzRnUjdLUXFiVFd3OUdreDEtT1JHM1NkZ0tpS1p4TXpFZTFHeC1NUjY5Nkd0SUNvYUNKZmJxWUgzcXhqbzNMZEZTZ3I4Q3hvU3NiVXdCYXBTWXBmUlBhQk9HZFRwelRnTXRqMzJ6aGlBMVo?oc=5",
-      "date": "2026-12-21T16:30:42Z",
-      "tag": "Rumor"
-    },
-    {
-      "id": "n-b3d6657ff579",
-      "title": "GTA 6 Online pode acabar com uma das maiores limitações de GTA 5",
-      "summary": "",
-      "source": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTHF0UUlMel93OGVVM2g1TXAyZWotM1c0Wm5YRld3MExoTWRkeWVBbVdWSUNzTHdJYi1uRGNiY1NXT2l4ektWci04bnlGdGc5LVd4bDdVMTlzdGJDUFkwSEdTTnBHVDhHRDhtS3pNcGlha2hqU2VsUW96aTZaTDZmRlVPUFZWWElZdk5IamptY09xZ3RlLUluYVEtaWtkU005NDhBTmRxZGF1eEFjdE9sN1R3VFlvaXM?oc=5",
-      "date": "2026-12-21T16:05:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-a781a4dcbb9a",
-      "title": "GTA VI pode ter dado pistas envolvendo expansão; Confira",
-      "summary": "",
-      "source": "O Vício",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlM5aGpuVjExbmthWGFHWjM5VEltZmQ0RDFCLVBnNmVWanlXTnoxbjU0RWNpQUU2b1BSekFOUllMY1JSaVpMS0toTTVDaUdndzZoZjRNeGVQdXd0ZjNjaVF2RmotZHBOTUY0dDJ2XzNEYU5vdFluQ0JXZk4yUTVIcVJHY08?oc=5",
-      "date": "2026-12-21T15:35:41Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-dde65340f4d6",
-      "title": "DLC de GTA 6 pode trazer três novas áreas para o jogo, segundo rumores",
-      "summary": "",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeXBoLTk5VGdsbnFWd3FyS0NjdzNHREZjeTV5SEhHcWJxRHR2b01paUNibUx6NzBXVVBJX0I0RFN4cjEydVlUUGFWUGt1R1dTU193bld3X3A0ZTZhMDY5aklUNmE4TlNXM0xfd2tkeFFxSE5DZHgyR3RMREgwdy1URjFYQUp3dmpfVEgxZllsSlVfeHNMZTJIWmNMeE9aUHRfdHpiOGRTU1dVcW5PZkJDY2tn0gG3AUFVX3lxTE9yUmtveDlZYUxhbGJkNHZZUjc2VlNNcWtOeFNxOEFkblhCMC1pWHdCdHNvYW5uOFROTDRZNTd2Z2hPWmYwRTZ0Z1hpU3JBeXRTSlcxSFFnUU1pREdXVlJBdGl1TU54bGxrY0VQQi1VUEo1eWd2bl9RQzZyMFR3XzQxSG5lcE5iemJOQUhicXI4aWRWOGFGbHZ6bnllQmRHMWd6blBabklGNmFnUmdxTnZHbnNDS2duYw?oc=5",
-      "date": "2026-12-21T15:00:00Z",
-      "tag": "Rumor"
-    },
-    {
-      "id": "n-939ea50ac86d",
-      "title": "Mod faz GTA 6 atingir até 120FPS no PS5 Pro com geração de quadros",
-      "summary": "",
-      "source": "Adrenaline",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2d1OXA1WnhJTmZGaEZ2WG1feC12Rk5MQkhiVFoxODUxbXFCOE1ZRWMwWERQUjN0LS14ZHZ6bEIyRkNsX3pGX1BPbGlVeGNseDZvTUpxRUpVU1RwQks5bENRTWdyRWlOSHZTTmtadi1qamtWUnhpMUpweXlZeWdIRnQ2czNsbUg4NWxnWExhTm5Pb09JSEFiVzFXNlJLQmdqVGhub1dJaWhWNjhTcng0bG5zUWp5QQ?oc=5",
-      "date": "2026-12-21T14:28:00Z",
       "tag": "Notícia"
     }
   ],
