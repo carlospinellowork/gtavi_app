@@ -1,12 +1,21 @@
 {
-  "version": 202612242025,
-  "updatedAt": "2026-12-24T20:25:25Z",
+  "version": 202612250029,
+  "updatedAt": "2026-12-25T00:29:47Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-5ef365098197",
+      "title": "Expansão de GTA VI pode trazer velho protagonista de volta?",
+      "summary": "",
+      "source": "DOL",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGRXVDVPYTE1b2czZ05oRERtUlNaWTBmXzczZkhQTWVSNzVmZXJVYmhmUXd5aUpyRmwweFBOR3BmaG1ISWtzdnducXRmU3c2bWxncUsyTVFGTXpKX3dfYXh3czhOTFFpVkVhdnpOeWgzNVhpdGlkU0pfVmhlNmtOOUFmMmJRNkJOOFFENExlTk5Ba0lzV2gwUV9WMmgyVWMtS0ZtRXVjaHjSAbABQVVfeXFMTTFjMFpBSmVfSVFsVEMxMGZoUUlKcEVzUWpsWXMyVWFiSkh2S1A3Sm1nVkJ0ZkhYb3daUW9NSVdmVlhScFNHaU1wbDlhLWxnSTlWaFJLcVZIelR1cV9vVlVzZTRhdXRDUjRGNmc4bnVGb25EWnRzRC1NMExrd3prUGU2Rkd0bGh1Rk0xNnZlbDZQbFZxT3JwVzRpYzhuTnZxeGNpbnJCWnJISGdYR2ZDXzE?oc=5",
+      "date": "2026-12-24T22:20:00Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-8ecb676bc5f7",
       "title": "GTA 6: Não se preocupe em economizar dinheiro muito cedo, espere pelo final do Capítulo 4 para o melhor assalto",
@@ -22,7 +31,7 @@
       "summary": "",
       "source": "Meio Bit",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONnE4bjFUTnIxbVFzS3Uwd1BPYVJxU1RRcW9qNC1ydEhhaHpfR1hwUmkxd19BckxJUGpPZHY2LThvM3BVM290Qk1BaXpVaU5GTmZHWlllYXgyV01kOVFEZUdKejBSSjlBRXNFeUxNaGEyTVpBM0g0cGdrMW1GZDZ3cHQxbnlSaHRYTmdOSHktbndtbHRMbERNaFpWU2YxYmFOaDU4RTV1dUtNdG5DWUpGb0Q1LW8yNXNvc2ZjaldEejFCVnRGYnc?oc=5",
-      "date": "2026-12-24T17:57:07Z",
+      "date": "2026-12-24T17:56:56Z",
       "tag": "Notícia"
     },
     {
@@ -35,8 +44,26 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-e00ec2a42b85",
+      "title": "Quem são os atores que participam do GTA 6?",
+      "summary": "",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdG9pNFlSX1ZQSnFjak11QzNsTW56UEc3eVI1azdfUHpzZS1zc2NSelRLYVdaNHlXQXFHcTlCTjhkYkQ3Nl9YV3lpZTBuNWsyTUVrbDdWUWxWR0FoWjYwa0pkUjN2by1TN2xLRHpJeTNCQ3hsbEZqODJaSVBMRGozeGtza2hfT0E?oc=5",
+      "date": "2026-12-24T16:00:19Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-2b9792fd6c45",
       "title": "GTA 6: Travis Scott faz assalto com atriz de Lucia em clipe",
+      "summary": "",
+      "source": "Billboard Brasil",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FZEpMQWdoYk1ic09fZmpDeFVFYXhPc2V1dGtFRS1lMEE1N2lHLVh2M3FMLXpYZWlZWFdjLXRfdTV4SVdMckhhbkd1Q2ZrS1pQck9ZeER0UDdWYVpCcGtSeGxEMkY5cGdmYXFyeHgxVnpQVlZjUm1xcUNhVU1qQQ?oc=5",
+      "date": "2026-12-24T15:50:49Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-893b4b3c8b4b",
+      "title": "Travis Scott e Manni L. Perez, de ‘GTA 6’, fazem assalto ousado em novo clipe",
       "summary": "",
       "source": "Billboard Brasil",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FZEpMQWdoYk1ic09fZmpDeFVFYXhPc2V1dGtFRS1lMEE1N2lHLVh2M3FMLXpYZWlZWFdjLXRfdTV4SVdMckhhbkd1Q2ZrS1pQck9ZeER0UDdWYVpCcGtSeGxEMkY5cGdmYXFyeHgxVnpQVlZjUm1xcUNhVU1qQQ?oc=5",
@@ -699,33 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSXYtRWtfMUpCZm16NUJ3TG5CSWtadUtGZXNuRjN5VDNhUlBUWXN6WWt1Z25HVlVSSFJVTkppWXFrUG9uR2t4S0xZVkx3eV9xODJBV3pPN0ZXRENzNjNDYjBBOVB0M1hwaG96OWxLUEc1T3J2OU1oZ25tLWQ5ZldtN3NMdUFjVHZKOFgzWFBIeFE4VmtxY1QzQVg1el9mMFRBZXc?oc=5",
       "date": "2026-12-21T12:40:44Z",
       "tag": "Lançamento"
-    },
-    {
-      "id": "n-71276f693fcc",
-      "title": "GTA 6 é o GOTY do PlayStation Blog; veja os vencedores",
-      "summary": "",
-      "source": "Flow Games",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNDJOMUJNRlF2UGN4TTN3TmZHdzFITklVZDg0bFpYQ2VnUVQxVUh3dDBqV3BpN0hwWE9ySWRNamZGRVJVQmdaWnhoVUI2aWdjZENBYk1Cc2RIdG16bU9ZR05XS21wd0MxM0NpaEVUbG1WbkdTY3F3VFh2akcwaV9NRA?oc=5",
-      "date": "2026-12-21T12:31:47Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9b4e311a1095",
-      "title": "GTA 6 ganha versão não oficial para Linux e já supera os 30 FPS",
-      "summary": "",
-      "source": "Adrenaline",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMkxpeDQwYjBYd1FWaWR0X0oySUR1STRDZV9sYk1UZEdjNE1Td095OHRPdU5CdkJCOU5hZWdYZlEybWRGQ2hjYjVtX19keDQtaThxMTJiNGhOelVoNHN1WmdYN3lxQ2RhNFlVcVVsTjZMVERZUDhlWlkyaTRkMGhFY3pFSUM0NU0wMUFuQWhRTQ?oc=5",
-      "date": "2026-12-21T12:23:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-82b6b2fd3aa5",
-      "title": "Jogador consegue rodar jogos de PS2 dentro do GTA 6",
-      "summary": "",
-      "source": "Oficina da Net",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnMzZVZtNXVjcmhfUzk3Y29Rd2cyWGI2cG90dHRYM1ZXOUhLLXo5WWFYdW1teHNZa0ZVYWN3TnI5Zjk4OWFveEpHSVVXRTNYTHVrS2VjOW5OMVNiRGsxZkFwREZfQTdHMWdvVWhHd2otTFd6NFgyQ1JEdHlOY0R1YlJ5bVMzSlJfNXAxbGJLSTQ5N2vSAZgBQVVfeXFMT3ZyQVBLd3I1X1hXVlZTS2VyWnlqSC1UREdmUDB0VTRMWE9DWk1HQmFmS1RzRVpDR2YyV1RxaE8zeEJYRW5HYUI5YTVuVlBOdHhYOTRLcFprZElmU3lrTVRod1RxX3c4QjNSUFU4M3c2YzRpMHNrOVVBVDFmUHhObElQaU9aNkhLbzExUlZUVmpHM3pRdHRuOTc?oc=5",
-      "date": "2026-12-21T12:01:08Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
