@@ -1,12 +1,21 @@
 {
-  "version": 202612261834,
-  "updatedAt": "2026-12-26T18:34:57Z",
+  "version": 202612262234,
+  "updatedAt": "2026-12-26T22:34:22Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-51067f33c0ea",
+      "title": "GTA 6 DLC: oficial x rumores das expansões",
+      "summary": "",
+      "source": "Rap Mídia",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqS0ZRSlBjTUhlbkJOWGFtckhzRnA5RG40d1dka3dXM2J2VjdEdndIZTlaaVNFMldpS2p0Z0xCWUxUYWNPOUNrdUJKWTNMVWNBVTczUTlrYw?oc=5",
+      "date": "2026-12-26T18:41:00Z",
+      "tag": "Rumor"
+    },
     {
       "id": "n-c8d4d9771799",
       "title": "Como obter as motos de Márquez, Quartararo e outros nomes da MotoGP no GTA 6",
@@ -716,15 +725,6 @@
       "source": "iMasters",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SUy10TU5FSTBHR3hSRWI3MGoxc2wyN2tOVVZrSzZsaUVQbUYwOXpzaFNHa0dmLVc1QS1NRTNfLVdpRDVMeW81bkRGVUNfNlYyNFhnR1FB?oc=5",
       "date": "2026-12-22T19:21:13Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-50a3153e7bec",
-      "title": "GTA VI: o jogo do ano realmente merece nota 10?",
-      "summary": "",
-      "source": "GameBlast",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc0hUUGdrSHY1STdhR2VqTmlnTnNDRFo3UnVxempkSHVoQ0pEQno5RU9ZWmM5ZWxRMDZlRTI3ZVJTS1M2U3Y4YlJ4eWZVRVcyWHJwblQ4Ym9SaXZ1Xy1Jenpuc3BTenQ4a0YtQmRRLWJCbkZpWDVNNTYzZVJwa3k5TWhuaUhpQVk?oc=5",
-      "date": "2026-12-22T19:03:14Z",
       "tag": "Notícia"
     }
   ],
