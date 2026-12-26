@@ -1,12 +1,21 @@
 {
-  "version": 202612260021,
-  "updatedAt": "2026-12-26T00:21:46Z",
+  "version": 202612260623,
+  "updatedAt": "2026-12-26T06:23:26Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-77dc5b3bae4e",
+      "title": "GTA 6: onde fica a Casa de Natal e como registrar três descobertas",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MdDFBZUp1RVhTWDhFLXNQM0V1ZlcwWDRuNC1qNUdFSzNfZ3lmZFZncVpHWVpMdVJiZk1aaG90dWRidUtVYUlQYTU0cGVzMmtiN0p0SmdVSUR6dWNNbC1VcS1RUF9HQlHSAW9BVV95cUxON0kxTTA2Y2NRWU9GYnFNUFA1ZE1RVjV3ZWJ0MldCemhxNVJ1cUFta3c5M3A5cVZsYlZjQ1FMbTY1NHllRVJ3UWk1M2o1SkZEUS1NUzBCQWlWNWZzR2V5UnVWSVg5S3dJeEk3Sjg1ajA?oc=5",
+      "date": "2026-12-26T02:03:13Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-6e946042939c",
       "title": "GTA 6 em números: vendas, recordes e curiosidades",
@@ -31,7 +40,7 @@
       "summary": "",
       "source": "Portal ABC do ABC",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JZk54WklwUlZDaFdOM0Z6UVZJcjBDSl9Md01qZWZaMGp0azJGQzBJWDl5LWd1MDcyT1d2dGVsUTktbUVMS1Frdy1xRHA5Y1hkbVd1ZnZ0VTNGVmJhLUN3ejNpODhPMERhcjVjWHdXaTRwQWc4aC1jS01hSlQ?oc=5",
-      "date": "2026-12-25T20:04:28Z",
+      "date": "2026-12-25T18:55:52Z",
       "tag": "Notícia"
     },
     {
@@ -51,6 +60,15 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQenlQVDdTVFNrT3cwWktNa2pIdXllcGRZOFJIWEo1M05sZ0l6WVNnU2RxMlJaaTVvQlVPUlctWDE5WTFpUFk5dG5QYWFtdnhac1Yza2s3blVMUF94aDI0aFZRVWFDMm1fN1J3Tl9DOWNGbEFvcFNMVUtfR19CSGNpWUd2dHNkbTlxNGVZR0JIZG5ENk1KNUluejFiZjZRalV6dTFZWmQzMF9hRXo5d2o5UTF6WG50d0ZXRllNRE1kVzB1TFF4VWJQcnZpaUVyX0FTRUxuVWZUSG9mblc5ZFZESTA2clZFOVBSMjdR?oc=5",
       "date": "2026-12-25T18:19:58Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-8e8bab1775d8",
+      "title": "Quase ninguém zerou GTA VI após mais de um mês de lançamento",
+      "summary": "",
+      "source": "DOL",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTgtZldPa0IzaDNGS1ZIdzlDd0tndENiV054cmFVWGRQRVhOaWZqTzNNQnJ3dW5aRFpjZlNXdlRkZ1U2bzRxT1lNd2trNEpBZm9SNjZhb2VXcG5vWGVqRXN0NUFfV082MnlWbW55THlwdnQ5TjA1b1BGRDBhWC11R3V6XzhicHpCUEJyUkFTMnZuLVRYSHhQbGtwX3FKTmxjX1Jka0laTXM5bFXSAbMBQVVfeXFMTUpNWUlWNV9hWjAyUnZZTVRhd055MS14dVBGNTU0YUpRaW1nd2oyaWlsZHREUE56cXJmbldNQkJxUDdrQnRTNW10S1czX0FlcjdoaTRudFR4VDQzWEJLOS1LSXJtYUpiZXlIeTFobTAwTGVBWTRDVHJua2RCT1A2SVQtamZ6TTAzQW1yc1l3LTdjQjBlYjlDVHpfOEVodzJNdmxoU1V4cDk3cXdLampNMzktSlU?oc=5",
+      "date": "2026-12-25T18:04:39Z",
+      "tag": "Lançamento"
     },
     {
       "id": "n-b839b9000f09",
@@ -708,24 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk2UElBYjlqcTlCTkpZcFhEVXdTaERZS0RNZDJDbU9ZSFZZU2J5OGpESVgtcUc5VHlZbjdyNTJQSXNPVy1OUjZseDl2VWF5Sl9IdnZlaXFvLVpZaFo5SUFobklCamRuRlBZY2tIRnkzUXVEZVFVUFdqUVVMd0kwZGNwR0dIRURiMW1QTGJkYTFJUEhPeERfalMwWGZXT1NGd2RZeFhxYndlX1U?oc=5",
       "date": "2026-12-22T14:29:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-5c1c172fa5e1",
-      "title": "Esqueça o PC: fã consegue jogar GTA 6 em um teste de gravidez",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3FuUEk2WkUyOVpBSlkyVnFhYmM1bjlCcEUxMklpaVdSdkVpQV82UTRJWWRKeXJCYmtvSlcyVFA1QnNtY2Q3VDB4R0RiSFdmZzN5MzdfVF9jbFgxVjFmU0RUUkRnbW85YWcwWS1XN2MxMzQzM1JYQzlsUW1DMVRVbzRCMzJuby1GVENYVXNFc0taOHMyRjNkdkIzcw?oc=5",
-      "date": "2026-12-22T14:05:58Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-1b873db82e18",
-      "title": "Zelda supera GTA 6 na eleição de jogos do ano da Famitsu",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xaUtjTWhQYUdTQWljMW5yUXRWc1gtcVhkQ0JjLWdYMmNYUWlFYm9iUlFSWS1TN21yZTY2TExHUUNIVFZST1ZmRlR2Zy1ibEJLeDRYbXRWc1ZkSE9wc3cyUklKdS16bGltWVM0dnVtSEVQd9IBekFVX3lxTFBpR0JXVjJzcHQ4ZnVxUTU1Sl83T3FoVTB1SWVsX2NyVnRSV3VnanlldEtHcmw0cVVvWThwa0pzTXltY0pOTVRPMk9HRUkxZnd5LWhKZkV5YkE4SFFrdWRWekJsTjNYY29zbTdtVm9VR0xxVEJ2NWVSQmdR?oc=5",
-      "date": "2026-12-22T13:35:03Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
@@ -1007,7 +1007,7 @@
       "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
       "channel": "Cellbit Lives",
       "youtubeId": "I89Eyg1SQfg",
-      "date": "2026-12-04T06:50:06Z",
+      "date": "2026-12-05T06:23:26Z",
       "approx": true
     }
   ],
