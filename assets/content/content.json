@@ -1,12 +1,39 @@
 {
-  "version": 202612252000,
-  "updatedAt": "2026-12-25T20:00:22Z",
+  "version": 202612260021,
+  "updatedAt": "2026-12-26T00:21:46Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-6e946042939c",
+      "title": "GTA 6 em números: vendas, recordes e curiosidades",
+      "summary": "",
+      "source": "Proibido Ler",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yMnVrN3VUZTgwcUNDanpxM0s3UlY3NXRGaV9ISGtXdkhjc0xvTHRMMllKUk9KSjdVWG1iV182Y0k5TUJxMU0zMzFWcVVGcEg5UVBUQnFWNjA5RG9taVlCRg?oc=5",
+      "date": "2026-12-26T00:13:34Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-9cba36f1d1bc",
+      "title": "Qual o tamanho do mapa de ‘GTA 6’? Compare com a sua cidade",
+      "summary": "",
+      "source": "Nexo Jornal",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFlkNzN1WnhYNFpXdUh0bm1VeFFkSm1JaDhGRHRXRFF0eWtrOUpyOEVuVmN0QTNXbTJLaHpOc2lUdHlhb19CRm5TbjRQN1g5NnpaU1ZxREZ2MXlpQ1ZLUWtOVkQ3MFowSVJnQ3RZSXUtRHFFWG9UUDljQldYaGF6LXpXUUo2TEl1bGJ3WW9LNHFKYmdhVGU0dA?oc=5",
+      "date": "2026-12-25T21:30:32Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-ee835cb84259",
+      "title": "Travis Scott leva o universo de GTA 6 às ruas de Miami em novo clipe",
+      "summary": "",
+      "source": "Portal ABC do ABC",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JZk54WklwUlZDaFdOM0Z6UVZJcjBDSl9Md01qZWZaMGp0azJGQzBJWDl5LWd1MDcyT1d2dGVsUTktbUVMS1Frdy1xRHA5Y1hkbVd1ZnZ0VTNGVmJhLUN3ejNpODhPMERhcjVjWHdXaTRwQWc4aC1jS01hSlQ?oc=5",
+      "date": "2026-12-25T20:04:28Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-f74d7eaee18c",
       "title": "Clipe de Travis Scott traz atriz de Lucia de GTA 6 em fuga",
@@ -699,33 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xaUtjTWhQYUdTQWljMW5yUXRWc1gtcVhkQ0JjLWdYMmNYUWlFYm9iUlFSWS1TN21yZTY2TExHUUNIVFZST1ZmRlR2Zy1ibEJLeDRYbXRWc1ZkSE9wc3cyUklKdS16bGltWVM0dnVtSEVQd9IBekFVX3lxTFBpR0JXVjJzcHQ4ZnVxUTU1Sl83T3FoVTB1SWVsX2NyVnRSV3VnanlldEtHcmw0cVVvWThwa0pzTXltY0pOTVRPMk9HRUkxZnd5LWhKZkV5YkE4SFFrdWRWekJsTjNYY29zbTdtVm9VR0xxVEJ2NWVSQmdR?oc=5",
       "date": "2026-12-22T13:35:03Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-79b819678f73",
-      "title": "GTA 6: Rockstar explica por que a história não continua depois do final",
-      "summary": "",
-      "source": "Gamers & Games",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHc5bzU2QVZybHQwdGlKVU9iTjhzRFM1d2M1UFFIejJTRk4yYmFhajRQNWZZM0t0Q3RqTHlIcml2YU9QcnRvT1IyWFM2SzFMSE1EVzI1LWZuUDdWcVppa2VEQzc5amEtZXpDZkViSVQtdURYZU9uT1pCZG9hUDBVa25CM0JVcVNQQTRHRFBzQ3NBdHFPZHA4QTBxWUhBWFhOUjZRTVhKQzktVlNuY0xnNFJFcG7SAboBQVVfeXFMUFBCb3p2RWtyR1V2QXdnaVZsbS13azRkdlBUcDBNNE9oN24zSXpUbU9ubVp2QlJGa0lESERta2dSUDBXUU1PaFdSWmpXTmtxTTRlNF8wREk2TzBwRHRjdGF0VWNCZFJ2UzRoQzR3MWhvVU11bjFYSXR5WkQ4RkQ5VlN6dXoyX1R2dHdRNFBSaXdWYXFQZE9qT2pqQlRpYVppRVRRdkRpZ2dWWndOWkp2ZThyVFhERHZKdXJ3?oc=5",
-      "date": "2026-12-22T11:43:48Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-49766d80d06e",
-      "title": "GTA 6 roda a até 45 FPS no Steam Deck – com concessões, mas de forma nativa",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzA3YXptNWdSQTRsMjhwMDR1UGlSY0FyaTJra0xaU29qS3daNHR6eWdlajNBN05iTTBCTXVvN1NJa2JxVHF6dGQzQTBkNFdwM1Y4QWxhZm5HUFFtdDJScTQwLV9wZHlsbi1OTEtDYmlaTnpQYS1VX2NISXJqODA0WWlwTXIzT0djRDgxUFM2Ml9Fd1ljbUJubEd6dk1OenRVVUM3MGx6WHBkc1RkYVlvNERaUjhGSWEwaGc?oc=5",
-      "date": "2026-12-22T11:19:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-a7de09779447",
-      "title": "Como achar os aliens no GTA 6: missão secreta completa",
-      "summary": "",
-      "source": "GameForFun",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EVTJOOXk3NGNFN19jZDd2TS1BQkwwaWVLbUg1YVh3aUVLSHBEYlZaT1ZWdnpuQzluUEwtaHdKODFkbldCR19GMktSZDhFekJDTExZb2RiY2ViNTJBcnJxVzNrY2NIcGQyZjV1MFlMUVgtS2s?oc=5",
-      "date": "2026-12-22T01:54:42Z",
-      "tag": "Gameplay"
     }
   ],
   "videos": [
