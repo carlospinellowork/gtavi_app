@@ -1,12 +1,30 @@
 {
-  "version": 202612260623,
-  "updatedAt": "2026-12-26T06:23:26Z",
+  "version": 202612261333,
+  "updatedAt": "2026-12-26T13:33:51Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-0a678dc95bf7",
+      "title": "GTA 6: carro lembra Olivia Rodrigo",
+      "summary": "",
+      "source": "89 A Rádio Rock",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmcwbEM2R2pqZG83YTVxcTQ0QmNMNkQta05fN3haM24tdEZGRklEMnQxWUxFUWh4VTNxTVV3WGY0d3VzUTlVQWYyb2ZwSHNkRlhhSk9kb2F0QmR4ZkYta1dtZ014VWktaFZHRjdldnZnb2JhNmVmeUdqWEZDeUt4bHhJLVNYeVhSWG00eQ?oc=5",
+      "date": "2026-12-26T10:33:03Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-b3bde48083c7",
+      "title": "Na cola de GTA 6, Fable escolheu o momento perfeito para voltar",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGd4Ny1RX3RLb1h4VFNxZE5BbUlidWJ3ZWVLT3VhUGJGR0pXbEpDZGRaMTNfX2MzZXljN3R0d04wMnR4aDRyOHpDZm1Ob3ZnVnhmbWxRLVM4bjJyTEtLSjdtVDY0bGhOM2tzODdyUlpDUTltTEhoTmVRUUhmS3ZERVVhZnVhdVhZQkVQMmhuZXhYdklvZlFXcllVOFJGN2Uz?oc=5",
+      "date": "2026-12-26T10:03:50Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-77dc5b3bae4e",
       "title": "GTA 6: onde fica a Casa de Natal e como registrar três descobertas",
@@ -267,6 +285,15 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXVONU4zakdDdGluNzlQSjFFY1VLbFN5bk0tWjFGR19CUnpLdm5NUjBxWDJxMWM3OWRHQVZmN3VFVnNNQ2g5YnFYQjhjZTd4ME5fcVNBTWZoMGhDb19uZ1ZCS21ieHozeTZHQm1OWXFhb2pZeTE2LTl5S05wV0huV2ZaMnRHVEtIWFM4ZlVqU0IyYkhiUm5BZFFoenNaOFZRWUlLX183aUdzRXM?oc=5",
       "date": "2026-12-24T11:54:00Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-16419fc6bd47",
+      "title": "GTA VI: onde fica a casa de Natal e como chegar",
+      "summary": "",
+      "source": "GeekPop News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkRQSE5ZYm1Yc1dOMmxTSFlSSXhuTEFmYzNvbUQ1Um5kNEdSY1FSd2lwYy05NC1FaS1HcDlXblpJcS1DZmxFWkxlUmhkY04xUnZyaHl1X21DVWcyTDctQ1NpbUM3QUtvRWVJZE5DTjM2UmU4RkJNYW1FcnlwejZhQ20xNklFRmZDNHZvTlJ5aEFDLWtVOFE?oc=5",
+      "date": "2026-12-24T11:35:01Z",
+      "tag": "Lançamento"
     },
     {
       "id": "n-024d742e8adb",
@@ -602,6 +629,24 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-8ef7904d3044",
+      "title": "GTA VI | Manni L. Perez fará Lucia em live-action em clipe musical de Travis Scott; Confira",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEpYV09OSDZvY3U5RlhGUEVpLUlNaHVaQTVNdWJOWWY0elNEdnBzTWVuVlFsWWFCcGhPdUdDYWtFem9yVlNpQWpPZVYzczlCT1lCM0xpbUd6YW14aG9IRko0emlvOEFTb0lIUDhOLS1PdlFOc09rTk1qX0tneDZmcEk3YTFpZzY2QnRpb1hyMVlZUEpaa0h2OHYybGVHUHFXOEw0ZXlkMHViTmVoRmdZ0gG0AUFVX3lxTE5KV3Z5emdmc1VzT0xSQ3FHeFVzNWR6UFlEbUE4ZUxXR2ZMZm1ieGJCeGtPVGpCdHE4MmcyMnB2QnQ4WUdCaFZKc1BUY053WUs2RXJ4ZS1mYWlsME9OdjZSN1Q0cFlIaWRzd0VqRzUtN0YzREhmZmYyNFV2cGN4ZnFfN2lCVEg0X0NYQnRuS2ZkbU5qSHhjMGc0a3ViN2FQMmwteFJmUmIwOEdET2RiYTRqSFJpMQ?oc=5",
+      "date": "2026-12-22T21:59:19Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-15feef49c9e2",
+      "title": "GTA VI chegou e tem mais: confira uma seleção de jogos Xbox em promoção na Amazon",
+      "summary": "",
+      "source": "Portal Revista Kdea 360",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWG1kN1hzTWstNFo2SGZEcDZ1T1g2WHBkenF5ZUpkcFpwcFlLdjNESWU4cVVYb3RPQnRPbzJzeFNUaTRMWUlTVmt3d3RzeHAwNG5VS0N0RjdvLUd5YkxnOW1NQTYwME9vcnVrajJjbGRrVWFBell4bXU3RGd2WEpOajUwbFd2MzUydnhPQmpmWUp2czNHemNBd3VoVlUwbW81Wk5zU1p6OGZCSElrcG10R3NkVllpOWxsamRWc1NsSjd3cHM?oc=5",
+      "date": "2026-12-22T21:40:01Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-66362440e681",
       "title": "Atriz leva PlayStation 5 em viagens de trabalho para jogar GTA 6",
       "summary": "",
@@ -680,51 +725,6 @@
       "source": "Meio Bit",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeDhIQ2JzQ1lqUmg5Qzc0WWVXNlhlR0Fza0ZpNnRuZm9oaWVXdndZMVJ0U3hwS2RKTkhPQUhyQkRpYnYwZ1ZwV2pVTzRvaFJMeGlkTjFfV3VWTndKUjNxSkZOeHJEdDRmbGdOUnIyNV94TVh5QVdJdENGODFua05kSGVuTm54YjQ0d0hfM3RDUlRYWld4YWw0bWhFNA?oc=5",
       "date": "2026-12-22T16:41:24Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-c81dba1d7c9f",
-      "title": "Coil Raiden em GTA 6: como roubar, registrar e recarregar o “Tesla” do jogo",
-      "summary": "",
-      "source": "Arkade",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlU1YjBCbWtKV0FqMkVnMXU5eURxOGhVckVoQTUyNS00bjZWRWV5eXhLdVoxQWFTb2EzbVJUcXJ1dnkzUWpiR0o4S0FyWGRXdTZmV3VwLUJtT1RoUzNMd2djTHltOEN3c0VvanpJb1dMd2pZVkhLLU9YXzhmUHpSMmhXdjR3TlUzbVBudWlTZ1ZIZGgxdnRSaGd3?oc=5",
-      "date": "2026-12-22T16:00:34Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-58637ea12bfd",
-      "title": "Slideshow: Exploring GTA 6 on Foot",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BdGhXMUxqZ0xiMG9GVlJSeWF0bl93cWQtWGRsZURtSDdWcC1QaFlZY1V4eXo0TDhyeXZEaVRTUFAxZThhaUZtcEdaYjFhaGFXUjdZZzBFMEp6U3BpazF5S3BMZDRhdkJwS2xNR3N0TmdXay1ObmxzcA?oc=5",
-      "date": "2026-12-22T15:51:46Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-c6332c66fd9c",
-      "title": "A maioria dos jogadores de GTA 6 está levando o tempo que for preciso para zerar, com apenas 11% dos fãs tendo concluído a campanha",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR28xRGFqcjJDWFROdE5DUHd2UkJEX2NJLThPV1M0Q2lOc2tVTHpKR2FQSDgwU0xtYk1kMDZTQ0dSVkJHVHplY05mZXpOMERWYTVZb2hCUzJ5anRTZWk4Y3g3cUUxS2ZUN2VubVdrMjhxR2lydnM4VGlna3VibTNib1BMUlRaX0ZIWGtyLV94V2dZOVh5OFpUNTJZbVozTGktQnRmVHJDVi1aQm1Zc3FnRHQ3QktCemlqVHdaRzJPZWxubXRjSlRZWVpyMGdOTmRReTFubUlvNFRpdDBTd01r?oc=5",
-      "date": "2026-12-22T15:48:48Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-6429ef53b3ec",
-      "title": "GTA VI é o primeiro jogo que entregou uma experiência de nova geração, diz criador de BioShock",
-      "summary": "",
-      "source": "O Vício",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMEtJdTRKNUJtR09hLXY3OFlJY3hMM29GS2xKUnZUSmR4YUdQNjVtdTRHRFQ2UDJJdE9JeTZtZm1QejVMSGFIMG95b3pORnVkMVh1UDRleFQ1SzRNOEtSbGxqWWRpelNvbUdRZUM1R0JvdExialhJTlc5MnJiZFlnbVBjVXc2ZXNjM19kRW1QUEhMMkhWMW10TnNDbjduUWJZN09QOTlwaTdyOGdSejBnTVRHOHF4dUXSAbwBQVVfeXFMTThSWmpSMmdyMUNIOWwwUEpHMGl3YW9abWFQX21sY3d4elQ0QktrV3NWOThIQ1JvRXlxeVFWZERiWUNhNnQ2ZW9wQy1hUllQSm1kZ0luMF9vRjBJVDN4RFJuSTgweHJuOWFDS3Y3VGVqcTRfUUlJalcwSTdTa0NmSXhDTl9SWmZ2RktObmtSaDUtT25aVWZzSXU2ZnctWE5JY3lJX1pIZ0FvUGlfOC0zbGRlWGxQVFNEWTlMVlM?oc=5",
-      "date": "2026-12-22T15:30:16Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-7bb98c6415fc",
-      "title": "Somente 11% dos jogadores de GTA 6 completaram o jogo desde sua estreia",
-      "summary": "",
-      "source": "Adrenaline",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVk2UElBYjlqcTlCTkpZcFhEVXdTaERZS0RNZDJDbU9ZSFZZU2J5OGpESVgtcUc5VHlZbjdyNTJQSXNPVy1OUjZseDl2VWF5Sl9IdnZlaXFvLVpZaFo5SUFobklCamRuRlBZY2tIRnkzUXVEZVFVUFdqUVVMd0kwZGNwR0dIRURiMW1QTGJkYTFJUEhPeERfalMwWGZXT1NGd2RZeFhxYndlX1U?oc=5",
-      "date": "2026-12-22T14:29:00Z",
       "tag": "Notícia"
     }
   ],
