@@ -1,12 +1,66 @@
 {
-  "version": 202612280714,
-  "updatedAt": "2026-12-28T07:14:29Z",
+  "version": 202612281759,
+  "updatedAt": "2026-12-28T17:59:59Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-8875b1115c8e",
+      "title": "Ator de GTA VI diz que adultos não jogam videogame: “Perda de tempo”",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakptMWI0UFdPUkNQZ0Q2WGlJazdBeUVyQXpTZHBYTXh3Y1VmUDJxc3JfLVJBWWhYZnFiSmNnM3RHSTVvZGNzMlF3aEVJeEVFSGZ2OGhCa282Ny1rRV93ZmtzMk5YM0x2djhmaEx1WGtDTTZZcDB0TndzamVDX0pRMlNicnNVSzcxSWd4RVE0ZW1Vd9IBlwFBVV95cUxObGZXZFQ3bFo2ZTJTRkJrTlQ3X2R4Q2ZoMUpVbmhnY3pHbUNldjdlaEt0T1Z6QlVUQnZsVjVhUU51eGg5VlM2dzZQc2xLUnRUS0FJcFBKcjV1c0Z4MkppVDh4RW1xQWtPcFVyd3ZWMWxGcFhsNDlXLXo0eXBHSFBQclVHMTlJWFlVRlpxaGlwM0lJYVd6MmFn?oc=5",
+      "date": "2026-12-28T16:16:04Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-9f301788218e",
+      "title": "Astro de ‘GTA 6’ diz que jogar videogame é ‘perda de tempo’ para adultos",
+      "summary": "",
+      "source": "Rolling Stone Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3dUNE1TRGxGSXhWSkVrQ1ZNVDhKQVNEcEdRWV8zbkR1bnVNZk4yUjFlcDRfYXppaVVPZVRZWmJuX2dVaEgzMEM3NW1pWlJmaGlYTDBHZEU4WmRIeGs0LWhJUVlNQzhGZFJITFBqRk1vVmR6dW54X1VWV0l4UVJkSjB3OUdrZDRoaHAzVXBseFY0dkxkUTBhMDl2Rnk5aEJnOUZHbGVTU05SbUE?oc=5",
+      "date": "2026-12-28T15:55:15Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-7b9e1e3682c3",
+      "title": "Novo glitch em GTA 6 permite ganhar 10 milhões de dólares em menos de cinco minutos",
+      "summary": "",
+      "source": "Eurogamer.pt",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWXVaajlrYUlZdjJNOGZBenI3aThTSU1ZQUhjZEVyaGlIS2hXTFhHOXBJQnVHZms3SHYzUUhfSFlqN3lsN1gwQks3WnNjaDRaMWxvNkJQY0hxOUdZaENfQUMxRmdwSTlreXlXTGIweEQwdXRFcWh5MWMwQ09WMmlpQ1FIUUwxXzBZcGdvVlJDUS1iZjgyMWptNmVHaDYyN2JyV2x2X3lmYVNmLVJJ?oc=5",
+      "date": "2026-12-28T15:37:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-812a671f5dcd",
+      "title": "GTA VI chegou e essas são as melhores ofertas de jogos Xbox para aproveitar agora",
+      "summary": "",
+      "source": "Olhar Digital",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSWctVkMyb2pMQnFfeUZ4S2twMGRJR29vX1M3S3NMMS1BczJFVG5MUi01WU5Lb3A0andITm0wLW1zVjdiWklEU2Utb2NZWDRiOXFDNFhvdWJNUUhmQUdvT0ZWcU9pVWFJbGpBdDY2ckZ1TDVfUktiS3hWajM4V2FFNTE5LTZhZGczVkt2ZXprR2dGUWF1U20yOHdackF5NkRzNWJKUUhmU3pjMXlSUW1UazhtZTMwckJWTVBHOU1wSTF4ZVNqV3VWUQ?oc=5",
+      "date": "2026-12-28T15:22:45Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-5cd6ff9028e3",
+      "title": "Clone do Airbnb descoberto em GTA 6 – jogadores se perguntam para que ele realmente serve",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeTQxQ19ERmhGZFVJMi02WlJySHktMVFLRE9YV2xOYnFIZnY1LWNxb3YzOElxampMSEZMVG9KTDhuby1wenR3MXE3c21VR29WZDRnZlljcy0tU0s2WVVZRk9NQ1E4TlloSE9XY2dEVXR4ZWh5aG9mSC1Mc0s3T3l6d2duOVpsODBMYm5BSnBYYjNpQ3VyMVl2b0ZxOGJTU01HM1I5MmVqTEZZcUtrSVo1RUdjTXg1aGZ5ek5EUHlEZHRlT2NvVWEtLVBaSV85QQ?oc=5",
+      "date": "2026-12-28T13:55:39Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-201818c6fe88",
+      "title": "GTA 6: Take-Two pede registro da marca SixM e anima fãs de servidores de RP",
+      "summary": "",
+      "source": "Gamers & Games",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU1VBd1FaQ2Z4NFFMZTIyQWw2TTBta0RyZDNHWElMYXN6T0FEX1AtT2Q2eE83Vml3NTJ5M01uQ21pSzVudUZIQU82bHlIbGJaeWtoZEczbHFTVmR0T2V1c0t0eS1WVTV1VDJEb2JfTmNnX2d2bDhMU1VRVHkxODVJSDkxcEJNVVJ1VEZFVU1fQVg5M1NmZm1NV1ZhTU42Z25ob2dSV21JWnVJbV9pdExYT21OWmsyazA4cXfSAb8BQVVfeXFMTUcxVVhqdHo3c2d1Y0J6dUZXVkhnMDBqODhFeDMxOTVaVXFGUVhtaFlhLUZOSExSOXdiWEZJN0RHR0dtZjJLT1hKa3R3N09oX0RPaEVqT0x4SVdoclFCam4zZTlBQTBHTnA1U0ZxYktoZ244QmdFZUMyOVZvOS1mQmZNbUZJWnBBRHZXV2lrdkZHWGEyT3VwbnJENHRHb0dNSU81VHpHUDd4Y1dCQ3J5bTNlZThsNmQ0Z0ZHRi1fQ0E?oc=5",
+      "date": "2026-12-28T09:46:03Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-1b4c0069bafd",
       "title": "A partir de R$ 43,90 é possível jogar GTA 6 em TVs Samsung sem console, mas compra é obrigatória",
@@ -199,6 +253,15 @@
     {
       "id": "n-0a678dc95bf7",
       "title": "GTA 6: carro lembra Olivia Rodrigo",
+      "summary": "",
+      "source": "89 A Rádio Rock",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmcwbEM2R2pqZG83YTVxcTQ0QmNMNkQta05fN3haM24tdEZGRklEMnQxWUxFUWh4VTNxTVV3WGY0d3VzUTlVQWYyb2ZwSHNkRlhhSk9kb2F0QmR4ZkYta1dtZ014VWktaFZHRjdldnZnb2JhNmVmeUdqWEZDeUt4bHhJLVNYeVhSWG00eQ?oc=5",
+      "date": "2026-12-26T10:33:03Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-97bfee4d54c3",
+      "title": "GTA 6: carro escondido pode ser homenagem a Olivia Rodrigo",
       "summary": "",
       "source": "89 A Rádio Rock",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmcwbEM2R2pqZG83YTVxcTQ0QmNMNkQta05fN3haM24tdEZGRklEMnQxWUxFUWh4VTNxTVV3WGY0d3VzUTlVQWYyb2ZwSHNkRlhhSk9kb2F0QmR4ZkYta1dtZ014VWktaFZHRjdldnZnb2JhNmVmeUdqWEZDeUt4bHhJLVNYeVhSWG00eQ?oc=5",
@@ -662,69 +725,6 @@
       "source": "O Tempo",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbzVEN2VYNUpfYWQwRnBOVU12blBENklYdXRuMWxqTkdGZDdja0RaY1dXbkx1ZWZIUDFVbE1mY25OOG9QTFVTLWxfSE1DMWdobnZ3NmNFQndONDNocEFkcXdqeXBhdnhQYkZ5Mkg0TGEyYlg3LVVfek11ZXRrbWtHM3FleVJMS2lRZ1ZtQ3RRaS1VdlJLMmJGS2xFX2dRQi1MUU1PazlvSkZKYjAxZzE1OUFxbkk3dUFxeGd1ZnJsaVd0Z0hVOWwwSy1kYw?oc=5",
       "date": "2026-12-23T20:10:07Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-bd5cd588f472",
-      "title": "GTA 6: como aumentar as legendas e ajustar o HUD",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwM19UM3pkUi1MUHNTZkxqMEMxT3FZOThxUDNtWnhIeEl0YWtDaWJPQnZBSzB3Q3N5QnJZRFNVQmI2aDIwNEU0eF9fNjBiOWw3MElTVHJR0gFeQVVfeXFMTlVtSW0yTDE4T3hlZm1lcTVIbzRpN1JDMGsyS1ZIa1Z6UlNRTjVROVd0SUMwLXZPNFFSNnVSZC00ZGthNG1hY0J5aG5pc3lxbVNKeldSSW96NFktbW1TUQ?oc=5",
-      "date": "2026-12-23T19:51:12Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9adf0e9c2116",
-      "title": "GTA 6 no HD externo do PS5 funciona?",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51Wnh4ZFdJYU5OQkVUZW5RUG9QQXRaaUkzTjktNGpOb3pPSnpTczBOTWVmUHE2OVp2bnAwT1dqbkFkd1JiQlY5UG44TTVEeHdrM0RPaGNGOHDSAWBBVV95cUxONGxmUnBtQkNOaGVuQUsxa2Y2ZDZrZFB5RXNJTzZRRUI0MXpmdHlETzJfMlFrUnlUZzhMbmxaLW84cnF5VnVFaW5lbHNidnpwWmtOTld3U1ZZZjIySktQc2Y?oc=5",
-      "date": "2026-12-23T19:20:52Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-a34b3190eb4e",
-      "title": "GTA 6 no PC: Take-Two derruba rede de 2.441 repositórios do GitHub",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLURWc29jT2JYWUVyZ3NZT0VjRl9JWjVuWVlEanRoVHlCX2NudE9HZHBwaGtFLWZCOVFQZFNHMmZHVG5yS0luOU5vUHFoZEVTODBiR2R2MHZrcXdTSmVRV29ybXZ4aTYxbHM2aEVseVpUTldLRWkwREluTVBsbGpJODA3WlRiOUVPYjU0S092MkZnN3Vf0gGcAUFVX3lxTE4wSHhjakRad0FOUW80dFgwb1hIYkxON2kzWHV1enVnM2pWSUI2aVJvX1ZCdWFKTUdTY2VnSVJ4UkRWbTNDVFMtVXk3ZUdaYTNPendiazVtWEUxYTVCRDZzemFia2tob1FrenMwZWx6WmpUMmc3M3RWR1RIZ1lOeWNZdzhKSDNaem1QUUpNTHAtLVNQTEhSUVJZcmZMUw?oc=5",
-      "date": "2026-12-23T18:49:10Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-86a4289d4497",
-      "title": "Travis Scott vira \"substituto\" de Jason de GTA 6 e divide fãs",
-      "summary": "",
-      "source": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUFVUQktqUnREZGNSOG1QbFJTei0zcExxTEozU2FCalZ1V21uOVpzc2RCOW9FMFVDRUtkMmpHVEJfYUQ1MWJjekZ5bW5vT3RRRXdXczhIRUFGR0gweXhxYVpBdTdoOUk4a1dOejNjSERhUWlPMVo3QU01SkxMYXhoWkFIRGlyUUNHUC1IRlF3Z0hfZFkxQzJqMWZsejJMbTFENFhMZ3M4Q1hUajdNQ0Npbw?oc=5",
-      "date": "2026-12-23T18:46:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-6bec27b4e31f",
-      "title": "Rockstar explica por que GTA 6 não terá pós-jogo tradicional",
-      "summary": "",
-      "source": "Critical Hits",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd1pyQmlObjVhVmxvMHV2N3lxWjFBd1JmRU1PZzhsYlQ1OWl2S0VycmcwNjlSSkt4akRySl9kTmNEMFk3RkhuOW5tdWE3WHpBZ0V3bDBCb29PaWY3YmhVZFVDQ1F0VWNRenNvd2tXM21vdnNKQl9DWkhaRGpFNktFNV96Y1R6QkpudXI4bTlSX2JBY2VnTjRhVUM2QQ?oc=5",
-      "date": "2026-12-23T18:35:30Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-32008217a9a2",
-      "title": "Quem é a dançarina do GTA 6?",
-      "summary": "",
-      "source": "Pichau Arena",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kZkhaUkJPd1BrZE1LNWVSandMMEJjdWMzSERRbVVPWm5xYnNLQmtybHo2V2RJUkN0VnZLT1BsczVUMzAxQ1dRdjlWM1BLZDBCQTduTjQyZ2E5Nnpxd0taSTF5Z2tZTnZnc1U2bzVrLU9LeGs?oc=5",
-      "date": "2026-12-23T18:00:33Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-0be574391061",
-      "title": "GTA 6 esconde duas Lamborghinis douradas em Vice City e há um requisito obrigatório para conseguir roubá-las",
-      "summary": "",
-      "source": "gamecentral.com.br",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOF9hS3BCbkR1eDgzNURmVm9HNGdXanBEMzZjSWFQVU9fU2M3Wlg4UjdyX214NTFhRERKSjdIZEhobEoyOUF6NFJ2SFdjTEpHbHlHRnVJTHlhX1B2V0ozZkNEOFF6WGhyTG1hVWxLSmxKbVBOU3A2TGFzT0oyQ2ota0JIVGg3OE5SeVltcG5ocXVMcENkN2JjNnpmTjRYY3djOGFYR2szNENDYUZHanItVEJZeG9UNFFsUnh3ekRZMGVDTkhwcDZCNldOcGExeHg5NFJxOHllcw?oc=5",
-      "date": "2026-12-23T17:49:15Z",
       "tag": "Notícia"
     }
   ],
