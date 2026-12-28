@@ -1,12 +1,39 @@
 {
-  "version": 202612280028,
-  "updatedAt": "2026-12-28T00:28:28Z",
+  "version": 202612280714,
+  "updatedAt": "2026-12-28T07:14:29Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-1b4c0069bafd",
+      "title": "A partir de R$ 43,90 é possível jogar GTA 6 em TVs Samsung sem console, mas compra é obrigatória",
+      "summary": "",
+      "source": "mmorpgbr",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEFFUlNtSk5MUk5teE5Pc1hkS3lMRW1VN0h5NHpvME9salBzLWxmOElhX1NhdElESHpEQlN3OHhzU1k3blFuODlKTDRrcmRKZHdzRjFpeXMxeUh1SzN2aEFJZnBiR01IOW1xSmxkWVFESEtqME5JUmRRc2dhdmMxOE5hNlJhUWoxazd3WkgxRnNXT0NhVWE0WGVkb0Exei1kVGk3VnBfdE9za3c0TC1aNDVIamptWnQ4YW1aVk56SFBQZ2dq?oc=5",
+      "date": "2026-12-28T06:28:13Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-a18e6346c92a",
+      "title": "Nexus Mods diz que a data de lançamento de GTA 6 para PC será anunciada em breve ao promover uma maratona de mods",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTko1U2s4alhyZ0NSd3lkT1Bxa2NMWVA3b2RKenpsSEpCcjl4ZFE5X2hoUkVGSUNmYXlaQ2xjZnVQQm9lNkFHWVg4YTdTRHNILWxUdU5TSXE5ZVJmUGhOWTRKTm1BblhGTDNheWdhaUs5NmlYM3ZZdXRMV0FQYm9GN3ZBQ3RyR2xZcEF0VFdBclNiWGRPai15SjdTQkVHZzZrVWdWZW9IdzBVcUVvUnIyRDVWQUFSRXFsaE1lTXRzaGFfd05kUVF4TVE0VG5SUmJWaXlKLXZVOEVOWmtnMzBnTV9wUkg1ZjJEVi1qbVpwdW0?oc=5",
+      "date": "2026-12-28T05:49:00Z",
+      "tag": "Lançamento"
+    },
+    {
+      "id": "n-9a0bd84772f8",
+      "title": "GTA 6, eleito jogo do ano, já pode ser jogado nas TVs Samsung sem console",
+      "summary": "",
+      "source": "Mundo Conectado",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGlnMXdZT3JmX0pnWkRZd25lVFloTWM3dHVlcTRLRnZSbjJRZlNKSTNCQXNuSDR0SklRNXpaUURIamlvaWUxdDV2X1ZPNFhDOXpsdUlfaGpuNzlab1R3dFJTYWptUERLZVgxd3R3MTVHWkFBZWplekhsNG9nUjd3QVlVQVpEWmt0LVVzQWZnUUxIOV9JQnRV?oc=5",
+      "date": "2026-12-28T01:56:00Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-96992bab2369",
       "title": "O esperado GTA 6, que eu não esperava",
@@ -23,6 +50,24 @@
       "source": "Cromossomo Nerd",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMEh5eUt5OWJaLXFiemtmeldzbmxPLU9lVkJhenEzNU5LUXNwYUJyOU9fYURyWHNGbU1ieE5IZ2VWVnJ4TVJQeXNFNm91aGNJZ2ZMN1JXX3NJalFlWTdPLTRuYl9fejR5WVRScGRlYmNGRUdfYnZYdkJiSnplenVpUXdRNTY?oc=5",
       "date": "2026-12-27T17:26:01Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-77409f89a8eb",
+      "title": "GTA 6 em um teste de gravidez?",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeHFLMnVXcWp0Mkx4Zl9rSUhqLTV0SHFrSEJZTFFqNVlYVGtFYzlmUWdPczItNDZEYUp2MDFlVEx6MjdoR09fSGF6U21vOFRpNXFZamlLX0RST0hwNExUelptV2FfSFdkXzBRRzhtc2lOVXRpRlJybjQ5OElSbXVQQUtGWFZXZ20z?oc=5",
+      "date": "2026-12-27T17:09:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-aecc2ed2c02e",
+      "title": "GTA VI chegou e está na Amazon: confira os melhores jogos para Xbox em oferta agora",
+      "summary": "",
+      "source": "Olhar Digital",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUlpqTE9hREtOTWZXZGl3NGVaNndqMS1KSFNtbnZZTndVMHJzZ3FEa3lUX2pqdDV6RUFWQW1IS0M4cU1UM0VGLXV2UUZUTjVtOVlPRi1CUzI1Unhvd19Pc3ZWOEdzVlRJd195Z21MdnJuZk84QS1iUTZTOEdqMUdwYmZnYTZfV2VXb0JyZHo1MXdxTEJGOU9mcXEzTFdISGlTWjVuZ0c5UUZGdk41S0l5eUFDZE5qSUMxVXpuTUtja1k4bmhLNTNZY0dB?oc=5",
+      "date": "2026-12-27T15:24:28Z",
       "tag": "Notícia"
     },
     {
@@ -548,6 +593,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-895f0ec7c88e",
+      "title": "GTA 6 não ganhará cinco novos capítulos em 2027! Entenda boato com jogo da Rockstar",
+      "summary": "",
+      "source": "Jornal dos Jogos | Substack",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGNyOE9qY3F1VEZ6eFhrdVFWNzZFRW9ZUXZlQ2lHNlJfUmhPNlozek1BX2lmUjl4WThjY1J5QkR1Wjktc2ZkT2RnS01TbWtPdi1aOWxqZWQ1cGdOV3RsUDFaMWV2UTMzdk91YXVQZXlFc2Z5eHVHMlJoa3ZLenZyd0JWSGU?oc=5",
+      "date": "2026-12-23T21:56:23Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-c5584a04a033",
       "title": "GTA 6: Rockstar explica por que o jogo não tem um epílogo tradicional",
       "summary": "",
@@ -672,60 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOF9hS3BCbkR1eDgzNURmVm9HNGdXanBEMzZjSWFQVU9fU2M3Wlg4UjdyX214NTFhRERKSjdIZEhobEoyOUF6NFJ2SFdjTEpHbHlHRnVJTHlhX1B2V0ozZkNEOFF6WGhyTG1hVWxLSmxKbVBOU3A2TGFzT0oyQ2ota0JIVGg3OE5SeVltcG5ocXVMcENkN2JjNnpmTjRYY3djOGFYR2szNENDYUZHanItVEJZeG9UNFFsUnh3ekRZMGVDTkhwcDZCNldOcGExeHg5NFJxOHllcw?oc=5",
       "date": "2026-12-23T17:49:15Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-887d4cd83e23",
-      "title": "NerdPlayer GTA 6 - NOOBICE E DELÍRIO EM VICE CITY!",
-      "summary": "",
-      "source": "Jovem Nerd",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTBoVEdxckNmRHU1cko0dUhJSV9pMi1oUGprb3k2WGltS0FJV0llQXFBVjM1ZUhFQjA1R1JHS2JQSlZmTFFuQ3JVVUpNWFJ2YXB3OEJ4czBaUkNjTUozbTJtRklhSUFFbWpfTHZWZXBocHEyc1JTM3VDMmxLNkdreGFIcnAzZW94MFktYWZWcmtrUkpM?oc=5",
-      "date": "2026-12-23T17:40:41Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-501584832468",
-      "title": "GTA 6 já foi lançado há um mês, mas maioria ainda não chegou ao final",
-      "summary": "",
-      "source": "Fast Company Brasil",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0lTRkU3RlRSblNPWFBfeFpPZVZKYS1YbjcyQnltWDVlOHhYSVM2S3hYV0RXcG1KMkE2SWxMUFJfOGlUNFNPb2FLMVdBWGpwZFZjcGlxRjREOW02YThFWlpzNjIwemFvUFNFclNXU1B6aHBacXJyZmVNR29vQlhEWlRCaUYzQ0FOcGJZR0lCSEY2S2tKQ3ln?oc=5",
-      "date": "2026-12-23T17:35:55Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f1cca6ee27c1",
-      "title": "Para além do ‘GTA VI’: 7 games incríveis que passaram batido em 2026",
-      "summary": "",
-      "source": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUt0ZTFEeEVZWEtESG1rbUZDTTdWcW5TUkN6enNULXJaZWo5S1RmQXNmUUdzV0J3VDctZ0wwQjhNRXRvT1Z3WUNYTWxWY1NNZkxlRV9hOURWTnUzeG1JbjAtLTd4elZCR3o0Nzk5MjlRcGotMHZ3MHRDN0laelJTUUJJOThuT09Jel9mbUZFOXlGaV9ySm5Vcm1TMEtPMDZIdjZoNnln?oc=5",
-      "date": "2026-12-23T17:00:40Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-3c62a71ebd14",
-      "title": "Ator de GTA 6 revela ameaças de morte de fãs por causa de Lucia",
-      "summary": "",
-      "source": "Canaltech",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUU1kR1FxTG5TOWRRNml0OXB6a0xkQURpck41REpqUmdDU0RtV2JDM01QUS1zVWJTakZZTmNTWGptTjVIdmlKNVZ6YTFqNnAyYU9ndFBkYV93cnl1cGxKQWJwOXB1TWxiN0o1S0hzQVlrU0ZRbzc3Y0V3Q0tzbUN6RGlGNkx3eFVRbS04VHFtc3p1LWdvSlkyRkdrQQ?oc=5",
-      "date": "2026-12-23T16:48:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9f21bb76eae9",
-      "title": "Manni L. Perez leva Lucia de 'GTA VI' para clipe de Travis Scott | Diário do Grande ABC - Notícias e informações",
-      "summary": "",
-      "source": "Diário do Grande ABC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQekEtbkxGZHJVYktmS1VtbGx3MnZpbXZJVFRiWnFudnhmVVNXSEtwZU9hYndpQVRiWElBaklyVjFGUC1aOTRacXlFa1IzbDJORGJ5R1lpMDNvV0RUakdVQkh5Zk01NjJGNjhFV3E1N1dXZFhmOGRneWhqMmFlWnFyX0VMT21tR19PRGM0Uzl1YUJZWHVVdm5DdGhHZmlJc2JGVTNoQg?oc=5",
-      "date": "2026-12-23T15:51:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-5fcf4eef8cb0",
-      "title": "“Minha vida começou a mudar aos poucos”: ator que interpreta Boobie Ike em GTA 6 diz ter recebido ameaças de morte pela maneira como seu personagem trata Lucia",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdXB0aHJfY3doWmVqb1NNZ21jU2VEdVptQ2lxT0hnSFZOOUpfUDl0ZEMteVB4ajFtQmEtb18yd1dDaERSOThudG14ZlVXQWhxVDQ3bUM1ajlENEsydEw2c1hlWlV0Ny1SWlZfajhvcURRNnNTaFFBemhxZktRSDd1dmtONlQzQTVMTHRSR1pfSzd2UWRVamZubnl1cmdFUnZVbGhTUThlX2ZQUnpaMXJSSTFMRjhVVk1LUGZJUEFtRXowdENMQ0lVYkZzUm1Cb1g1bjJjYmRncUNQNjNRMjk4?oc=5",
-      "date": "2026-12-23T15:32:41Z",
-      "tag": "Gameplay"
     }
   ],
   "videos": [
@@ -975,6 +975,30 @@
       "date": "2026-12-07T09:43:10Z"
     },
     {
+      "id": "yt-L96yUYLC_BA",
+      "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
+      "channel": "IGN Brasil",
+      "youtubeId": "L96yUYLC_BA",
+      "date": "2026-12-07T07:14:29Z",
+      "approx": true
+    },
+    {
+      "id": "yt-I89Eyg1SQfg",
+      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "I89Eyg1SQfg",
+      "date": "2026-12-07T07:14:29Z",
+      "approx": true
+    },
+    {
+      "id": "yt-Cm4x2shGWAk",
+      "title": "Cellbit entrando em um ESQUEMA DE PIRÂMIDE em GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "Cm4x2shGWAk",
+      "date": "2026-12-07T07:14:29Z",
+      "approx": true
+    },
+    {
       "id": "yt-R3zyHnLbtzc",
       "title": "CELLBIT FINALIZANDO GTA 6 (provavelmente)",
       "channel": "Cellbit Lives",
@@ -987,27 +1011,6 @@
       "channel": "Cortes do Flow Games",
       "youtubeId": "HIRdcSppKJ8",
       "date": "2026-12-05T17:50:16Z"
-    },
-    {
-      "id": "yt-hMO6Gtk3d1Q",
-      "title": "GTA VI é mais SIMULADOR DE VIDA do que um SANDBOX? BRKsEDU comenta!",
-      "channel": "Cortes do BRKsEDU",
-      "youtubeId": "hMO6Gtk3d1Q",
-      "date": "2026-12-05T17:47:13Z"
-    },
-    {
-      "id": "yt-luOKuxk0vEc",
-      "title": "A VERDADE sobre GTA 6 ATÉ AGORA É ESSA!! #FGN",
-      "channel": "Cortes do Flow Games",
-      "youtubeId": "luOKuxk0vEc",
-      "date": "2026-12-05T17:15:14Z"
-    },
-    {
-      "id": "yt-xtjtwBHYJnE",
-      "title": "NOSSA OPINIÃO sobre a PLATINA e COLETÁVEIS de GTA 6! #FGN",
-      "channel": "Cortes do Flow Games",
-      "youtubeId": "xtjtwBHYJnE",
-      "date": "2026-12-05T15:55:01Z"
     }
   ],
   "characters": [
