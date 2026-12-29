@@ -1,6 +1,6 @@
 {
-  "version": 202612290141,
-  "updatedAt": "2026-12-29T01:41:17Z",
+  "version": 202612290859,
+  "updatedAt": "2026-12-29T08:59:36Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -8,12 +8,48 @@
   ],
   "news": [
     {
+      "id": "n-9653ce6c5b8e",
+      "title": "GTA 6 | Playlists notáveis: localização das músicas secretas do game",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdWFraGF0ZVptUDNrcEV6Yl9rRFlGN0JUUFlnbnVCZWpuY2x1dzAyNUxIeFNwalZ2a1ZjRTBSOFF6bktoUDFvS0NfRnhTMkhaTmJ3c1ZzWGdfU1pUay1HanpickNhR0pBRG5vVzZmejNqekd2dHlNSmNjcFRMbGZKSUd3bjhXM0pWdjFTakEzc3Jja3pvakw2R0UxQU01RUV0Z1A3U05uSU9yY2J1UmNlTE52aEFkODJBUlhpV1NvRXnSAc8BQVVfeXFMUElnd3RWdl9yVTF0dE42azM5NkZ3MGlUR2dZUGY2bmFDbk1yam1iUWZtaFVrTG1aRDhNWGNyNlk2NU1HNGJfWkwxZVpOTFVDNWxLbUNwNFE4TGpWd2xyOHp6MHBlZjRZQzNoR3M1c3FyQmoyRExVT2RtV1hOSTJHcXFJUVkzNF81cVE2cm9ZOUtadzRDT193MFFpaHpQYkZpT3o4d1NzS0xzZjMzYzhHVFY2Q0xabmJwMWZJNnpvNDRsdExfV3dCam9YY2otOWo4?oc=5",
+      "date": "2026-12-29T03:10:00Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-983a10f005ea",
+      "title": "GTA 6 | Tesouros do Kenton: localização das descobertas subaquáticas",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVp6Ul9fVmdqRFY5eXhiRlZELTJuSG5WNzhkbnVla05RVTFxb1BHaVBNVFhWdHlaQ1RUUWxveHhKUzFCcmI2OW5tU1FWYjM5WHJDUjktY0kwUUF5cFFQWF84TlJXMmJ4U2toaW5GUlRmbENLZlZKZFc3SW40MV9EZEZsU0xlOHMzdmpOZ0g1TXFEOGo4NndFckVsOE52WEF0QWtkakF5V0ZOUG1ZMXY3WVo0NlNWOVlTNmNWampxYVTSAc8BQVVfeXFMTXVKRnFvZDhiVDJ5Nkp6aUFvdXJkUXp3NHZhTGlub1owOU9HQzFpN0ZHVjYxbVRzMmdTVTZsdWRGWWItZDFSaXhWa3AyU2JPbk5pWkhpVUxjT0lZd0tHdENCZ3pXYVhYQ1lkMlBOdmEyYXV6ZkNiMGEwaGg2NWZXT1U1Y2p3Y0ZiN1BJeTRnNENPcFZJZkpibXp5ejdxdFRBNmxGMnhhSGxBX0MyVnBTbnZrODgwdVlEajV6Wm1BcFhxckRuc1NmSGtkWjhfMEVv?oc=5",
+      "date": "2026-12-29T03:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-4d2877e72fa2",
+      "title": "GTA VI: ator processa Rockstar por suposto uso indevido de imagem",
+      "summary": "",
+      "source": "MeuPlayStation",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HY1ZkcW1XM3FZUXdYY3lvOFdieWc2UUFsX3NKbFh6cmEzbzZzV3B1cXp4VDhMS29KYWNVSmtyZkwwUjg0enFWbHNvRTVBUWxrX3NzX2QzX3RuZUozT0ZB?oc=5",
+      "date": "2026-12-29T02:51:16Z",
+      "tag": "Rumor"
+    },
+    {
       "id": "n-230e28b68518",
       "title": "Ator de GTA 6 revela que considera jogar videogame uma “perda de tempo”",
       "summary": "",
       "source": "Alô Alô Bahia",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUZNN04yWWdpR1JFeVhWLXZzd05lYmJ0aUU2ZC16VDhKOGtDYmxZLXV6a2pfRnRHeVF2cDFkLU05b0c4cnlwMjJzTFl5d2xmQ2ZEbVRaZFktX3ZuQVpDVzBLZWltNElPUVBpZmE4WmNOS0w1cEZLakN3cDVxZnZyRy1KZlhxeG9VM0FUdTM1cTByT1NpRnQtdlVxTTVtTUNVaEZWX0hFZk1NcDI5NElIZVk4MnM?oc=5",
       "date": "2026-12-28T23:28:38Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-9fde8e0d4098",
+      "title": "GTA VI terá sido recompilado em C para uma versão nativa para PC, mas há um porém relacionado aos gráficos",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWHREREZEb2lBc25zU3NwWVRINk1KXzYyVHVlRE0yaDZBaHNxUTZUNFgwZi14X3g1VXZ1SU9XcE9wQldjeVUxS0VBZjYySHhzMmNtcFgyOGpnZ3hjQlIyZ3hQVnVBVTRWRGJkRnFaTWVuRjlRN2poU21oM0dCTi03MThHT2JrbnlXZlEzRnNHa2pfOHVtM3N5QnZ5UXBLV1JBRUV2NnF4ci1fSm9VT211OVYzc25SZVd4SmtOUEFWWEJ4M3NaRDdnTUdiSzFiMnFldU5jdExUX1YwcFlJODFlRGR4bDZuZw?oc=5",
+      "date": "2026-12-28T23:16:00Z",
       "tag": "Notícia"
     },
     {
@@ -68,6 +104,15 @@
       "source": "Pichau Arena",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ndUd1bDFqQ3ZqZDFRRTNpczhrNkFuUkdvNFI1S09MRWtNd2tpZmstRTRNbENncDhuQnAwWTV6bXhOMU1WazFzTDZiQTgtOUpyWVJSb1d2OUFHU256c2lfY0x1QV9GZWVtMWlKaGJ3?oc=5",
       "date": "2026-12-28T17:00:46Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-745d1171687b",
+      "title": "Mods de GTA 6 para PC, como Kerosene e Homestead, agora rodam em um PS5 desbloqueado com o VIModLoader",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZE9lSTlxbENyRmpkVDUwNkdwOUs4M1k2T1BMVFpZWlJkR2Y3WVkxOEM0ZFNxTXN4Njc4eVpxNDlLZmxJLW1wVFFTOUZNcXR4UkV6d3E4S3N2cXJ4Y3VjRU1CQ296MUdSN3h5ZmxmaDJHaGFueE5JZ1ZHZUJqNWdGbXJKZnhsOTNoM3hsR0phWTB4R3I2REtoeFNyQU1FYXNYZGdrNU42cnJOVVNrVDFEc0l3THRqZU1ROE1IQW9ZdzI3X1p1U0xSZndYZE1vS0MySGdaRjZYby1ZM00tbFNz?oc=5",
+      "date": "2026-12-28T16:24:00Z",
       "tag": "Notícia"
     },
     {
@@ -302,6 +347,15 @@
       "source": "Rap Mídia",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVa0dfbFlKNXpXRlQ2MEFZS2stZTRmUUdRVWp1QnFhckxNd24zRG9fSDhUQktVX005YktMaGp0ODdFUDIzaWZUX05BRndOV2hTWG4zSm5NQ1ROYmI5bTJ0SER6NA?oc=5",
       "date": "2026-12-26T14:54:22Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-443283dc8524",
+      "title": "GTA 6 | Como montar o Batmóvel com o Tsunami Zorrusso",
+      "summary": "",
+      "source": "Cromossomo Nerd",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd1BGellQXzJFYnhBaUEyUy1ocmd0d1EwT1Z0c0tZY3MzZXJncXlFLXl1M045SUhOWE1GLW5rdE1HWlpnMXJuUk55U0pHQXVfOXB6c1kzVWxpTWlXMTVDTjc3YWFzeS1lbXhuYWVabUpOQkpuRE9mbERyYXk3ZkdVN1dFTVVIWGs?oc=5",
+      "date": "2026-12-26T14:21:03Z",
       "tag": "Notícia"
     },
     {
@@ -671,60 +725,6 @@
       "source": "IGN Brasil",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY05ZTWlSVDdWXzdRNnJUcjFpODIzWjFjeVZkUENUSlRWTmp5Q1RJRHNxT25mNm81Nzl5WEJRb2tjbjdVblJzSHNOMG1rTUNFV1htRXo4cW5wQXBaUFBIRVRNU3dBb2hfN3lxbnlZemhfLURCNUVyckJrdy1GOUlVMVNaS0ZZMWVYQU1pRGtWWmEybm1oalB2cmQxbVFUUmxFRFM2Z3I4ZDFveEs2T0VMRFRkUzdIQUlkeE5PWEk5bm90YTBwQUc3clk5enhUTFBiQlR1NTQzUFVHWHpicTZ3?oc=5",
       "date": "2026-12-24T14:04:09Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f70f2b030cd1",
-      "title": "GTA 6 | Atriz de Lucia estrela clipe de Travis Scott",
-      "summary": "",
-      "source": "Cromossomo Nerd",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbm96cTE4RERIbXJJZlRWbTVkZ0p1N2dTaFdSVmhmQlFnM1NHUVF5SkxSZkxUNXE2bUNBZjRhSlEyRDdhaVZCbmFvYk5ZX2J2YmlXOER0eGRxLWJWMmM4bFR0UkN6bGlRXzdaMlBuaFFPVmNFOEphME82WEdfVS1Cd29oZUNtQQ?oc=5",
-      "date": "2026-12-24T13:49:08Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-dc87b6f6fa21",
-      "title": "Fãs de GTA 6 ameaçam ator de morte por defenderem Lucia",
-      "summary": "",
-      "source": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXVONU4zakdDdGluNzlQSjFFY1VLbFN5bk0tWjFGR19CUnpLdm5NUjBxWDJxMWM3OWRHQVZmN3VFVnNNQ2g5YnFYQjhjZTd4ME5fcVNBTWZoMGhDb19uZ1ZCS21ieHozeTZHQm1OWXFhb2pZeTE2LTl5S05wV0huV2ZaMnRHVEtIWFM4ZlVqU0IyYkhiUm5BZFFoenNaOFZRWUlLX183aUdzRXM?oc=5",
-      "date": "2026-12-24T11:54:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-16419fc6bd47",
-      "title": "GTA VI: onde fica a casa de Natal e como chegar",
-      "summary": "",
-      "source": "GeekPop News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkRQSE5ZYm1Yc1dOMmxTSFlSSXhuTEFmYzNvbUQ1Um5kNEdSY1FSd2lwYy05NC1FaS1HcDlXblpJcS1DZmxFWkxlUmhkY04xUnZyaHl1X21DVWcyTDctQ1NpbUM3QUtvRWVJZE5DTjM2UmU4RkJNYW1FcnlwejZhQ20xNklFRmZDNHZvTlJ5aEFDLWtVOFE?oc=5",
-      "date": "2026-12-24T11:35:01Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-abb7ed01a63b",
-      "title": "Lucia de GTA 6 no novo vídeo de Travis Scott",
-      "summary": "",
-      "source": "Eurogamer.pt",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ERWlZMDNCRVNFXy14NkpwWXQycVZOYzZzcXpKOWpMaWFVZUcwbS1Pb1JhcHIwWXR0LWM2eW14YTB0OVljM09OY0hndmQ5T29tMlN3Y0x5eVpOaUVrZXp5T21ieW1SSjUtbGRBWXZFQzVOek5tak1RVg?oc=5",
-      "date": "2026-12-24T10:41:30Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-024d742e8adb",
-      "title": "GTA 6: fãs desafiam a Rockstar e criam modo online para 512 jogadores no PC",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWYwMWpobHpXTGNUaGtuVTRjS3UycVl2ZDBUZ2pHeGM4ZEtZNEtkSUtDTVRlcGhobUZUVVNxQjdfSm90MWR1RWZfYTJMZVZVQTZTblBnSHdqdm1tLXBXRUxLTHJabE02YThPbHgwLUtSVjJ5dHhya3NrcjNrTTlpclZrZDRTMHJVeFVkQXpMdDNHczR0blVSaDln?oc=5",
-      "date": "2026-12-24T10:26:47Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-cbad545f7831",
-      "title": "Um YouTuber colocou GTA 6 em um teste de gravidez, e dá mesmo para jogar",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcFk4Vm5zWXNLRFFwYnJvYkkwNEtMU0E0NUhMOUlmaENERUVVeDdnZHMyT0p6Zk5aSkdxOUFVbTBkZ0pkWlR5SU10bTV4UWlmNE1IUUJ3Um9vcEN2WXlxYS0wa2VlRkY5cnlBdHYtUElYTjhYYnVhTFRzYUlDUmZsZUZqVjk3Tk9MSVZDbjlQTkpvY195Z1lzNHJBQlMxTWVUNUEyYXJyd25pbjljNHZRRkRwTmtGNnlM?oc=5",
-      "date": "2026-12-24T08:33:00Z",
       "tag": "Notícia"
     }
   ],
