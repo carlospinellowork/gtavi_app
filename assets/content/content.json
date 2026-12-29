@@ -1,12 +1,120 @@
 {
-  "version": 202612291701,
-  "updatedAt": "2026-12-29T17:01:26Z",
+  "version": 202612292246,
+  "updatedAt": "2026-12-29T22:46:29Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-1807c037b2da",
+      "title": "iPhone dobrável, GTA 6 e os 7 fatos que mudaram a tecnologia neste ano | Retrospectiva TC",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOEVwdG1OWnNyeTZldE9QYV91aFpUTk5UOFVEM0lwOXBobHZmNENCak1YY0tkVFE2eTdJQ0NGTFRobkE4X3h5MFUwRTF5SFNxbnhKV2ZhTEM3VkJUdTJNc0RnRFBZT280ck1kVDNRSzZQS3BLNzRHek52RFNDN0VVb0M0cHAwVE0zUDQxQ0pQMjZxWXk4SWl5aGZ1QzF3bGFLVnc?oc=5",
+      "date": "2026-12-29T21:58:07Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-39f5887a5e66",
+      "title": "GTA 6 liderou número de jogadores ativos no PS5 durante o Natal –...",
+      "summary": "",
+      "source": "Combo Infinito",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUNMY0FJNG9pWVBabGlRWExLUEdzYmlMVXIxb3J6aDEzc2hZR2NtLVg1cTFQUzVtMzl3Z1hzYjNqOTRQNkxRQlFNd3BocVBPUDBUMXVBd0xYUkZzWGE5dGY4eW1MRVQ2X190MGVGUGRsdVBRUUZPd2xvLVVKaUJjRWZNenRlSkJ6Yi1wTlc2WQ?oc=5",
+      "date": "2026-12-29T20:37:51Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-a5168e802239",
+      "title": "GTA VI teve média de 17,4 milhões de jogadores ativos no PS5 no Natal",
+      "summary": "",
+      "source": "MeuPlayStation",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZHV0UXZfNGVtSEpEOE10SkJ1dG9maFRWSlluSW1wVElpMkdkZVdMbk4tU0JRb2FXVUZ6VU11Z19qdXZaVGlZdXdSMENYeUNGY3FXSnlZU0RJMEROY2dVRmNCV18xVUdZZ1l6S05iZm1OMnNhdThIRUNmbERPTVEzVWhOYnBwOTlQWVZFdA?oc=5",
+      "date": "2026-12-29T20:01:31Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-3f344064aba5",
+      "title": "GTA 6 no PC: Digital Foundry comenta versões não oficiais, mas rejeita testá-las",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96VEJrZmtUWHFaMF9tQWRZWkFrWVI4YV9fVjhSOGJxSFFUZWRRck52cVkweHREYTNydG1yaDg1ODF2NWZ1NkdwQ0M5Qk1sbzNFM2h6RllkT1hzTzdTSi0xeHFwZVBpOUN6bFVjR0JYQm83MEdlNUNOcV930gGCAUFVX3lxTFAwYWtLSTNzTUh2bVRsc2ZjUzNfeWU3QXhkSkpWTXpiZVp4UnduMVpwR21QQ29TWGRNMzllRjN6T093ZTQ2OUR2VHhtWlluWjVnLXV2dTAzYU1teGpIVFhtdmJ0aEE5U3prN2lhZEN5S0FkcVF4aDFUZENNZHJ0amZEZ0E?oc=5",
+      "date": "2026-12-29T19:37:04Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-7e32ebcdf5ce",
+      "title": "Ator processa a Rockstar por suposto uso da imagem dele em GTA 6",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXcxY0JpcGZ5YVRTYUxIMjJRRm9pZUR1WWFfbTcwbHJEMENrVWRia19hT3VPWUp6c3pkejFXQUIyVnoxanRZV3hXcjBiSDRfTTF3TUtCZm5JSzBrcDl4NzRKLUdQNllrckQxOWk0cTFrMjVRRlVOeDdEZ0g5Wi16WU8yTXMzZ1BFS240eTBnci11eTZmdUFmRXg0T1Ytc243Zm9OYzE3ZmJqR3NILVRmRl9EY0loOHc?oc=5",
+      "date": "2026-12-29T19:29:00Z",
+      "tag": "Rumor"
+    },
+    {
+      "id": "n-a857370dce23",
+      "title": "Ator processa a Rockstar e diz ser o rosto de Boobie Ike em GTA 6",
+      "summary": "",
+      "source": "Rap Mídia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tVUVkY1JuRmwxemxzczZYTVdET3NZREhNdlhJaVpicTBsLWxVQ2s4aDFXeW9xWE9jdF9tMElnQUdOby1pTFotbGgxTHRJMkZBT2FKb0VLUXducGwzQ09HOFNqM2ROLVpTQ3pGeTRla3ZrZw?oc=5",
+      "date": "2026-12-29T19:27:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-21649fdec5ce",
+      "title": "De Vice City para sua sala: controle DualSense de GTA 6 para PS5 em oferta na Amazon",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQkdVbnpkS1EyM0VyY0ZCUjQ2Mm5WTmlSXy0xcWxsLW5KRlhGa0xuR05wazRZVnFvYWptaHJscHdZSE9qcnc3WEl6QndjVHE3QlZHU0FDaFcyMERnUHdZSHpiVnRtT0lERHN6aWNQQ3Nxdmw4Sm1QTW9ZY09yTHNMQkE3UzI?oc=5",
+      "date": "2026-12-29T19:15:21Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-99b18174aac1",
+      "title": "GTA 6 deixa Fortnite e outros jogos para trás mesmo sem modo online, aponta levantamento",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN19YQ1VnN1J6WGU3QlJST3JSZ05oMkpXQVZlOC1mc0pJRzBJdUpCal9xTTIzNkxrZGc2UVZfQWdEZjBIRk9YMjV5b0oxSk9kdHNBX0FOZGJwSjNKazZTVDlQUl9JNkIzdWhVclZJemZUUktyUjRsU0JMX1FpakxHTmVaUFJ0eUFNVmNMV2Rzc0RVanpHQVphOWRLMTBCX2lLUzdjUldqdk9laWQt?oc=5",
+      "date": "2026-12-29T18:49:52Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-b5a5714a9d42",
+      "title": "Atração do C6 Fest, duo francês Justice rejuvenesce 'rock esquecido' no GTA 6",
+      "summary": "",
+      "source": "UOL",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2V0hmN2llemNXRmFacWlKVjN5ZU5ncGoxZ1NHQmR2SzN2b2dDOFJpWnJYaDF2a005dHcwN2ZuMVJsMGI2SUN2eHo4Zkp0d2J0Y1IyeEtyNGs4WUVQeU9zdHF2TWowOVU?oc=5",
+      "date": "2026-12-29T18:13:42Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-d89a41807afc",
+      "title": "Desenvolvedor espera que GTA VI ensine jovens a respeitar as mulheres: “Aprendam com o Jason”",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdlROdXpUdm5SQWNBTXBUY0phRG9RcVFiVThMb2N1cUNxeFNlV2FfWjdGR014RktPa2dQOG83ZHp4RjBPZWViczQxOUpzeUFJbnFIc05WSmNyc3FRSTFEelh2ajJaYjJxbGllYzl1V3dRNG96cUR4OGtYQkJ0SEFCYlhtVWdCcGxBVjdJTks2SVhibjNfV0hjM0o0R1dhdkxYdXowY3l4aGR0bmFtSURQQW4ya9IBuAFBVV95cUxNajlYVUpXSUk5VXc0Uml6V0ZwUzNiaEFKejFXYW1HTWRTc1JCeEpVdlg2UE51MEI1b2VlU25tV1JWbzhWcXVtaWNiRFhmc0pYTjA0b3o3LTczMmpNU0lzMkZhS1hFMEg3WFJwZllHRXdvOG1LXzhXX3JRdE1IeHpQcDVxbDhLbVZxbTVON1NJZzdodUQ2dUYzUlhENXZGN1NjZnRDaEp4Z0t3Q3htcG52YVB0MlowWWEt?oc=5",
+      "date": "2026-12-29T17:28:38Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-eb8fa4bdd91a",
+      "title": "GTA 6: Rockstar é processada por 'roubar rosto' do ator de Boobie Ike",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTDliZFVCNWx4RE85WGE1c3pUZnVmeDdfVFpaS0pjS3d1V1ExbDI4dmJSbDZSc1loaHlrb2FIUTRoQXNGeVdHZWZLOVlZMGdCWTB0SmREN0hZaE55YllYMFpYSEtobXlELW9DYmxIUDFueVhwZXowRmRXQVcyNU16d1lzRlUyc200SVJJMWlySnZObWoyNWRvcEVKQUdRVGg5NmFRZ3J6VGFBTmtjWnViZHZkZkdMLUxzVmlJ0gHKAUFVX3lxTE5RTk5CNlIwaUZyNFdLVVVVZnFvNTJNLUZOREl1QzBkYTBFa3dhdEtZbWc2MGx4bVIyUWVZTktGT1Iyd0kxUzVUMHlLY09XR2lER1hPck00Umd3MFU0NUJPcHpnQXR1LVpueUhaTzJoYmU0MFYwdFIxSWtHLXoyMWNCb1BPOWhfVnpnbEx3bDUtUmtfdXl1M2dkRFAwRzM0bHNNbWVSOG5rOU9NVHY5cjVLT2Z0TjZuNFZicG8tUXZ5UnBobkZ4S05HS1E?oc=5",
+      "date": "2026-12-29T17:25:49Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-61f1b0e468cb",
+      "title": "Quem é o ator do Jason Duval no GTA 6?",
+      "summary": "",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJWTV0RUlxS0JYYlVvV2lDeENXYUpnZGdhU0Z2d1czaVYwNUotTkdlRDY5UXU2bGxNOXJjS0pwc3AtaXNzLTZvQzRHMm1pRmZHbUtiT1VHcnFLMDhSWk9ONzVRTzZNV0pMdTl3bU5sRnZxUHc?oc=5",
+      "date": "2026-12-29T17:00:10Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-150baee0a534",
       "title": "GTA 6: ator acusa Rockstar de uso indevido de imagem e vai à Justiça",
@@ -49,7 +157,16 @@
       "summary": "",
       "source": "VEJA",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV09Nbk5lWkZkeVlKOGdLeV9PeWpIM1JwR3lFUU9QYVlsUVktNXpCN3lVOHRqRFhNY051RGJXUWs3NEllak5FNDlhOF9scXdESk9UUjhVX1RLZFR3bmpXQ1haenlWYjFTLU51bTU3TnJJbXhZanpFNUVnOHlkMnRrRnhOMm5JQjdsU1JvZHRGRzhRbFdZeFVUSkJOTExDQXBtcmRLN1l3?oc=5",
-      "date": "2026-12-29T14:26:38Z",
+      "date": "2026-12-29T14:26:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-87560c82a2f8",
+      "title": "“Perda de tempo”: Astro de GTA 6 revela que não pretende jogar o game",
+      "summary": "",
+      "source": "Diário do Centro do Mundo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREo1RmE5SHBFdUVYTl9lY1J2WmZJMW1La2VZSTJLd3NTLWJRZWZCMnBSUDNCWDdVcFlqZGpoeGhxX09vQ0JqcXNrYk1OWTNQbkNpdXJ2bXZleUJKaTBFSXdoeWpLYXZyZ01EZE8wQndfUWRma2cyRFBqRUhna2sta0lIWTRFRk9TbWc3NDFVS0hYQVlG?oc=5",
+      "date": "2026-12-29T14:11:43Z",
       "tag": "Notícia"
     },
     {
@@ -608,123 +725,6 @@
       "source": "Notebookcheck.info",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVy1jbGJ1TDY2N3NWRmRzRVNoN3ZaQ19Fa094eS1aVDljeTBaVE1yNGJRS0RSUnl5YTdVVmJfU0FzNGQyVmpCRzR6dE9vRlBzaGdEeXJjelBlNW1VZW1zTXdDeHBCb2Fnb3NKYU8xWDZBNDc1RjAtUXJ5M21YMnJqeDNzVlF6enk5TG5CdWgyeDU2X2RvQkh5Q01ZWTBJX2JfVmxwMGU4N09KR054NXdlcjlQMVAxNHR2T0RiUjl5alU5dk9DZm9RN0hMQ1pGNzZwME1XWTE0WjdLTEZIN1lGbmJMV1F4NnM?oc=5",
       "date": "2026-12-25T23:46:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9cba36f1d1bc",
-      "title": "Qual o tamanho do mapa de ‘GTA 6’? Compare com a sua cidade",
-      "summary": "",
-      "source": "Nexo Jornal",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOFlkNzN1WnhYNFpXdUh0bm1VeFFkSm1JaDhGRHRXRFF0eWtrOUpyOEVuVmN0QTNXbTJLaHpOc2lUdHlhb19CRm5TbjRQN1g5NnpaU1ZxREZ2MXlpQ1ZLUWtOVkQ3MFowSVJnQ3RZSXUtRHFFWG9UUDljQldYaGF6LXpXUUo2TEl1bGJ3WW9LNHFKYmdhVGU0dA?oc=5",
-      "date": "2026-12-25T21:30:32Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-ee835cb84259",
-      "title": "Travis Scott leva o universo de GTA 6 às ruas de Miami em novo clipe",
-      "summary": "",
-      "source": "Portal ABC do ABC",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JZk54WklwUlZDaFdOM0Z6UVZJcjBDSl9Md01qZWZaMGp0azJGQzBJWDl5LWd1MDcyT1d2dGVsUTktbUVMS1Frdy1xRHA5Y1hkbVd1ZnZ0VTNGVmJhLUN3ejNpODhPMERhcjVjWHdXaTRwQWc4aC1jS01hSlQ?oc=5",
-      "date": "2026-12-25T18:55:52Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f74d7eaee18c",
-      "title": "Clipe de Travis Scott traz atriz de Lucia de GTA 6 em fuga",
-      "summary": "",
-      "source": "Portal ABC do ABC",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaGpjVTBhS2JOX2Z3ZFViZmRFZGxzRkVqbzI5bk5iVXFxSVFaek1iVVJvRURfcmlVMWZqdWMtbElObGdoMHVCWUZLVXhJcm9hZ3NoUkstR2x4SVVKNENzV1pFTURZT2ExQ0lZMW0yYU9FLUpIYTEyYXEtSDRoUm1ucQ?oc=5",
-      "date": "2026-12-25T18:55:52Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-c04f823113ad",
-      "title": "Ucrânia: controverso batalhão Azov adota estética do game GTA VI em campanha de recrutamento",
-      "summary": "",
-      "source": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQenlQVDdTVFNrT3cwWktNa2pIdXllcGRZOFJIWEo1M05sZ0l6WVNnU2RxMlJaaTVvQlVPUlctWDE5WTFpUFk5dG5QYWFtdnhac1Yza2s3blVMUF94aDI0aFZRVWFDMm1fN1J3Tl9DOWNGbEFvcFNMVUtfR19CSGNpWUd2dHNkbTlxNGVZR0JIZG5ENk1KNUluejFiZjZRalV6dTFZWmQzMF9hRXo5d2o5UTF6WG50d0ZXRllNRE1kVzB1TFF4VWJQcnZpaUVyX0FTRUxuVWZUSG9mblc5ZFZESTA2clZFOVBSMjdR?oc=5",
-      "date": "2026-12-25T18:19:58Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-8e8bab1775d8",
-      "title": "Quase ninguém zerou GTA VI após mais de um mês de lançamento",
-      "summary": "",
-      "source": "DOL",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTgtZldPa0IzaDNGS1ZIdzlDd0tndENiV054cmFVWGRQRVhOaWZqTzNNQnJ3dW5aRFpjZlNXdlRkZ1U2bzRxT1lNd2trNEpBZm9SNjZhb2VXcG5vWGVqRXN0NUFfV082MnlWbW55THlwdnQ5TjA1b1BGRDBhWC11R3V6XzhicHpCUEJyUkFTMnZuLVRYSHhQbGtwX3FKTmxjX1Jka0laTXM5bFXSAbMBQVVfeXFMTUpNWUlWNV9hWjAyUnZZTVRhd055MS14dVBGNTU0YUpRaW1nd2oyaWlsZHREUE56cXJmbldNQkJxUDdrQnRTNW10S1czX0FlcjdoaTRudFR4VDQzWEJLOS1LSXJtYUpiZXlIeTFobTAwTGVBWTRDVHJua2RCT1A2SVQtamZ6TTAzQW1yc1l3LTdjQjBlYjlDVHpfOEVodzJNdmxoU1V4cDk3cXdLampNMzktSlU?oc=5",
-      "date": "2026-12-25T18:04:39Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-572670d021f1",
-      "title": "GTA 6 em live action! Atriz de Lucia interpreta personagem em clipe de Travis Scott",
-      "summary": "",
-      "source": "Nerd Maldito",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblY1bzFYMnFPblN3M2t5S1BKUjFjMkVEcjExMmRqTEdkZlg4U0R0RlVodndhWXNGV0NOOF8tWW9qWURmZHZwdl9PTnZzMm5HV1NBUGtzalYwQkpQMzRvS0FsMkxxVC1OME1SNDR1b3ZvQlNGeWxpa3FRT3U4LVNBVmlBVV9EZw?oc=5",
-      "date": "2026-12-25T14:05:00Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-031a570ec3cb",
-      "title": "Irã é o último país a banir jogo GTA VI",
-      "summary": "",
-      "source": "Crusoé",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OeEkwLWlwcjAtYVBuTjdWbjFLNFBocUxyYlYxbHdTdkpLRHFuVjRMTE9CcF9SVmtpMTN3ZFZDclFDc0FmbDRqazhTVjJLM3lOQ29IeXo0aUVuVkFSRXZOaFRiMGRCcERjbk1jWHFsbGlFalFxOVhxaA?oc=5",
-      "date": "2026-12-25T13:55:33Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-b839b9000f09",
-      "title": "GTA VI ganha nova versão de port não oficial para PC, apesar de ações da Take-Two",
-      "summary": "",
-      "source": "mmorpgbr",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTRDT19XNEJZNWVhcV9xSVZpdGpzdHZSMEhQTFFqU0ZPQzZrY1NfTldMcXFTVEhaMHRFd25jM2lfOEloV092QlhSUzl1QVNuY0ZXczFCU2c2MEJJeXlmemJydHhVMk5YaGh6ZlNfQW5HaHZOYzJNTUlrZ1lNaG9MZGhBRGIxS0wyc2NRdU5Pc2xkcnZ0QmktS2hnTzlTVlRQRkw5TVVib1o?oc=5",
-      "date": "2026-12-25T13:11:16Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-55b19426adaa",
-      "title": "Com 'GTA 6' e novo 'Zelda', games se dividiram entre o passado e o futuro em 2026",
-      "summary": "",
-      "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR0RPY3FUS2VObjBXczhSaGltNHIwUzYwbGRlaGR4YldRZE9kdlAyM0hxNmJCNENIcWhibjRMaEZ1Z3pHX3psNGtXMVZ1RGlCWkdjWEstR01hQXpnb1hnNmhmQm16N1dRbTIxZXNUX2xzTXdsdVl3VElyRGhkQVhwTjZtLW9uaVBGS3l6ZVBlR2hJdnF0Q3hnbl9BOEJGMDF4OUNEX1QtaFkxQ0xMZTdsZDJBcUQ4d0hRSFNXb0MwOVlMWVhZRVRFV1JB?oc=5",
-      "date": "2026-12-25T13:00:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f93dc81457c9",
-      "title": "Folha indica os melhores games de 2026, com 'GTA 6' e 'Resident Evil'; veja a lista",
-      "summary": "",
-      "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVy0tVmVJaTVIQTZnTENMempEVTVJSEVLXzdFei0xZWE5MDQ0azdVVzk0VmhPSUh4dUVuQjNtSWx2R1ZXbzNQOUlTT0RDSHhZakRnY1h5UkdMUzlhdW9mT3Jwa2k1ekdIWU5DeTVtRmd5WVVjY3lrTGJrNU5SZENyV2xGMjRNQWVuOW5Gb3NCSlVWVjVJb0pRdTBXUWoxM3hMTjJlSWpOMzdQUlNuak03aFJEMVA1UnI1Z0Q0dkw1V3dUdENEZ0libVczQQ?oc=5",
-      "date": "2026-12-25T13:00:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-ebe1d790535d",
-      "title": "GTA 6: datamine revela referências a centenas de veículos",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQnJaaE1MWndzQjNIYnVZckdOTEhUVEhJRU1nZTFqelVMNnVNTUozQ0puS2syellSajc4dUdUa1JBakVadmFzNWM5NlRqZUg4X1hFMlZTWjFpOEQzeFFKMm1SNFBSMmxm0gFwQVVfeXFMTi0xaXpuaWdGcTFjTWdVVDdJdHFicFBSZmVob2c4ZkRqc2lSSFAwVWxQeHRKZTVpT3hUWFAxTmR4UGRMaTJCMzJnSkhITHEwc0dCRXA3SXVoaUI1N3Fsem43dlhjdlpyNlhYSG85UUI3Mg?oc=5",
-      "date": "2026-12-25T12:56:57Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-e12928c2d98f",
-      "title": "GTA 6: novo clipe de Travis Scott traz Lucia em live-action, assaltos e Vice City",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1JlVEdCZHRUR1ZhcWtULUQ1R2tBMlpWdVp2TndkcF91YVh4aVdySkttSjNRb3IzR1hORU14VUdCOGhPZFRvMjVkUmN2ZTFqVHE4VmM5YktBT2JxV21XZURHMGhZd00tNnVheFBHQlRETTJNV2NnM1NJU3c4RlN1ZDloSDJiWUZfNFBvbUxUdFBWM01IdExHcmdHM3FLSWtRTFdr?oc=5",
-      "date": "2026-12-25T11:02:19Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-bd9136760684",
-      "title": "Fãs de GTA 6 estão obcecados por uma NPC no jogo por um motivo tão específico que até a atriz se assustou",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNX2RVMmNmWEZ6ZWdUc1kza0VBQm9pZW1ENV9OVHRRWlJYeXRtWWFsQXMyMm9hV2VjaHJaMmV1XzhzRnczTENjc0NjU3V1M2VfTFdlVE9ZMWRJdzhLdm1xZkNUc1U4dW9mQjIwV1NfTVpVREl0Uk5ubDcxNHJ3RWhMTW9xMWdyYUtOSDQxemJaTlQ0NWdabEZROFFzM2hDa254dUliYUw1eWVnem04c3lqZ25uN2VLYVFDNVNNSDhZX2JNZDVucnJGZzEwZ0cwSmxTZldVN3E2V3M4dVZhNndv?oc=5",
-      "date": "2026-12-25T10:04:26Z",
       "tag": "Notícia"
     }
   ],
