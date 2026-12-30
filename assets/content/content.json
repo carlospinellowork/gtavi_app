@@ -1,6 +1,6 @@
 {
-  "version": 202612292246,
-  "updatedAt": "2026-12-29T22:46:29Z",
+  "version": 202612300311,
+  "updatedAt": "2026-12-30T03:11:51Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -8,12 +8,48 @@
   ],
   "news": [
     {
+      "id": "n-647cda8ba28a",
+      "title": "GTA 6 | Onde encontrar 5 carros incríveis logo no início do jogo",
+      "summary": "",
+      "source": "Cromossomo Nerd",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHNCQ1hXWkNSdDgxNmluTVJOZUNuN0Ita0JEX3c1YmdycGZFU2YtNHp4SzA0OWdaMUI3U0ZXMTZFSDRVYlJaTGwwVTh2RWVvRDMyTWllOFVkM0txZ2MwSTNhbW5tMXE5Y0w5b3BtVW85YVpab0psZmJBLVlmSno4TjQwbkg5TEVXUkxNcERB?oc=5",
+      "date": "2026-12-30T00:01:12Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-22977faa6f7e",
+      "title": "Mulher cria site inspirado em GTA 6 que permite enviar missões ao namorado",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc29KRzQyT0xzbXhtblB3XzJRMGgzUFlqSC1jLUI0cU9YUElSWVJISUg4TFJDa1h6MW9yZ0VuV2RIM3hZTzEtQnlTY3BDb25HYVJmMkU5SFNPVUJpMWo1UHV1bmdnU0UwTGJ0YlZDMnVwcXlFZ0cwMFpFUXVwZEQ2QTNqQ2o5dzV3eE43TUw3dUQ0YWk1b1g2Z2V3WV80TEpBVU1SLXQ2eGt1SnBISXM0TXdfOA?oc=5",
+      "date": "2026-12-29T22:42:00Z",
+      "tag": "Gameplay"
+    },
+    {
       "id": "n-1807c037b2da",
       "title": "iPhone dobrável, GTA 6 e os 7 fatos que mudaram a tecnologia neste ano | Retrospectiva TC",
       "summary": "",
       "source": "TudoCelular.com",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOEVwdG1OWnNyeTZldE9QYV91aFpUTk5UOFVEM0lwOXBobHZmNENCak1YY0tkVFE2eTdJQ0NGTFRobkE4X3h5MFUwRTF5SFNxbnhKV2ZhTEM3VkJUdTJNc0RnRFBZT280ck1kVDNRSzZQS3BLNzRHek52RFNDN0VVb0M0cHAwVE0zUDQxQ0pQMjZxWXk4SWl5aGZ1QzF3bGFLVnc?oc=5",
       "date": "2026-12-29T21:58:07Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-9a69e4d66837",
+      "title": "Ator processa a Rockstar alegando uso indevido de imagem em GTA VI",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RMThMQ2dCYWx0WVlUa3VuUkItZU5oYjctcjVBQkxHQWt5NVRTVDg0Njl6NV9Vd3lsNVVrS2RQTkF6MHV0Q0Y3NzNqRE9OMmtTLW9NVUlWck15QUdIYWFxU2lZSVZfQU1HbENZ0gFwQVVfeXFMTU4wbklRV3ZyMEJXblNTMURjRXFyMUZ5U28yNWdfZG1xR01fRkRFS0Jxa1UwREY2R21uTGZvSkNjRVlDbWRMampDeHhHTk5PMmRpWVJoZnVscXZ4SEpJd0V4ZTFkZmd2VUtjTFp4SUJ6Nw?oc=5",
+      "date": "2026-12-29T21:48:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-ce5063f745e2",
+      "title": "GTA 6: ator de Boobie Ike rebate acusações contra a Rockstar –...",
+      "summary": "",
+      "source": "Combo Infinito",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcTlLWXJnZ1RobWQyM0JmNlVvcVVId01xQ1VBWllMaG9GbTE5NE5yUGpvMmtmOUpHalpXRzgteHJ3TWJLRy0tX1lXd0E1Rmc4aHFBeTRsZVJYV1p1czdEUllycnU4ODQ3Yy15Z1kzaDE0eWNzbnlCTi13MWttZW9Ha3BKcVFLdXh4QVFrRGZGZVBjWVct?oc=5",
+      "date": "2026-12-29T20:47:52Z",
       "tag": "Notícia"
     },
     {
@@ -89,6 +125,24 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-e36adae46c59",
+      "title": "GTA 6: diretor de Demonschool espera que Jason ensine jovens a respeitar as mulheres",
+      "summary": "",
+      "source": "Gamers & Games",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNW52TF9JZVkxLVZZaV9CR2NVMXBKR1gwbWExYlhLSXJOSV9JS2xTNXFsNXVjMDNLaDVSZEtmcVBSNHZIZ19ZMHk1M3NmUHBZc2hwODZZYUVMTGMwTmVzU2QxdmgzTkFsMU1NS2gzSmp1T2JXdHQ5WUNXd05KV1kwQnY0OVplUHcwWjhNVEhCbGJLanFpM3c5VjA1ZmZCR0RHNklnMExfTDJzalZkZENQdFZuV0szNmg3NDhCVGs0LUZFWEJiWHfSAcsBQVVfeXFMT3JQZ0ZmOUN3MUJaMkFPQndKQmc4V2IydjhLSEhQM1JmdGZqZEduVE5YcVZKek1ybF9tZmdyTFhJV0stQkhBSjZlUHVaNWFyWkpHWmlkZkRGRG1za2tISGRQNnp5OTdXbG1rZUdXUTFiTDNUTWNDVUlvbTdqbi16RmpTb2NqTmo3VEtVa3kyRFFNOVRKNUs5N0sxcUJQcVYyNVYxRkZIclFWMkhpRm5GRHpGZzlKVEdUZXByazFXbmpraVE4QmpLSDJMTTA?oc=5",
+      "date": "2026-12-29T18:05:54Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-d53d17535cf0",
+      "title": "Vai ter o GTA 6 para o PS4?",
+      "summary": "",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FLWhhS3RmZW1uTlNzZjA4T3k5VVNUY2NJSGVsMlJpa0RPM0dBN0hGQkl2ZWJEWXluUFBYSlhaVjFMa0R4UDRMVTRBUnRiY0JHMVFrNWI3MlZLZllfSUVtNl9RWUxCdkJRNHA5N0YtdFBtdw?oc=5",
+      "date": "2026-12-29T18:00:43Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-d89a41807afc",
       "title": "Desenvolvedor espera que GTA VI ensine jovens a respeitar as mulheres: “Aprendam com o Jason”",
       "summary": "",
@@ -161,6 +215,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-f9aec7d22bdc",
+      "title": "GTA 6: Rockstar é processada por suposto uso indevido de imagem",
+      "summary": "",
+      "source": "Proddigital POP",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdk84ZmpQTXNUWS1aTFdISUJ2UUhGUVZ0dkFBaC1lN2U0enpHazF6YkFTWGg0bGpSREVvd3VkX1VBWWdjdWM1UXlpdWhnc2o5SEhtaExuVmJpUmZ2MXFLTElfZ0dhd3JSZU9FMUh4M3NZUE1KNUVpQkxBSUVlejBkTWI5ZldtbkJmYXFfOEtkbndJTjFTM211ZTRDQXhXamw4ODNBc0lRLS1HSWgyYXJXMTV0RkM3Ty01MGhHZA?oc=5",
+      "date": "2026-12-29T14:16:12Z",
+      "tag": "Rumor"
+    },
+    {
       "id": "n-87560c82a2f8",
       "title": "“Perda de tempo”: Astro de GTA 6 revela que não pretende jogar o game",
       "summary": "",
@@ -213,6 +276,15 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY0VUblM5UEtwM2FYMWpvMHhXT3VsUGIzT3lwNkpSaWdiQk5BM05LZzlLUXVHc2xNc2RoY1M2NXZ5TnNpdmZtbXp5NGpKUElMMUpfTUVoZ1NyZmZSSXdDb3VKS2RUb1ExaWNnTUJzNHdLUFVScEJfTHlSUXcyOHpnOXZOd1NTcXdtMG9FOHBubTY4Y1hNQmEtSHNBc0VSSV9LeExsZzVSMFgzZjM1MHJTZkZBUW5tZjhVQ25ybUhOblkzSDZ2clZMUkRBUkI4RzZKVDMzeFNJNNIB5gFBVV95cUxNcVQtRXVmbUttM0REUmFIeXEtUEU0d1NkQ0Q4TllLemRLaEpBSDBJZ3hWUDMwUE5yRnlTVGlBdFFTZFRJUTNMTXRpQzRwS1FzSzdRVWFRWllPZEFIYkJPVGFMajhxZVB3bkhxMzRHTi04QTVXS1hDOXpKelRfTE12czk1UnpmanRxZDRCRmI5SE1lbjJJNXV3ZnRGS2lhd1V1YVAxR2N3SVAxT1RKTjViOUx0aURXbkNMMHZ0OFYybUVDaEoyODN0UGtCMEFLM2pwNlVwNGk0czFyYnpJaWU4MlRONXNnQQ?oc=5",
       "date": "2026-12-29T13:49:32Z",
       "tag": "Gameplay"
+    },
+    {
+      "id": "n-5fa2d6caffb3",
+      "title": "Ator processa Rockstar Games por usar a sua imagem em GTA 6",
+      "summary": "",
+      "source": "Eurogamer.pt",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjlHQm5fSWJZWTlCS3FTMXZvTUJfR0pOcXZNR3NZVHVlLU1La1ZPcm11NndaRC1GOUgxVzFIdEFfM1FteGQ4Sm9lN1A0aFo0OWFnaE94ZVM1a1dPSGotWURFQUxBVDVNakVJTkFTdG5LZk1abmkyN1NucmVNdFRSTGdhTVpRN2Q1bzRxWXA5bDZxU0dZenE0?oc=5",
+      "date": "2026-12-29T13:02:20Z",
+      "tag": "Notícia"
     },
     {
       "id": "n-e5240c1a3ec8",
@@ -654,78 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NWi1JSTMxekNSdTFvNGljaUw2Tzkyc2UzeUc2MG1iLTFmNTJEaDhheU05X2RjYzVFR0FoNWllN0NVVWE4bXR0c3dFODM1ei1pbXNYSG5yR2JidG50OE8tZ19URUk0M083TDdsODNGODhlUQ?oc=5",
       "date": "2026-12-26T14:00:22Z",
       "tag": "Gameplay"
-    },
-    {
-      "id": "n-3847ac8a7416",
-      "title": "Travis Scott e Manni L. Perez, a Lucia de GTA 6, lançam clipe de \"Burn This Shit Down\"",
-      "summary": "",
-      "source": "Pretessências",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZjZqMUtlUjlyRzZMR1pDNFBRRHUzY21sRjZHRWFSeXhVLTduQkUwYVM3Y1JyRUh4eDYxVlg3MmE5Ym5nWU9PUmQ3V1lvcWNYMTBVTFFqWFZvaUZyQ3RtdHdFTjZqZXhwRHZkdHBGVjY5Qk9fTDVWdjZDOVZVcXJqSEdKUnNfS2o5YS16aUZoUmZBUUM0WjR2bC1fRWNDRU9jRVBscjRSQkg?oc=5",
-      "date": "2026-12-26T11:48:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-0a678dc95bf7",
-      "title": "GTA 6: carro lembra Olivia Rodrigo",
-      "summary": "",
-      "source": "89 A Rádio Rock",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmcwbEM2R2pqZG83YTVxcTQ0QmNMNkQta05fN3haM24tdEZGRklEMnQxWUxFUWh4VTNxTVV3WGY0d3VzUTlVQWYyb2ZwSHNkRlhhSk9kb2F0QmR4ZkYta1dtZ014VWktaFZHRjdldnZnb2JhNmVmeUdqWEZDeUt4bHhJLVNYeVhSWG00eQ?oc=5",
-      "date": "2026-12-26T10:33:03Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-97bfee4d54c3",
-      "title": "GTA 6: carro escondido pode ser homenagem a Olivia Rodrigo",
-      "summary": "",
-      "source": "89 A Rádio Rock",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbmcwbEM2R2pqZG83YTVxcTQ0QmNMNkQta05fN3haM24tdEZGRklEMnQxWUxFUWh4VTNxTVV3WGY0d3VzUTlVQWYyb2ZwSHNkRlhhSk9kb2F0QmR4ZkYta1dtZ014VWktaFZHRjdldnZnb2JhNmVmeUdqWEZDeUt4bHhJLVNYeVhSWG00eQ?oc=5",
-      "date": "2026-12-26T10:33:03Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-b3bde48083c7",
-      "title": "Na cola de GTA 6, Fable escolheu o momento perfeito para voltar",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGd4Ny1RX3RLb1h4VFNxZE5BbUlidWJ3ZWVLT3VhUGJGR0pXbEpDZGRaMTNfX2MzZXljN3R0d04wMnR4aDRyOHpDZm1Ob3ZnVnhmbWxRLVM4bjJyTEtLSjdtVDY0bGhOM2tzODdyUlpDUTltTEhoTmVRUUhmS3ZERVVhZnVhdVhZQkVQMmhuZXhYdklvZlFXcllVOFJGN2Uz?oc=5",
-      "date": "2026-12-26T10:03:50Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-0299b661208e",
-      "title": "João Pichau convence Thiago Nigro a jogar GTA 6; veja",
-      "summary": "",
-      "source": "Pichau Arena",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QV2RHWWhoa195M3VNRzF3d281b2hIMG1zUVhrakQwZFhfMTZ4U0tOMVk5UmxOVTJvRzNuM2Jqb3J0TTNQcktsVmM5TWl4aUFRckNUVGNuRk5sRHlsOGs4endkZGRKTzR5LU9LMzlaSmRxQWxBd0Rn?oc=5",
-      "date": "2026-12-26T09:50:35Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-77dc5b3bae4e",
-      "title": "GTA 6: onde fica a Casa de Natal e como registrar três descobertas",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MdDFBZUp1RVhTWDhFLXNQM0V1ZlcwWDRuNC1qNUdFSzNfZ3lmZFZncVpHWVpMdVJiZk1aaG90dWRidUtVYUlQYTU0cGVzMmtiN0p0SmdVSUR6dWNNbC1VcS1RUF9HQlHSAW9BVV95cUxON0kxTTA2Y2NRWU9GYnFNUFA1ZE1RVjV3ZWJ0MldCemhxNVJ1cUFta3c5M3A5cVZsYlZjQ1FMbTY1NHllRVJ3UWk1M2o1SkZEUS1NUzBCQWlWNWZzR2V5UnVWSVg5S3dJeEk3Sjg1ajA?oc=5",
-      "date": "2026-12-26T02:03:13Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-6e946042939c",
-      "title": "GTA 6 em números: vendas, recordes e curiosidades",
-      "summary": "",
-      "source": "Proibido Ler",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yMnVrN3VUZTgwcUNDanpxM0s3UlY3NXRGaV9ISGtXdkhjc0xvTHRMMllKUk9KSjdVWG1iV182Y0k5TUJxMU0zMzFWcVVGcEg5UVBUQnFWNjA5RG9taVlCRg?oc=5",
-      "date": "2026-12-26T00:13:34Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-9fc3efcfe3c1",
-      "title": "Take-Two solicita o registro da marca SixM enquanto mod de GTA 6 Online para PC com o mesmo nome é lançado",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVy1jbGJ1TDY2N3NWRmRzRVNoN3ZaQ19Fa094eS1aVDljeTBaVE1yNGJRS0RSUnl5YTdVVmJfU0FzNGQyVmpCRzR6dE9vRlBzaGdEeXJjelBlNW1VZW1zTXdDeHBCb2Fnb3NKYU8xWDZBNDc1RjAtUXJ5M21YMnJqeDNzVlF6enk5TG5CdWgyeDU2X2RvQkh5Q01ZWTBJX2JfVmxwMGU4N09KR054NXdlcjlQMVAxNHR2T0RiUjl5alU5dk9DZm9RN0hMQ1pGNzZwME1XWTE0WjdLTEZIN1lGbmJMV1F4NnM?oc=5",
-      "date": "2026-12-25T23:46:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
@@ -933,6 +933,22 @@
       "date": "2026-12-09T03:56:20Z"
     },
     {
+      "id": "yt-I89Eyg1SQfg",
+      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "I89Eyg1SQfg",
+      "date": "2026-12-09T03:11:51Z",
+      "approx": true
+    },
+    {
+      "id": "yt-hMO6Gtk3d1Q",
+      "title": "GTA VI é mais SIMULADOR DE VIDA do que um SANDBOX? BRKsEDU comenta!",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "hMO6Gtk3d1Q",
+      "date": "2026-12-09T03:11:51Z",
+      "approx": true
+    },
+    {
       "id": "yt-fYYr-vdv1Ok",
       "title": "Por que GTA 6 precisa ficar de olho em Resident Evil Requiem no TGA 2026 - Especial TGA 2026",
       "channel": "IGN Brasil",
@@ -979,22 +995,6 @@
       "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
       "channel": "IGN Brasil",
       "youtubeId": "L96yUYLC_BA",
-      "date": "2026-12-07T07:14:29Z",
-      "approx": true
-    },
-    {
-      "id": "yt-I89Eyg1SQfg",
-      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "I89Eyg1SQfg",
-      "date": "2026-12-07T07:14:29Z",
-      "approx": true
-    },
-    {
-      "id": "yt-Cm4x2shGWAk",
-      "title": "Cellbit entrando em um ESQUEMA DE PIRÂMIDE em GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "Cm4x2shGWAk",
       "date": "2026-12-07T07:14:29Z",
       "approx": true
     },
