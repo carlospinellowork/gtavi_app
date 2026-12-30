@@ -1,6 +1,6 @@
 {
-  "version": 202612300311,
-  "updatedAt": "2026-12-30T03:11:51Z",
+  "version": 202612301101,
+  "updatedAt": "2026-12-30T11:01:53Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -941,14 +941,6 @@
       "approx": true
     },
     {
-      "id": "yt-hMO6Gtk3d1Q",
-      "title": "GTA VI é mais SIMULADOR DE VIDA do que um SANDBOX? BRKsEDU comenta!",
-      "channel": "Cortes do BRKsEDU",
-      "youtubeId": "hMO6Gtk3d1Q",
-      "date": "2026-12-09T03:11:51Z",
-      "approx": true
-    },
-    {
       "id": "yt-fYYr-vdv1Ok",
       "title": "Por que GTA 6 precisa ficar de olho em Resident Evil Requiem no TGA 2026 - Especial TGA 2026",
       "channel": "IGN Brasil",
@@ -1011,6 +1003,13 @@
       "channel": "Cortes do Flow Games",
       "youtubeId": "HIRdcSppKJ8",
       "date": "2026-12-05T17:50:16Z"
+    },
+    {
+      "id": "yt-hMO6Gtk3d1Q",
+      "title": "GTA VI é mais SIMULADOR DE VIDA do que um SANDBOX? BRKsEDU comenta!",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "hMO6Gtk3d1Q",
+      "date": "2026-12-05T17:47:13Z"
     }
   ],
   "characters": [
