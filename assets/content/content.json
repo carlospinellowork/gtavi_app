@@ -1,12 +1,48 @@
 {
-  "version": 202612310659,
-  "updatedAt": "2026-12-31T06:59:22Z",
+  "version": 202612311509,
+  "updatedAt": "2026-12-31T15:09:53Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-1262634df34e",
+      "title": "GTA 6 | Estimativa aponta 65,4 milhões de cópias vendidas",
+      "summary": "",
+      "source": "Cromossomo Nerd",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZDJfek9iYlBtcVFqM29GZ0lqTFc0d2taRE9Bd3ZWWHhMYldYdDZOVVBJTGJLcDE3UktkdDJrTGFkcjNQTndoYW1TV0x4QVlnUU5FTmtsLXNZRzNVaFRzdm1NZElST0VRaldTcjB3ejZTSWhJVHJzcjdBSGJiVmRSZzcyOHlqR050WEl4d3Z5em8wdlo2Rmc?oc=5",
+      "date": "2026-12-31T14:00:07Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-350b78c44412",
+      "title": "Quer jogar GTA 6 e outros games sem videogame durante o recesso? Veja como",
+      "summary": "",
+      "source": "Exame",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUFpBd3BIemxQWUwzRUpaUFhXUkgyQy11YlNvT00zbDNoNmpZMU0tT2pGWVBZeTRNYk1FczJhOEd4LWticWpBSUpnZ0xOYmNiN2FEaTQ3M29vYWRLbVVxWENvOEF6dGZBVG5hUGtRWkdrUXV1YzNLN1VpUjE1d3ExLWxjbFZKSEdJNUlEdHE1NktmelpmVkozeHBPR0kwM0RMQW13U010a1liTjZoemtQRkVR?oc=5",
+      "date": "2026-12-31T13:03:08Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-3a51232d6ec6",
+      "title": "GTA 6 no PC: port não oficial ganha modo do PS5 Pro e chega a 74 FPS em 4K",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzhNSDJFVUJ5cWNwcVNuazZWMUpNOGVPX0dHTmx2QVZZTzlGV3BEbnkzdFo4YjBMY1J2T0pHNm90dW1DcDdsaVViMDI0dDFwZmdaelRlSUdnSTR4X1pfNWppR0M5RW5nSnZoVDNqaFNFbXpCcTY1N2V5Y05CZ2dtNVdXaHlJbW1zdThsdEF5VUotZXc?oc=5",
+      "date": "2026-12-31T10:50:13Z",
+      "tag": "Lançamento"
+    },
+    {
+      "id": "n-2007ec56fcc5",
+      "title": "'GTA 6' deve pautar mercado de videogames e medir força de grandes lançamentos",
+      "summary": "",
+      "source": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbGJZd2hVTlVDcGR6cHhlNGhRUnlQeFI5SEt0NGk5T3Z1M2pTV2xLakIyT1ZpVWNyN1VWWjZFU0lINmdYMkljRzBTTXpYd0ZGeGdwbEN0czR6aU9leC1OeXp3R0g0SjF4TlhjVGlKVVdqSHVWcndTdEdjNGJPNklWV0tkWWJkU3NNMlAyUXpmdWFtdzFMSlk4QjNoZlhCbkYzRjkyaEo1MEV0eHNaYmc5Vkd2bnBvVHVib0dXYzRCWXdvZ2c5Q2JqQWRB?oc=5",
+      "date": "2026-12-31T07:00:00Z",
+      "tag": "Lançamento"
+    },
     {
       "id": "n-5d1447fc7e18",
       "title": "GTA 6 | Murais 1010: veja localização e como ganhar o carro exclusivo",
@@ -188,6 +224,15 @@
       "tag": "Notícia"
     },
     {
+      "id": "n-0ebacd1b7843",
+      "title": "GTA 6 | Relacionamento de Jason e Lucia pode ter ficado mais difícil",
+      "summary": "",
+      "source": "Cromossomo Nerd",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZmFjeXdtU1RGb0VqbW1lWE55UkxISlMtNlFoRkp6UXVERlN4Skh2UnRqOFNmMDAyczBWTXZKeFhSU3ZZOWhYZlBidnBtQ3dJa0tjUEpVNmEzQW51WFZiVGNUZ1NUMlpzd21fLTViR3MwNzdKN29wQ3V6dy1LLVhZbjJMZnAyZ3c5?oc=5",
+      "date": "2026-12-30T14:38:09Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-5efe45679708",
       "title": "GTA 6: Documentos de processo judicial revelam e-mails da Rockstar para ator que alega uso de sua imagem para o personagem Boobie Ike",
       "summary": "",
@@ -213,6 +258,15 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOXBHOUw4ZXAxejNUNWRlUDFsUEFkSGE4SkNtc1VFalZLbzlLS0MxaFBiY0pTa0lCc2l1WXVZUFRkNzFEVFktMGtDLUcydFRjZ09wQUQyLWRkX3JrUWR0WjBFcEZ1WXlIaWc2enJndVFudnc2eUQ1MFdnY09PeHZfQlJQWUg0VXF2aGdvY1lvbXVjQ0VsdUxsWHhTQjRwUTA?oc=5",
       "date": "2026-12-30T12:55:40Z",
       "tag": "Preço"
+    },
+    {
+      "id": "n-c33e3370041a",
+      "title": "GTA 6 na porta: insider confiável prevê onda de novidades em breve",
+      "summary": "",
+      "source": "Flow Games",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZFZOaWV4aW5FUFdjTTRFUzI5S2VEZGk5RjZVbDNKdEgweWEtSlVyd284X1pxcFJmYXpRdF9uSU91RHcxRzNuRWFJNXFlVW1yX240Um1YVFFuMjZXOTAteDh2dll1NDNDbTZ4UWlQbllRWlFRZ0VkcHV1QThVMXBwbVlFV29BQTQ?oc=5",
+      "date": "2026-12-30T12:14:00Z",
+      "tag": "Rumor"
     },
     {
       "id": "n-be2af799af11",
@@ -672,60 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWHREREZEb2lBc25zU3NwWVRINk1KXzYyVHVlRE0yaDZBaHNxUTZUNFgwZi14X3g1VXZ1SU9XcE9wQldjeVUxS0VBZjYySHhzMmNtcFgyOGpnZ3hjQlIyZ3hQVnVBVTRWRGJkRnFaTWVuRjlRN2poU21oM0dCTi03MThHT2JrbnlXZlEzRnNHa2pfOHVtM3N5QnZ5UXBLV1JBRUV2NnF4ci1fSm9VT211OVYzc25SZVd4SmtOUEFWWEJ4M3NaRDdnTUdiSzFiMnFldU5jdExUX1YwcFlJODFlRGR4bDZuZw?oc=5",
       "date": "2026-12-28T23:16:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-e6ad70a25dfe",
-      "title": "GTA 6 | Ator que trabalhou no jogo diz que videogames “são perda de tempo”",
-      "summary": "",
-      "source": "Omelete",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXF0ay0tQmM2YXRfZHhnejIyVVE3d3RXTFJMN2lPeUJDYTVhSU0tZnpQSlRsejUwS3JhenFBQUR2bEg2VkF6TThlNnJkYzlESzJhLWk4ZC1aWVlRX2RXNlNEdVNTc0I5M3JxUW1hUTdEYzJGNTZEVkttSU95YTI3YnQ2Z3JHaU9EZ1FUaWloX1kwSDBWakE?oc=5",
-      "date": "2026-12-28T21:49:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-779d3d4f4d83",
-      "title": "Glitch de dinheiro do GTA 6: o que ainda funciona em dezembro",
-      "summary": "",
-      "source": "Rap Mídia",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GdUNwN05hOFhBSmY0Sko0aG9IUFI3YUhZdXhMYWRjbERLWWtVdnJBT2hIc3ZkQzRFX0lISmVRelp3dE9kMS1FSDVlc3c2Qy00TE9aWEFxQXFsZmR4aFVPWTg1bDVMSHhlbllfRnhMNWJTQmFMZTlORTBB?oc=5",
-      "date": "2026-12-28T20:19:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-d74bb8ebed36",
-      "title": "GTA 6: médicos pedem hospitais menos violentos no jogo",
-      "summary": "",
-      "source": "Flow Games",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1MdllTSHNjcmxFRXY4RHdYU1B2ZXlLNWI5TWloZGJQVmdJMVlZUFp4U1ZLVXpDMFQ1QmFzNFVyOXBYN1FYclpJWWFodVNsMi0xUXFIMWJ0c3Y0TUxBbWFJNzNSYmQxR0dXRl9McG5VVTAtX3FxT0VXQkNCNS1Ydw?oc=5",
-      "date": "2026-12-28T19:26:50Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-dc9f4f670038",
-      "title": "Ator em GTA 6 considera jogos um desperdício de tempo",
-      "summary": "",
-      "source": "Eurogamer.pt",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWV4d0lHNDR5YUFKRjZmWUpNZmRybG9kWEVnaUdramQ5N3NYTkVIX0hPakJ4SlYyODhZMm92VXg4RU5NMlVKQk9Kb3R2OFBpX3JkcEh3eVp6eXB0MWNBbjZOZzZ3SmtoZ3dGa3FCbE9hTUt6OEVmdW5oem9nU2NvbzRPNS1GT2tZeGs4dkR3?oc=5",
-      "date": "2026-12-28T18:58:40Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-2328643d0493",
-      "title": "Onde encontrar 5 armas únicas no início de GTA 6",
-      "summary": "",
-      "source": "Cromossomo Nerd",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWNNQkRpNXlSNWEwYzJiREFhQzU3VWZsamxjckxhSkx4UGd6ZjM4S0d4LUZxTWtHUDN1QWhHVGRWUGMtTzVJRm9JRl9TNnVyZGtRQU5iclFFMlpfVUhaWWFfNVdSZXBrMURNQzlkSjRZMElMc0RMYzJuT19aYjdab2lCejBkWFJORUE?oc=5",
-      "date": "2026-12-28T18:01:02Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-647cda8ba28a",
-      "title": "GTA 6 | Onde encontrar 5 carros incríveis logo no início do jogo",
-      "summary": "",
-      "source": "Cromossomo Nerd",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHNCQ1hXWkNSdDgxNmluTVJOZUNuN0Ita0JEX3c1YmdycGZFU2YtNHp4SzA0OWdaMUI3U0ZXMTZFSDRVYlJaTGwwVTh2RWVvRDMyTWllOFVkM0txZ2MwSTNhbW5tMXE5Y0w5b3BtVW85YVpab0psZmJBLVlmSno4TjQwbkg5TEVXUkxNcERB?oc=5",
-      "date": "2026-12-28T17:01:02Z",
-      "tag": "Gameplay"
     }
   ],
   "videos": [
@@ -934,14 +934,6 @@
       "approx": true
     },
     {
-      "id": "yt-hMO6Gtk3d1Q",
-      "title": "GTA VI é mais SIMULADOR DE VIDA do que um SANDBOX? BRKsEDU comenta!",
-      "channel": "Cortes do BRKsEDU",
-      "youtubeId": "hMO6Gtk3d1Q",
-      "date": "2026-12-10T06:59:22Z",
-      "approx": true
-    },
-    {
       "id": "yt-hrW2nIQzEcI",
       "title": "Como achar um dos melhores carros de GTA 6! #ignbrasil #gta6",
       "channel": "IGN Brasil",
@@ -1010,6 +1002,13 @@
       "channel": "Cellbit Lives",
       "youtubeId": "f498knYVKiQ",
       "date": "2026-12-07T09:43:10Z"
+    },
+    {
+      "id": "yt-hMO6Gtk3d1Q",
+      "title": "GTA VI é mais SIMULADOR DE VIDA do que um SANDBOX? BRKsEDU comenta!",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "hMO6Gtk3d1Q",
+      "date": "2026-12-05T17:47:13Z"
     }
   ],
   "characters": [
