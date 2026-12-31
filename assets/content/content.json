@@ -1,12 +1,48 @@
 {
-  "version": 202612310015,
-  "updatedAt": "2026-12-31T00:15:06Z",
+  "version": 202612310659,
+  "updatedAt": "2026-12-31T06:59:22Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-5d1447fc7e18",
+      "title": "GTA 6 | Murais 1010: veja localização e como ganhar o carro exclusivo",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb2tXc1FCdFVvVGowcHkyMklac3RXNjJPQ1l6UTZvbldWNjNUblo2QWZHZlpHMUx6UE1idGtreDlETkU4eW9GdWRRZHRmTGc4Mktjc3RmaTc5OHR5Rlh6Zm1laHBhdnU1SU55MGZZUkxDVG92dExxTXJESlZiZTBWdGdQWTZ6Xy10VGdqOHNOREh1SnplcGdYWTdLZnpUN1ItYXdCcGw2cGVSRWlHdThGb0pHVXZvZVhKdkpQVEVRNEtId9IB0AFBVV95cUxPUmtlV2EwYkdNZWNybHRQMVJMUGlhOFk0NzN2N3NUcTNQTHFiWGpPVDFpbVpSTzNMWkRSWTJ3Um9GRDdHUElpTWpLand1QnZ0R2t1VnE0dGdSY0FQaWxEMnhkZWxYZlY4M3MxeDhDQzdsMnMyQ1R6cHNQdExSU3lycWk2eE5VVU1iQTE4MURWNDVKM2I2bXAwX01ua3hhblZVeU5CclBDaE0wOU5fa0J4TmVwWHgtY2g5TmJRc251clZhUS1YSDdpbW1vRF9rRHBY?oc=5",
+      "date": "2026-12-31T03:30:00Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-82a0264f0f52",
+      "title": "OLOCO! A ROCKSTAR MUDOU ISSO NO GTA VI DO XBOX SEM AVISAR NINGUÉM!",
+      "summary": "",
+      "source": "Xboxers",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNckMxazFJYVpTM3BYV1dQSDVrYThyQ3FGYi01eXZHVlFYVnhuSFViRzF0bVJ0b2xDa2QxQ3VOOXYwYVdGOW5IM3diSjFlSGstWldiZV9UVldwTTllY0xPWndDUE5lTC1NTW5hRi1EWmZoZFFHbnltQkVBZWhHanl1VlgxZlJuT3EtOUJndWZGeDhHUQ?oc=5",
+      "date": "2026-12-31T01:16:15Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-b1f0557d6454",
+      "title": "Jogadores investigam conteúdo cortado de GTA 6 para prever possíveis DLCs",
+      "summary": "",
+      "source": "Canaltech",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaUJBd3Fpdnl1MFVLblpSODEzUmpaOE5SUmhpekQtU204S1BTVDBOdGx2M3dfWDBzbzB5NVJldklQZ2JVc19IM0VkcnN6Q1pZSUNLLTQ1bUE5ZVRrRWZVeFJKRV9rRHpBWi1Ub3ZvMmdXRENSQzZ0eU9mZGw3YWNZdDJHVWFNT25rMGIwMjdnTmIxc09kR09XZWY3aWdQVjBwdGJQNWpmR3c?oc=5",
+      "date": "2026-12-31T00:30:05Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-7fc500b2e225",
+      "title": "GTA 6: fãs mapeiam áreas de Leonida e especulam sobre DLC de história",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tdmtWcHYyZE1FeG50VFhzOUtiX3FEZEJ6clBuRmQwN3I1WHlKaDE1LVc1WmJDRnBVU0N4SE1Ub2lXUGY5TEtsa1NCbVZCWGJ2bmxlcHRRU2Z5VTZuWHFleWxINnJ4cGMzTEs1STln0gF2QVVfeXFMTXB2NXRCd1hRcmdkN0o4ZTljamlRT3Zka1o5enoxNEtBaUh4X1Z0dW5SVHh0dWpJUHM3SVVTQVRpRzBZRWhQVXNtWkRiZFRQZngxcEdtLXJ4MFY4dkJpM1dCbjlLREIzMzNjcHZ3U1JNZjBNMDJ0dw?oc=5",
+      "date": "2026-12-30T22:22:04Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-739491e88e75",
       "title": "Como fugir de spoilers de GTA 6 nas redes sociais",
@@ -15,6 +51,15 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFIxY0lvU25hYmVSdm15VjQyZzFWYVJFZEk2S2E1cGJGUEd0ZFRxUkx4N21zZmRsR2FsS0EwNl9vdnhVYVlrMENXWUwzelhTb3NacFFqQW9Gb0FuWW1iZEc2a1ZJY3BOOU1MRUVybmE4ZXh5Zk11N0RWWENCQ2Q4WWVhY19Zal9NX2Z4QVJPdkFYOFlscmlWTHVpWVBqbUlhTFVZNmhaZlNiYUZWbFZLT2JfeFFiUkkycVktQm1sTVR1UE0?oc=5",
       "date": "2026-12-30T21:12:47Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-5d45f3ac8cbe",
+      "title": "GTA 6 tem opção oculta para reduzir bordas escuras da tela, diz dataminer",
+      "summary": "",
+      "source": "Gamers & Games",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORURhWF9rTHlVZ3NNenoxbUZqOGxCRkxCTWI1cDRjUHYxNzQ4YkxDZlFydlh6UFFvRWk2VmozTXVyTDZxbDR5VXRFb3VxbEJsUXFvZ3Y4M1RaLVNLUW5LcGFCZkNtS1RNZExNZDR6SjFOcmNPd053OWxGN0JXQUxWOHBhSC1JYm1YOVRFVzBLOHAxclFMTTRXM3Bwc19nT2NERG5YOE5iNDdnUjBzYXMwZ2FDdjA0VEXSAbwBQVVfeXFMTTVMRlVaR1BCMDEtLXJ1S21uZUlTTVZNSGJOXzRjYTZtLVZ0Z0lZUFNaTDVYcS1fWGJENUlhWDl1YTZad2NmckdfbVdyRFpSUktBdXpkd3BLemNvel9fQXhIUTNvMTRYTWxjYmtIWF9nVzN3Y1pvWG1aYkwxNjJlcER5LU8wQ29lUXhPeEx3ZjRmWjFsU0dDYTd1WlUtNDB1VnVaOXBobjNPNWZPUnYyYUo3cElqRDJyT3hqS2Q?oc=5",
+      "date": "2026-12-30T21:10:46Z",
+      "tag": "Lançamento"
     },
     {
       "id": "n-0fe48d25ab05",
@@ -681,51 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHNCQ1hXWkNSdDgxNmluTVJOZUNuN0Ita0JEX3c1YmdycGZFU2YtNHp4SzA0OWdaMUI3U0ZXMTZFSDRVYlJaTGwwVTh2RWVvRDMyTWllOFVkM0txZ2MwSTNhbW5tMXE5Y0w5b3BtVW85YVpab0psZmJBLVlmSno4TjQwbkg5TEVXUkxNcERB?oc=5",
       "date": "2026-12-28T17:01:02Z",
       "tag": "Gameplay"
-    },
-    {
-      "id": "n-0250a5fb6262",
-      "title": "Quem vai estar no GTA 6?",
-      "summary": "",
-      "source": "Pichau Arena",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ndUd1bDFqQ3ZqZDFRRTNpczhrNkFuUkdvNFI1S09MRWtNd2tpZmstRTRNbENncDhuQnAwWTV6bXhOMU1WazFzTDZiQTgtOUpyWVJSb1d2OUFHU256c2lfY0x1QV9GZWVtMWlKaGJ3?oc=5",
-      "date": "2026-12-28T17:00:46Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-745d1171687b",
-      "title": "Mods de GTA 6 para PC, como Kerosene e Homestead, agora rodam em um PS5 desbloqueado com o VIModLoader",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZE9lSTlxbENyRmpkVDUwNkdwOUs4M1k2T1BMVFpZWlJkR2Y3WVkxOEM0ZFNxTXN4Njc4eVpxNDlLZmxJLW1wVFFTOUZNcXR4UkV6d3E4S3N2cXJ4Y3VjRU1CQ296MUdSN3h5ZmxmaDJHaGFueE5JZ1ZHZUJqNWdGbXJKZnhsOTNoM3hsR0phWTB4R3I2REtoeFNyQU1FYXNYZGdrNU42cnJOVVNrVDFEc0l3THRqZU1ROE1IQW9ZdzI3X1p1U0xSZndYZE1vS0MySGdaRjZYby1ZM00tbFNz?oc=5",
-      "date": "2026-12-28T16:24:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-8875b1115c8e",
-      "title": "Ator de GTA VI diz que adultos não jogam videogame: “Perda de tempo”",
-      "summary": "",
-      "source": "O Vício",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakptMWI0UFdPUkNQZ0Q2WGlJazdBeUVyQXpTZHBYTXh3Y1VmUDJxc3JfLVJBWWhYZnFiSmNnM3RHSTVvZGNzMlF3aEVJeEVFSGZ2OGhCa282Ny1rRV93ZmtzMk5YM0x2djhmaEx1WGtDTTZZcDB0TndzamVDX0pRMlNicnNVSzcxSWd4RVE0ZW1Vd9IBlwFBVV95cUxObGZXZFQ3bFo2ZTJTRkJrTlQ3X2R4Q2ZoMUpVbmhnY3pHbUNldjdlaEt0T1Z6QlVUQnZsVjVhUU51eGg5VlM2dzZQc2xLUnRUS0FJcFBKcjV1c0Z4MkppVDh4RW1xQWtPcFVyd3ZWMWxGcFhsNDlXLXo0eXBHSFBQclVHMTlJWFlVRlpxaGlwM0lJYVd6MmFn?oc=5",
-      "date": "2026-12-28T16:16:04Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9f301788218e",
-      "title": "Astro de ‘GTA 6’ diz que jogar videogame é ‘perda de tempo’ para adultos",
-      "summary": "",
-      "source": "Rolling Stone Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM3dUNE1TRGxGSXhWSkVrQ1ZNVDhKQVNEcEdRWV8zbkR1bnVNZk4yUjFlcDRfYXppaVVPZVRZWmJuX2dVaEgzMEM3NW1pWlJmaGlYTDBHZEU4WmRIeGs0LWhJUVlNQzhGZFJITFBqRk1vVmR6dW54X1VWV0l4UVJkSjB3OUdrZDRoaHAzVXBseFY0dkxkUTBhMDl2Rnk5aEJnOUZHbGVTU05SbUE?oc=5",
-      "date": "2026-12-28T15:55:15Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-7b9e1e3682c3",
-      "title": "Novo glitch em GTA 6 permite ganhar 10 milhões de dólares em menos de cinco minutos",
-      "summary": "",
-      "source": "Eurogamer.pt",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWXVaajlrYUlZdjJNOGZBenI3aThTSU1ZQUhjZEVyaGlIS2hXTFhHOXBJQnVHZms3SHYzUUhfSFlqN3lsN1gwQks3WnNjaDRaMWxvNkJQY0hxOUdZaENfQUMxRmdwSTlreXlXTGIweEQwdXRFcWh5MWMwQ09WMmlpQ1FIUUwxXzBZcGdvVlJDUS1iZjgyMWptNmVHaDYyN2JyV2x2X3lmYVNmLVJJ?oc=5",
-      "date": "2026-12-28T15:37:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
@@ -926,6 +926,22 @@
       "date": "2026-12-10T23:30:05Z"
     },
     {
+      "id": "yt-I89Eyg1SQfg",
+      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "I89Eyg1SQfg",
+      "date": "2026-12-10T06:59:22Z",
+      "approx": true
+    },
+    {
+      "id": "yt-hMO6Gtk3d1Q",
+      "title": "GTA VI é mais SIMULADOR DE VIDA do que um SANDBOX? BRKsEDU comenta!",
+      "channel": "Cortes do BRKsEDU",
+      "youtubeId": "hMO6Gtk3d1Q",
+      "date": "2026-12-10T06:59:22Z",
+      "approx": true
+    },
+    {
       "id": "yt-hrW2nIQzEcI",
       "title": "Como achar um dos melhores carros de GTA 6! #ignbrasil #gta6",
       "channel": "IGN Brasil",
@@ -952,14 +968,6 @@
       "channel": "Cortes do Flow Games",
       "youtubeId": "MC9ZUX1ItkQ",
       "date": "2026-12-09T03:56:20Z"
-    },
-    {
-      "id": "yt-I89Eyg1SQfg",
-      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "I89Eyg1SQfg",
-      "date": "2026-12-09T03:11:51Z",
-      "approx": true
     },
     {
       "id": "yt-fYYr-vdv1Ok",
@@ -1002,14 +1010,6 @@
       "channel": "Cellbit Lives",
       "youtubeId": "f498knYVKiQ",
       "date": "2026-12-07T09:43:10Z"
-    },
-    {
-      "id": "yt-L96yUYLC_BA",
-      "title": "GTA 6 está mais VIOLENTO - Corte Controle²",
-      "channel": "IGN Brasil",
-      "youtubeId": "L96yUYLC_BA",
-      "date": "2026-12-07T07:14:29Z",
-      "approx": true
     }
   ],
   "characters": [
