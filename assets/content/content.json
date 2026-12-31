@@ -1,12 +1,66 @@
 {
-  "version": 202612311509,
-  "updatedAt": "2026-12-31T15:09:53Z",
+  "version": 202612312128,
+  "updatedAt": "2026-12-31T21:28:45Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-e6098a35902c",
+      "title": "GTA 6: pedido de registro de marca reforça rumores sobre modo RP",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlp4Z2JTLWpXNHVHRmotY09pRm9jT0NuRTUxbjM5SXI0SDB3VGhLMEszTXZYeFp4R2NaTkxNejRibXN6WTBocFcxLW1xUzVfNWVxeDR3bWgyQnpxV3plOGUwRjVKX2N0ZnItckVHYkNqeUNRSVhvaUt4Rlp5aExOMzQ1ZHJPLXZ2X2hzN2V3NjNVSjNWQUZUUzJKUzlNRGdMeDVJY2wzU1JYV2RmM0JVWkxScE9MZw?oc=5",
+      "date": "2026-12-31T20:23:00Z",
+      "tag": "Rumor"
+    },
+    {
+      "id": "n-9a529cde6144",
+      "title": "GTA 6 teria vendido 65,4 milhões de cópias, estima consultoria",
+      "summary": "",
+      "source": "GameHall",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HV21EVnNVZkZMM1dnZFlTR3lhcnZvNEFJU3FhNXRlcmM2ZTV4SEdYRVZneVVudVpKR3RSSlpjUDVPZFhzYW8xcktNX01DMWFJc21jZlo3Q2huc2Z5dW83OFA2Y1R4djhBX1NRSjNDX1JQUGPSAXtBVV95cUxPZjgzbGQta2xfYjNHVWdibE51d0I1XzJjd2FtLUNOVHFiemlieVRoOEZKNjlnOW1uU2k4ZWFWVnlDN2ZfanhreXFZeVVmNmFraHA3MzFRdXFoNmx2NGZCbDhKekdWSEE5dmQ3MW1wY3AxbWlYSkFIWHRZbjg?oc=5",
+      "date": "2026-12-31T18:36:02Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-8e09ab0c410a",
+      "title": "\"Nunca haverá nada igual\": GTA 6 pode muito bem marcar o fim de uma era na indústria dos games",
+      "summary": "",
+      "source": "IGN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdEw1cEkyZGdibGtTcmI0UXRUYmtjWl9pS1FrLXRlaHhuY3I2TkhILUUyeHcxVm4zbGdWYlYxTXY4anFxVW9JQjJjQ3hjZWtqT3A1SkcxUVdOWFp0OUFtampiemtGX21BYi1qZGwwc0FqYS1QMzJyQmRWRTVtOVVjOGJhUVdoSlI1c0ZYV0pqaG5UbGx5Z2VjUDdaMDB6aVoxZXhSenpsZUlLYlhGNU56NFdfMHpCUnNTdlNXaEZXbWRpZm1wMzJMTnY2TGRDWHlObnV3?oc=5",
+      "date": "2026-12-31T18:01:01Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-2c4704cc4938",
+      "title": "GTA 6 já terá passado os 65 milhões de cópias vendidas",
+      "summary": "",
+      "source": "Eurogamer.pt",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZVNWb25TVUdsNnFWQ3hsVjdxSUVoMW5wNE9QTzVTUzhzVFNfNUFUSUY3UUI5b1JwLTBjeDR3d2ZBckxhbURDWkR4R3dQMTBrODJCdGpGendqNS1xMDBMMk9ZZXhQU2cwenFhVElMX3JkN0Jsd291R080VkEyamE3eTRTWGVDUQ?oc=5",
+      "date": "2026-12-31T17:59:30Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-c51707de3164",
+      "title": "GTA 6 deve ditar rumos do mercado de games ao longo de 2027",
+      "summary": "",
+      "source": "Portal ABC do ABC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SR2ZFWWdlbGZyVW9CQXNNbWpOb3FLMnVwY2RXQjhoa0M3OU9VQ0sycWVnaWZWZzhRSmZkZHV2eFpGSElFeFpwY29rYjRQdnplZThYV3NKMXhxZGhQTVduNnlqUF9FNmFaa3RJV050TEZZNGVidDk0OQ?oc=5",
+      "date": "2026-12-31T17:46:22Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-58250ff0bdab",
+      "title": "GTA 6 bate recorde impressionante entre vendas e jogadores ativos durante o Natal",
+      "summary": "",
+      "source": "TudoCelular.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbmJiVjZSQ0VFNGVvbmZFOHJWRVQzNVBrQ2pxR28xRF9pbnM0YlNaaTAwajBiY0dyRGtaMFZTSzZSU1AwelZPZTQxaGMxd1F4RVp2X0pwb01HTS1aZFZCX2lDVGJ2TWpxSEhVVUZZOHhOX3g5UjJxcTBKcnRycExESVh6ZDFNTEprZ0Nnb0VQalp5dVpyVHR6Yy1oV2ZiZFYyMGRHRjFn?oc=5",
+      "date": "2026-12-31T16:30:14Z",
+      "tag": "Preço"
+    },
     {
       "id": "n-1262634df34e",
       "title": "GTA 6 | Estimativa aponta 65,4 milhões de cópias vendidas",
@@ -269,6 +323,15 @@
       "tag": "Rumor"
     },
     {
+      "id": "n-26c7c5403d7a",
+      "title": "GTA 6: desenvolvedores pensaram muito no sexo no jogo",
+      "summary": "",
+      "source": "Flow Games",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWFpPVFN2UjJwazJUQlhHcUl4by0tOUdGQUtqbGF3eHgwNmRoR25kaTlGR0F1ZDVnSFBQUVpGR1JVZHk0dmwzeENKZG1OWWpSUXk0bjNZcC11UGlZZ2Zpak9YOXkzaFU5TzVxQVBRMURvRjc2Z3BHa1VZeXVWUmZpTkhB?oc=5",
+      "date": "2026-12-30T12:14:00Z",
+      "tag": "Notícia"
+    },
+    {
       "id": "n-be2af799af11",
       "title": "Quantos capítulos tem GTA 6? A lista completa, sem spoilers",
       "summary": "",
@@ -339,6 +402,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVcXFSRU9ZUFppWXc2VE5leFpkeUg3LTZvb3JrSGVTdlYtNm5PRmM0Zm94STZoMmYxOTVtV3VGc3R6SmVHTkdpakJuYzZtTDRzWHBMTlJDeXl3cjZkdkpUTHNONk5na0nSAW9BVV95cUxPaGROcGVKLUUzOEx1cEx5M1lSbTZJVTMxQUtkS2tlVWNIeEdlaF9uMkh2SzNta0t1X05sUi1PcTd1N05iaVZRWjRUTGE2TVY1Q1JaWnViWGY5eEpKNmNlVWJYVFg2Q2c0OGZwa0dwY0U?oc=5",
       "date": "2026-12-30T01:32:19Z",
       "tag": "Notícia"
+    },
+    {
+      "id": "n-647cda8ba28a",
+      "title": "GTA 6 | Onde encontrar 5 carros incríveis logo no início do jogo",
+      "summary": "",
+      "source": "Cromossomo Nerd",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHNCQ1hXWkNSdDgxNmluTVJOZUNuN0Ita0JEX3c1YmdycGZFU2YtNHp4SzA0OWdaMUI3U0ZXMTZFSDRVYlJaTGwwVTh2RWVvRDMyTWllOFVkM0txZ2MwSTNhbW5tMXE5Y0w5b3BtVW85YVpab0psZmJBLVlmSno4TjQwbkg5TEVXUkxNcERB?oc=5",
+      "date": "2026-12-30T00:01:12Z",
+      "tag": "Gameplay"
     },
     {
       "id": "n-22977faa6f7e",
@@ -654,78 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN0VfOEFkSGV5VnBkby1BN0tEVHloNzJyZHB5NjRxYnpONGVVV2hISVdxMmoxUXAyWUwzZmpybHh2U1JRa2pFM3d3MW12SThnNjJlZWU5UE5JQTlPay1ieks5Z0F3UDhNMm1VSDZmNHNqd05KcmtvRXdtR2NVQ2dKb2RuWWFyc29JNDFMS0M0b19nNHlPSmhoY0ZMMVN2WmctNFZLUTA3Y20xTnZWbmg1RnNCQ1NLT1k4UTY4OFVHODQ4eTZ4M3fSAdQBQVVfeXFMTTVGMkM0dXpnUENxQlJaUklMREF2bWZmU2VpTzlLWlBpX2xrZW9UYklGMnk1Zl9OZU9oN3FITS1xcEdqbnpCYlZkcjI3MEstMmVGQ25Pb082WnJLbzloUnNUbkJZZDZJbXBaUmRLdjZyT19PVkNhbzRoa0tlSm04M3dnTUdjTnJxa2JfbVJXQzB1MWlSeHFVWWtrS3MtZ0RuR2d3U3U2ZUZoTXVkM1VTaDF0Q3Q4cFNZVHpFeTZhYnQ4T3NHV2N0RHNaa1pyejUxWk54QWY?oc=5",
       "date": "2026-12-29T11:48:59Z",
       "tag": "Gameplay"
-    },
-    {
-      "id": "n-47be051f8560",
-      "title": "Nem o Pornhub escapou do lançamento de GTA VI, que derrubou a audiência do site em 15,5%",
-      "summary": "",
-      "source": "jwave.com.br",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13N0xjNTN0cC1aWFlST2Z5YWJjYjNDRHZ5NHU5YXBVczlLWXlOdktaZC1NbDdYRi1MekdKS2g4Z0k4R0JqU1k1eTB4VDJ2SVJTcFd4VWJmc1RpcWlk?oc=5",
-      "date": "2026-12-29T11:35:23Z",
-      "tag": "Lançamento"
-    },
-    {
-      "id": "n-24ad941848ac",
-      "title": "GTA 6: ator processa Rockstar por suposto uso de sua imagem em Boobie Ike",
-      "summary": "",
-      "source": "GameHall",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE54enRBWGhYcWdfWFNfVGloX3hWbnNERjJyMEt0TzlYRGJVRUdMY2FTX1k2MFV2b1hqSVlLaUd6YVlNejNIUHc4Sy1XQ0hXX1Fwc0RGU05NRUR3eEt5TWtOYTlaUGt2b0trLW81aGUtMHNfd9IBekFVX3lxTFBCVnU4RVo5UHJua1RKX3JYV3VYaHBRZ1JKYXVSM1B4RjBaYXFZZFFWSWE5eGF2U28tOHFsTFliY0FnNmotVGJnU1BITHhETGZ6WkNWaTZhSmxlLWVNYVBRR3FBdXAtWjAyc3daeHBidVBlRzNMaXBGb1FB?oc=5",
-      "date": "2026-12-29T10:36:22Z",
-      "tag": "Rumor"
-    },
-    {
-      "id": "n-410901e18cd6",
-      "title": "Ídolo do Atlético, Ronaldinho surge em cenário estilo GTA 6 para divulgar bebida avaliada em até R$ 6 mil",
-      "summary": "",
-      "source": "No Ataque",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnNXUGhBc1hoSmRFVVg1akxLdy1fWV9nWHNhNzdLMUFmcUM3bzVmTDM3cjlETmY3NG9Pc0lvb0tzZ2JIOTNaN0U0VEhReGxZVU10cXkzRl9NMnJHOU5lYzlNS1JzMEthc0FFYmI5cnozSURvdjNud0pKTC1oczV4YUR3dndoV0NDYWdSc1M5el9MTjFvYkNlZ2FJVHlOOGx3aktianRBVXhNcUtUd0tETWRYWmFpbkVtWkQ5QUlmM3ptUWJtZ0c3Mk5mRnpseUlyZk5oQklWZlh0N0xuLU8tRjM4bUdTY2lBZUJGYXpPSWVfTG5lNmtB?oc=5",
-      "date": "2026-12-29T09:00:00Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-9653ce6c5b8e",
-      "title": "GTA 6 | Playlists notáveis: localização das músicas secretas do game",
-      "summary": "",
-      "source": "TechTudo",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdWFraGF0ZVptUDNrcEV6Yl9rRFlGN0JUUFlnbnVCZWpuY2x1dzAyNUxIeFNwalZ2a1ZjRTBSOFF6bktoUDFvS0NfRnhTMkhaTmJ3c1ZzWGdfU1pUay1HanpickNhR0pBRG5vVzZmejNqekd2dHlNSmNjcFRMbGZKSUd3bjhXM0pWdjFTakEzc3Jja3pvakw2R0UxQU01RUV0Z1A3U05uSU9yY2J1UmNlTE52aEFkODJBUlhpV1NvRXnSAc8BQVVfeXFMUElnd3RWdl9yVTF0dE42azM5NkZ3MGlUR2dZUGY2bmFDbk1yam1iUWZtaFVrTG1aRDhNWGNyNlk2NU1HNGJfWkwxZVpOTFVDNWxLbUNwNFE4TGpWd2xyOHp6MHBlZjRZQzNoR3M1c3FyQmoyRExVT2RtV1hOSTJHcXFJUVkzNF81cVE2cm9ZOUtadzRDT193MFFpaHpQYkZpT3o4d1NzS0xzZjMzYzhHVFY2Q0xabmJwMWZJNnpvNDRsdExfV3dCam9YY2otOWo4?oc=5",
-      "date": "2026-12-29T03:10:00Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-983a10f005ea",
-      "title": "GTA 6 | Tesouros do Kenton: localização das descobertas subaquáticas",
-      "summary": "",
-      "source": "TechTudo",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaVp6Ul9fVmdqRFY5eXhiRlZELTJuSG5WNzhkbnVla05RVTFxb1BHaVBNVFhWdHlaQ1RUUWxveHhKUzFCcmI2OW5tU1FWYjM5WHJDUjktY0kwUUF5cFFQWF84TlJXMmJ4U2toaW5GUlRmbENLZlZKZFc3SW40MV9EZEZsU0xlOHMzdmpOZ0g1TXFEOGo4NndFckVsOE52WEF0QWtkakF5V0ZOUG1ZMXY3WVo0NlNWOVlTNmNWampxYVTSAc8BQVVfeXFMTXVKRnFvZDhiVDJ5Nkp6aUFvdXJkUXp3NHZhTGlub1owOU9HQzFpN0ZHVjYxbVRzMmdTVTZsdWRGWWItZDFSaXhWa3AyU2JPbk5pWkhpVUxjT0lZd0tHdENCZ3pXYVhYQ1lkMlBOdmEyYXV6ZkNiMGEwaGg2NWZXT1U1Y2p3Y0ZiN1BJeTRnNENPcFZJZkpibXp5ejdxdFRBNmxGMnhhSGxBX0MyVnBTbnZrODgwdVlEajV6Wm1BcFhxckRuc1NmSGtkWjhfMEVv?oc=5",
-      "date": "2026-12-29T03:00:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-4d2877e72fa2",
-      "title": "GTA VI: ator processa Rockstar por suposto uso indevido de imagem",
-      "summary": "",
-      "source": "MeuPlayStation",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HY1ZkcW1XM3FZUXdYY3lvOFdieWc2UUFsX3NKbFh6cmEzbzZzV3B1cXp4VDhMS29KYWNVSmtyZkwwUjg0enFWbHNvRTVBUWxrX3NzX2QzX3RuZUozT0ZB?oc=5",
-      "date": "2026-12-29T02:51:16Z",
-      "tag": "Rumor"
-    },
-    {
-      "id": "n-230e28b68518",
-      "title": "Ator de GTA 6 revela que considera jogar videogame uma “perda de tempo”",
-      "summary": "",
-      "source": "Alô Alô Bahia",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLUZNN04yWWdpR1JFeVhWLXZzd05lYmJ0aUU2ZC16VDhKOGtDYmxZLXV6a2pfRnRHeVF2cDFkLU05b0c4cnlwMjJzTFl5d2xmQ2ZEbVRaZFktX3ZuQVpDVzBLZWltNElPUVBpZmE4WmNOS0w1cEZLakN3cDVxZnZyRy1KZlhxeG9VM0FUdTM1cTByT1NpRnQtdlVxTTVtTUNVaEZWX0hFZk1NcDI5NElIZVk4MnM?oc=5",
-      "date": "2026-12-28T23:28:38Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9fde8e0d4098",
-      "title": "GTA VI terá sido recompilado em C para uma versão nativa para PC, mas há um porém relacionado aos gráficos",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWHREREZEb2lBc25zU3NwWVRINk1KXzYyVHVlRE0yaDZBaHNxUTZUNFgwZi14X3g1VXZ1SU9XcE9wQldjeVUxS0VBZjYySHhzMmNtcFgyOGpnZ3hjQlIyZ3hQVnVBVTRWRGJkRnFaTWVuRjlRN2poU21oM0dCTi03MThHT2JrbnlXZlEzRnNHa2pfOHVtM3N5QnZ5UXBLV1JBRUV2NnF4ci1fSm9VT211OVYzc25SZVd4SmtOUEFWWEJ4M3NaRDdnTUdiSzFiMnFldU5jdExUX1YwcFlJODFlRGR4bDZuZw?oc=5",
-      "date": "2026-12-28T23:16:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
