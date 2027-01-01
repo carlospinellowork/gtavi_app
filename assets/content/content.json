@@ -1,12 +1,21 @@
 {
-  "version": 202612312128,
-  "updatedAt": "2026-12-31T21:28:45Z",
+  "version": 202701010931,
+  "updatedAt": "2027-01-01T09:31:55Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-156045c5e9be",
+      "title": "GTA VI não subestima a inteligência dos jogadores, diz veterano da indústria",
+      "summary": "",
+      "source": "O Vício",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTdCNW4zRTR5eXMyWDE3NlhsamF4bXFwNzNLSnFkUlNmR0pSbF9hQ1N0dTBwYnVmR1J1eFFzeHlOeEhRZXYyTzVpTG9nX2NSSjZpM2RUY2o3Q1RrdEE2RGlyQjJlUUpweHh1SVBGNEMzMkgtRTZJbXV4LTdpSlRoUU9yQUkzN3FaRF9ndVVYbW1wTW93VHRNeHNscDJsQ03SAaQBQVVfeXFMT3ZBazdMa1lVbnluMEJxaldBX3d4OEJMNF9ZQ1c0RUFjNXU1bVhfbzhYY0F3YVNBTGhSUlBQc3FuOVlYdnpPbGg1VzJaVGZnbUVyVmFEYm9WVGZTdEV3VXVyTGQ2dl8td2hobGdCenlnblQwSWlYRFFBTVNabVZGdTdxQVBod3BibUFRZExrWVNuWkpheHhPNlZkVU5hLWI1d0h2eUw?oc=5",
+      "date": "2027-01-01T01:30:00Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-e6098a35902c",
       "title": "GTA 6: pedido de registro de marca reforça rumores sobre modo RP",
@@ -87,6 +96,15 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNzhNSDJFVUJ5cWNwcVNuazZWMUpNOGVPX0dHTmx2QVZZTzlGV3BEbnkzdFo4YjBMY1J2T0pHNm90dW1DcDdsaVViMDI0dDFwZmdaelRlSUdnSTR4X1pfNWppR0M5RW5nSnZoVDNqaFNFbXpCcTY1N2V5Y05CZ2dtNVdXaHlJbW1zdThsdEF5VUotZXc?oc=5",
       "date": "2026-12-31T10:50:13Z",
       "tag": "Lançamento"
+    },
+    {
+      "id": "n-ab8a1acd509c",
+      "title": "GTA 6 fatura US$ 204 milhões no Natal e bate recorde do Boxing Day",
+      "summary": "",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNczBtYmNxZlNNZkVDOTR3X3pkSHVQdUlXS3VuNXdzZHJZVHJ1ZE9HdU5YOXd3aVh2MFZ2YUNQRTZIZWFvOXBhN3NXTGZRclBwVkc2aW03eHdhaWZCSVFuLTdZNC1fWHR3NTRhT3pkUEJCQURpcjVXRVZoTzBZU0x0bkJ3UWRHaGM5R2JGX3NVZ09nOHBtNVY5eG9ta09BOE1kU21Nc1RVUEVXbTRXS3gxcXB1VQ?oc=5",
+      "date": "2026-12-31T10:31:53Z",
+      "tag": "Preço"
     },
     {
       "id": "n-2007ec56fcc5",
@@ -383,6 +401,15 @@
       "source": "Pichau Arena",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mTXhnOV9EblhmQzBiM0dQWDUtYjdsZHpoQmZNQW5iZVdqbGZrRDR6MHpudzFLNU96d3pnS01OMWhTS1M2QjNmdFE0WDFObmxMbFR4LVlrTVp1VFZXcjYyaHVVSXF4Y3liZV9lVjFQaHpZdFZrRi1mNA?oc=5",
       "date": "2026-12-30T09:18:17Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-298b8ee0ac5c",
+      "title": "Maquiagens de GTA 6: onde achar revistas secretas e estilos de Lucia",
+      "summary": "",
+      "source": "TechTudo",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM2ZrN0U2VkNmdVA5REI4RE0xUFZDTE9NaUpMRGx6TUFYMFdxM2x5QXBOZVUyY3g1MV9GZTF4WVBWanIteDlUUG9qNnlLVWJXT2c2dVA4aGhScktnaU1yQk8xWFRHdzJLVDk4TlhPb0xWT0d3LUlQSDZWQkNldENJQVZGcGtnM2NhYl9UUGY4QktGQUR0TGNmOTlkY3UxcS1nTTNubU52VUc1OHpwTFZpZ2U4dDJlOVU1cVdIOGVOVdIBzgFBVV95cUxObUVNY09yUENzb1ZONzhYTGN0MEVsUnRkcnBqU2lGSENkOGhiMllUSHlnVmdjaDNwR3prUjc2NG9hLXc4eHRwR3RiTWZWZHRNSGRVU1lxR2ZvalNmSHVQMXAxREJpZG40R2Y5X01VZnBUVEh4ZVh6NW1lNVlIU1p0a2ZqSGc3RE1mWWpFZmpwRFZBMjJSb2d2M3U1c2hld3VsTTNvcWJCd3piMUZLeHRaaHllb2tRak9FbHR6T1M4Z3VmUGlFaUpXVjZHNGJFZw?oc=5",
+      "date": "2026-12-30T04:31:00Z",
       "tag": "Notícia"
     },
     {
@@ -699,33 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzZjc0ZZMU9tWWV1TjZjR3Zidktuc2taZE1VdUs3UGpxb3RSWm12V1gyaGt0c2tmNEpKQkhSNmg5dGI1ZTNaMy1NTlF4Sm9ONDhZT3FIOUgzSDB1TlBnVTNYQWgzYXM2WWtKS1pXV2VGODMwaEVTaTJoNld2TzJlNFU4RmZDbERFZE44WE5BLVgwS0k?oc=5",
       "date": "2026-12-29T12:44:00Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-41ef17ccc642",
-      "title": "Ator de GTA 6 afirma que jogar videogame é perda de tempo",
-      "summary": "",
-      "source": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVZJRFd4NkJMZjNsVFlPUUF4dnVmc2NCeGlDcnpWM25PMGRGSHJYUHoxQ0hsWE1ZWDNZM0szaHBodTBfTXl2OWxjQ0hMR3pmeEV2cDZ6ZnhydmV1S2p2RU01ZkxOU3ZuOWpxTHNfeVdXYV9CZGlUM0tfZk92NGtIY1dpaDhnYmdabE1kcFV1eGZCaXBUbG9EZG8yOUZ2WUNka0pGWDZ6b3NSUGtYSWc?oc=5",
-      "date": "2026-12-29T12:29:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-9074bf19d6ca",
-      "title": "Ator diz que GTA 6 usou o rosto dele e processa a Rockstar; e se fosse no Brasil?",
-      "summary": "",
-      "source": "EpicGeek",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYXYyZEIxYzVYMm1TeC1CcTI3V1VEZExTNGM4ZDZhV1V4bHNoZjJaaWlKLWlCVnJ1RmhwTmt3al9VanRUSjExS1JzRzBYR1d3RmlQTUs1eXBZcTRLVWktZ3hkYzItT3JRckFjNnlqc3JQbnVfaUpzNXRiVGlhUU02ZUVEMDlNeDhCMkE?oc=5",
-      "date": "2026-12-29T11:49:34Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-a0b45143bf30",
-      "title": "GTA 6: jovem cria site para namorado cumprir missões na vida real",
-      "summary": "",
-      "source": "TechTudo",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN0VfOEFkSGV5VnBkby1BN0tEVHloNzJyZHB5NjRxYnpONGVVV2hISVdxMmoxUXAyWUwzZmpybHh2U1JRa2pFM3d3MW12SThnNjJlZWU5UE5JQTlPay1ieks5Z0F3UDhNMm1VSDZmNHNqd05KcmtvRXdtR2NVQ2dKb2RuWWFyc29JNDFMS0M0b19nNHlPSmhoY0ZMMVN2WmctNFZLUTA3Y20xTnZWbmg1RnNCQ1NLT1k4UTY4OFVHODQ4eTZ4M3fSAdQBQVVfeXFMTTVGMkM0dXpnUENxQlJaUklMREF2bWZmU2VpTzlLWlBpX2xrZW9UYklGMnk1Zl9OZU9oN3FITS1xcEdqbnpCYlZkcjI3MEstMmVGQ25Pb082WnJLbzloUnNUbkJZZDZJbXBaUmRLdjZyT19PVkNhbzRoa0tlSm04M3dnTUdjTnJxa2JfbVJXQzB1MWlSeHFVWWtrS3MtZ0RuR2d3U3U2ZUZoTXVkM1VTaDF0Q3Q4cFNZVHpFeTZhYnQ4T3NHV2N0RHNaa1pyejUxWk54QWY?oc=5",
-      "date": "2026-12-29T11:48:59Z",
-      "tag": "Gameplay"
     }
   ],
   "videos": [
