@@ -1,12 +1,39 @@
 {
-  "version": 202701011752,
-  "updatedAt": "2027-01-01T17:52:00Z",
+  "version": 202701012306,
+  "updatedAt": "2027-01-01T23:06:34Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-05a6545e72f9",
+      "title": "GTA VI: como abrir o cofre do banco Fleeca sem esperar o carro-forte",
+      "summary": "",
+      "source": "Pizza Fria",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Fd3NEY3dqcjFfUUs0RUlGTmZIZ2NOSjlaVEJkRS1oaXgyMFhwQU42Ti1fbkFhRDBrSDB0dGIzUnAyWVJBYnVYa2N3Z3E5ZFZkdDBXRlFmS1BCMWtxU2VrMm5LTjF2TDZ0alpGZlNsN3BacUo2Qm9UMzlGTlU?oc=5",
+      "date": "2027-01-01T22:21:31Z",
+      "tag": "Gameplay"
+    },
+    {
+      "id": "n-1887de3d6097",
+      "title": "GTA 6 vende 65,4 milhões de cópias após estreia em novembro",
+      "summary": "",
+      "source": "UOL",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGJaZi0tQ21JOTFLaWpUVnFCUkxTRGRDV1QzazcxWFRJSks0SmRjWmZKZWQ2VE8wMUtDZ0VHSGZZNzVEQ01nRmZxcVF2bkxVa3JBdHg5TEpNMHBOay11bG0zYUE4N0djUnJQVnloMDI0SEVHcEN6d3B4Zl8xMTBnU29ENVJ1Mks0eFJkTHlGYjB3NkgtdDZrQVplNnFuM1lLQXgxbFlMcURRakhTbHNqZWtDVQ?oc=5",
+      "date": "2027-01-01T20:26:45Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-7b9d0f301826",
+      "title": "O melhor álbum de 2026, segundo o ator de Jason de ‘GTA 6’",
+      "summary": "",
+      "source": "Rolling Stone Brasil",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWW43am5SWVlvcjE5VnJBWDNja2RneUdhREhxNzRGdzJUTnNtVFNSUnRPTlBMTHlhWkpXRmxlaElGLUl1OUpGQktSejNQNlVua01fRHNtTUwyRDh3UEtxTTh4U1puOGtObDlWZnk5UUtVZ1laTWV2WTM1Q2VnN0lJa1VRRUVtVjNPOVJOZGNJT09mZ084MWdOcUNR?oc=5",
+      "date": "2027-01-01T18:10:46Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-2e07c91ec24f",
       "title": "GTA 6 pode ter ultrapassado 65 milhões de cópias vendidas",
@@ -37,6 +64,15 @@
     {
       "id": "n-91b4c9904ed9",
       "title": "Quantos finais tem GTA 6 e como fazer todos",
+      "summary": "",
+      "source": "Arkade",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EYjctbkw4N185d19DcldFWHNCSDI5MG1pcm9heGZMMzlGWTZLR0NKaEF3NjVYZXZTVjZkWFV2blZxc09ObXpGTnhiNEdyMEFnZ1pETEZGLVN0ZlU?oc=5",
+      "date": "2027-01-01T12:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-df834206904f",
+      "title": "Quantos finais tem GTA 6 e como fazer cada um",
       "summary": "",
       "source": "Arkade",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EYjctbkw4N185d19DcldFWHNCSDI5MG1pcm9heGZMMzlGWTZLR0NKaEF3NjVYZXZTVjZkWFV2blZxc09ObXpGTnhiNEdyMEFnZ1pETEZGLVN0ZlU?oc=5",
@@ -689,42 +725,6 @@
       "source": "Proddigital POP",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdk84ZmpQTXNUWS1aTFdISUJ2UUhGUVZ0dkFBaC1lN2U0enpHazF6YkFTWGg0bGpSREVvd3VkX1VBWWdjdWM1UXlpdWhnc2o5SEhtaExuVmJpUmZ2MXFLTElfZ0dhd3JSZU9FMUh4M3NZUE1KNUVpQkxBSUVlejBkTWI5ZldtbkJmYXFfOEtkbndJTjFTM211ZTRDQXhXamw4ODNBc0lRLS1HSWgyYXJXMTV0RkM3Ty01MGhHZA?oc=5",
       "date": "2026-12-29T14:16:12Z",
-      "tag": "Rumor"
-    },
-    {
-      "id": "n-87560c82a2f8",
-      "title": "“Perda de tempo”: Astro de GTA 6 revela que não pretende jogar o game",
-      "summary": "",
-      "source": "Diário do Centro do Mundo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREo1RmE5SHBFdUVYTl9lY1J2WmZJMW1La2VZSTJLd3NTLWJRZWZCMnBSUDNCWDdVcFlqZGpoeGhxX09vQ0JqcXNrYk1OWTNQbkNpdXJ2bXZleUJKaTBFSXdoeWpLYXZyZ01EZE8wQndfUWRma2cyRFBqRUhna2sta0lIWTRFRk9TbWc3NDFVS0hYQVlG?oc=5",
-      "date": "2026-12-29T14:11:43Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-419ced4bf1d7",
-      "title": "Ator de GTA 6 critica quem joga videogames: \"Não entendo um adulto sentado jogando\"",
-      "summary": "",
-      "source": "Canaltech",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMDl2VXlkc2JMa292ZHhlcUVheEVaZE9HaEJRaHlNaGhWTXhVUVNPNTZHd2N3bTFxZ2x2X19mQUlSaHBFVzhKNHFKQ1F5TlVKaExMM0hsdG5PbDdfZTJTc1dqa29sa01MOGhjTGlFcHdKMFJTajM2Q1pxVWF3OTB5UUF4SXc1alcxN2RWbHlIbDZ6M0VMSENNa0FNTXZ0ZERRX2lneGxpdVlOMlI5QmIycXh3?oc=5",
-      "date": "2026-12-29T14:11:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-7d8bdc2821d4",
-      "title": "Mod ambicioso de GTA VI para PC permite aos jogadores juntar de tudo, de hidrantes a hotéis, numa bola",
-      "summary": "",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa2hxNmJuSHJSVUJJMEJhV25waHBEX2huWGVSa0UwX1hobUpuSTg1VkRtNk96LVVjeXY0WEFQWG5obkVYd2lEWGhnYjJ2ZVJpSTZwV25YQ054T2Y2T1RlSXVXQjh4eTRQRkdDU0RWMmlSeVJGOWRwM0hPNThyekNvVWFXUzhnakpVNS1PeEFFVjBUMk51OEx1VFNZZG5kNlA3aUlpSnNXOFZLU3djSnJuN0N3c2JRcmptU2thZndwTWpsVkVzaFlidXBoVkpVeFI2NGtWcTVTNWVFRHRxWXNF?oc=5",
-      "date": "2026-12-29T14:01:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-0453402f56de",
-      "title": "GTA 6: ator processa Rockstar Games por suposto uso de sua aparência no game",
-      "summary": "",
-      "source": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXNFbThId2JOZm4xTEpNZS1mSjY4RXhZcG1zNDNqZHNnVTJoc180cUJnWENROHByYmVoUjNwY3FmUUFkVWdOZ0VFWmFWUEZsUGZrSVdnZGR1X1ZJeFEydjRwUThaQ3VxMGpBekluSlRmZEE5S3JYY2NYU1BTeHBrazcwem90blNNQ2Vad3lfVjFtMF8ybTdKdDd4bUZYVURSNlYwZkkwZ1BvQ0dyQVBIbzVXbw?oc=5",
-      "date": "2026-12-29T13:54:51Z",
       "tag": "Rumor"
     }
   ],
