@@ -1,12 +1,57 @@
 {
-  "version": 202701010931,
-  "updatedAt": "2027-01-01T09:31:55Z",
+  "version": 202701011752,
+  "updatedAt": "2027-01-01T17:52:00Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-2e07c91ec24f",
+      "title": "GTA 6 pode ter ultrapassado 65 milhões de cópias vendidas",
+      "summary": "",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM2pjSkxmaEo4Znk3UlVFUmpxSVRycERjSGhuM2ltemt5NERkTk5JMG9UcXBLVGVOSkRjRTltZHhRa0NXSm5TU25IY0wtanlvMTZwUXF5eXN6OHdqODNXSWZtdEJ2eWx4TXc5REM3VHNtWHVIelRsZFkwbnplWUJ3bVBwSF8wUEx0djFsOHVGaXhOcHN4LThlYmVvY3I4NlpTY0lxZHlaVWNnRDZNTlE?oc=5",
+      "date": "2027-01-01T17:36:00Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-422c6bc11bd1",
+      "title": "GTA 6 termina 2026 com mais de 65 milhões de cópias vendidas",
+      "summary": "",
+      "source": "Omelete",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11ZlR2SmVPeUpfakpBbEw1M1p1N3NVRERETkxNeE1FbEM4bXpxZVhVUkpnbTBqYlFuRXpsNjZTd2pMSnpjLUYyT25yRkk0OHU2SEVjS1h1YjFPNDBQRXRETUpvRUdpMS1lWmVxem9MX1FoOWt3UEJacnRFejg0VWs?oc=5",
+      "date": "2027-01-01T16:30:00Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-005211beab6c",
+      "title": "GTA 6 | Rockstar registra marca SixM, sugerindo roleplay para o Online do jogo",
+      "summary": "",
+      "source": "Omelete",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wLTNINzRCeWdXT05FTDFiNXFwOUtnRmRsUGN5U3Q5QWtkREdPRFotRTMzeXc2LTF4RTFGRjdGaHNKQzAzTFRtem41MjdCRWROTXlCT2hKMGJMUnJCWGg3cjgtYUhoUGJ2TC14c2NfSXpaT2R5djh0dQ?oc=5",
+      "date": "2027-01-01T14:42:49Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-91b4c9904ed9",
+      "title": "Quantos finais tem GTA 6 e como fazer todos",
+      "summary": "",
+      "source": "Arkade",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EYjctbkw4N185d19DcldFWHNCSDI5MG1pcm9heGZMMzlGWTZLR0NKaEF3NjVYZXZTVjZkWFV2blZxc09ObXpGTnhiNEdyMEFnZ1pETEZGLVN0ZlU?oc=5",
+      "date": "2027-01-01T12:00:00Z",
+      "tag": "Notícia"
+    },
+    {
+      "id": "n-64b18893a912",
+      "title": "GTA 6 ultrapassa 65 milhões de cópias vendidas em tempo recorde e redefine expectativas no mercado",
+      "summary": "",
+      "source": "Rádio Geek",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVp5ZzYzTkFiWEJ1R3ZPbDh0Y3hPNzhzbkphdmU5SDFYZEtiYWxZUHE4OEwtT2UxaktyMTllbHJXaWRnWjVuTU8tOUFnQTlOVFlZTzg4NTZzcHZRMDAzbWFueTllZllEanRxRTJCdlB3TWpXdVhOZEtaa2lQeV9lVjI1VWh4S2p6bUY3alFn?oc=5",
+      "date": "2027-01-01T07:28:53Z",
+      "tag": "Preço"
+    },
     {
       "id": "n-156045c5e9be",
       "title": "GTA VI não subestima a inteligência dos jogadores, diz veterano da indústria",
@@ -247,7 +292,7 @@
       "summary": "",
       "source": "Espaço do Povo",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3JOMGlNWHlDMnp0TGNoNkRnWEo2SDlMRGluNjJwcEd6N0dMZW5rNmpJMW9kblBMVkJDemJXdWxDYXlTNUtaOGFtamFqeUh4OUhrTVRpa0VzQmZvX0NkajAxcEZ4RkllV0tjWWxXV1hVWUxQdXpoRUlNZzVmU0VOclliSQ?oc=5",
-      "date": "2026-12-30T15:03:33Z",
+      "date": "2026-12-30T14:59:46Z",
       "tag": "Notícia"
     },
     {
@@ -681,51 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXNFbThId2JOZm4xTEpNZS1mSjY4RXhZcG1zNDNqZHNnVTJoc180cUJnWENROHByYmVoUjNwY3FmUUFkVWdOZ0VFWmFWUEZsUGZrSVdnZGR1X1ZJeFEydjRwUThaQ3VxMGpBekluSlRmZEE5S3JYY2NYU1BTeHBrazcwem90blNNQ2Vad3lfVjFtMF8ybTdKdDd4bUZYVURSNlYwZkkwZ1BvQ0dyQVBIbzVXbw?oc=5",
       "date": "2026-12-29T13:54:51Z",
       "tag": "Rumor"
-    },
-    {
-      "id": "n-deea750bdf3f",
-      "title": "GTA 6: novo glitch de dinheiro infinito rende até US$ 10 milhões em 5 minutos",
-      "summary": "",
-      "source": "TudoCelular.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3ZzSGZSR0FqcEs0RHRfOU1YUFQxam9FTC1PejRhRlFoOHRGY04wWk56S3E2UjBuUndtRkppem4xbmNLcmhEUjdyWGZCR1VGbjhwX203QjVSNW1Qa2l4cWZIb1dfcUo0bXRRZjR6ZjVWTDJuRkg5Tk5QNU1reGVrMWRGci1UMk43NFd6MkwwbXlSZ2s4bHB2dHBiam9xTVBqeHNzMU1R?oc=5",
-      "date": "2026-12-29T13:50:10Z",
-      "tag": "Preço"
-    },
-    {
-      "id": "n-ba7d8bfcadfa",
-      "title": "Ator processa desenvolvedora por usar sua imagem como modelo para personagem de 'GTA VI'",
-      "summary": "",
-      "source": "O GLOBO",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY0VUblM5UEtwM2FYMWpvMHhXT3VsUGIzT3lwNkpSaWdiQk5BM05LZzlLUXVHc2xNc2RoY1M2NXZ5TnNpdmZtbXp5NGpKUElMMUpfTUVoZ1NyZmZSSXdDb3VKS2RUb1ExaWNnTUJzNHdLUFVScEJfTHlSUXcyOHpnOXZOd1NTcXdtMG9FOHBubTY4Y1hNQmEtSHNBc0VSSV9LeExsZzVSMFgzZjM1MHJTZkZBUW5tZjhVQ25ybUhOblkzSDZ2clZMUkRBUkI4RzZKVDMzeFNJNNIB5gFBVV95cUxNcVQtRXVmbUttM0REUmFIeXEtUEU0d1NkQ0Q4TllLemRLaEpBSDBJZ3hWUDMwUE5yRnlTVGlBdFFTZFRJUTNMTXRpQzRwS1FzSzdRVWFRWllPZEFIYkJPVGFMajhxZVB3bkhxMzRHTi04QTVXS1hDOXpKelRfTE12czk1UnpmanRxZDRCRmI5SE1lbjJJNXV3ZnRGS2lhd1V1YVAxR2N3SVAxT1RKTjViOUx0aURXbkNMMHZ0OFYybUVDaEoyODN0UGtCMEFLM2pwNlVwNGk0czFyYnpJaWU4MlRONXNnQQ?oc=5",
-      "date": "2026-12-29T13:49:32Z",
-      "tag": "Gameplay"
-    },
-    {
-      "id": "n-5fa2d6caffb3",
-      "title": "Ator processa Rockstar Games por usar a sua imagem em GTA 6",
-      "summary": "",
-      "source": "Eurogamer.pt",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjlHQm5fSWJZWTlCS3FTMXZvTUJfR0pOcXZNR3NZVHVlLU1La1ZPcm11NndaRC1GOUgxVzFIdEFfM1FteGQ4Sm9lN1A0aFo0OWFnaE94ZVM1a1dPSGotWURFQUxBVDVNakVJTkFTdG5LZk1abmkyN1NucmVNdFRSTGdhTVpRN2Q1bzRxWXA5bDZxU0dZenE0?oc=5",
-      "date": "2026-12-29T13:02:20Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-e5240c1a3ec8",
-      "title": "Ator de GTA 6 considera videogames “perda de tempo” e não tem planos de jogar o mais recente título da Rockstar",
-      "summary": "",
-      "source": "IGN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2ZudlRHcWx5T1N4dW8xWWViNEN2a083eXdRZTNrSWltVTAzNGpKQ3kwUTVKLW15WUVjWGc4c0diaXFrek5ndUJ5SUlHcDg4d2szNXhJUGx3cGN6dERvam51ZUhlbmVicGg3OEVWTm1kUk9USTg1VlVGc3VvZ2JNRzlnMmdxTWx1RUV4OTZMZ21iQkg5RzUxSzZSSGdYLVptb3E3NEM1Mkd0ZlBhQTF5d0RDNDI0bmdrNTIwME9yaFMtSmVfaV91OXFEMWZlWC1JMzdxTnpiT3BzdmtLdEJJ?oc=5",
-      "date": "2026-12-29T12:50:17Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-0195019bca38",
-      "title": "O Godzilla invadiu Vice City no GTA 6",
-      "summary": "",
-      "source": "Metrópoles",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzZjc0ZZMU9tWWV1TjZjR3Zidktuc2taZE1VdUs3UGpxb3RSWm12V1gyaGt0c2tmNEpKQkhSNmg5dGI1ZTNaMy1NTlF4Sm9ONDhZT3FIOUgzSDB1TlBnVTNYQWgzYXM2WWtKS1pXV2VGODMwaEVTaTJoNld2TzJlNFU4RmZDbERFZE44WE5BLVgwS0k?oc=5",
-      "date": "2026-12-29T12:44:00Z",
-      "tag": "Notícia"
     }
   ],
   "videos": [
