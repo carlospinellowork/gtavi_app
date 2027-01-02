@@ -1,12 +1,30 @@
 {
-  "version": 202701012306,
-  "updatedAt": "2027-01-01T23:06:34Z",
+  "version": 202701020335,
+  "updatedAt": "2027-01-02T03:35:25Z",
   "releaseDate": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "n-0db1dd6f2bca",
+      "title": "GTA 6 vende 65,4 milhões de cópias e fatura US$ 5,7 bilhões em 2026",
+      "summary": "",
+      "source": "Band",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTG9ETzBNUTZ1U1VwNl8yRDhRSGhLeHJNWFZOWTFyWUFsVjlRWnN2THZBU1VjMDdDMEtoNmp5aEE2MU5zMVdRNEV5U21BbmtGakRNQTVFTmhEa2FfcjJtWmoycWhMT2haVlFkUkNTcEZVek1KcTVOVXQ0RlNSNk8zOHFEZkVYVWVMeEVZVzFPMVQ1OXhZSmZ6eDZKdUJMY3Z6UzdjSGpn?oc=5",
+      "date": "2027-01-01T23:20:51Z",
+      "tag": "Preço"
+    },
+    {
+      "id": "n-a25e73926cf8",
+      "title": "Fãs esperam novidades sobre GTA 6 para PC ou GTA Online na apresentação principal do CEO da Take-Two na CES 2027",
+      "summary": "",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTmI2dEladWdQcVVrSjZYMWJkLXhEakpNZ25Ka2xCaVA1OVhaNDU5U1pYVWhBcUw4OXEyWG1PVzh2REZ6R1lmWGo5VWFMbUhGbmRscDZEdzFmc3hPY1JnWmlNdzgyS2p3NVFXMkRaV0lpSkxfWXY2RDdYQUd0ZUZrN1NUbmlsYXN1Q2lCTjFjMDltekdrRW1QaXBRSlpCZkw4VkZvbUhVbG85UzVxVWpxdHJfZmpTT2JMQmdPdHJXWWhUaWZmdjlXYWdkb3ZRZDVHLWlWR0M3ZEtKbFNHODRhemRKYVd3RDRSLTJPNnhvOA?oc=5",
+      "date": "2027-01-01T23:14:00Z",
+      "tag": "Notícia"
+    },
     {
       "id": "n-05a6545e72f9",
       "title": "GTA VI: como abrir o cofre do banco Fleeca sem esperar o carro-forte",
@@ -708,24 +726,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0NzNEdkYnNyck1vMXN3QVdRSXU5dFNIVEJ1ZzFuVmtTN2NzZ04tcDB2WVNqVW5CYlA3LWtOY19ZZTFZTGRjY3B1My1XOWFJSWpqd1ZBa21EYXlWTWtSVVlGVGVSN05LRENwWHEyYWNoWk1oNjVvQWs4NXpYQlo1VVhXNnVGQTl2?oc=5",
       "date": "2026-12-29T15:10:10Z",
       "tag": "Notícia"
-    },
-    {
-      "id": "n-c0a6f3e8aaf2",
-      "title": "‘GTA 6’: novo processo contra Rockstar resgata disputa de Lindsay Lohan",
-      "summary": "",
-      "source": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV09Nbk5lWkZkeVlKOGdLeV9PeWpIM1JwR3lFUU9QYVlsUVktNXpCN3lVOHRqRFhNY051RGJXUWs3NEllak5FNDlhOF9scXdESk9UUjhVX1RLZFR3bmpXQ1haenlWYjFTLU51bTU3TnJJbXhZanpFNUVnOHlkMnRrRnhOMm5JQjdsU1JvZHRGRzhRbFdZeFVUSkJOTExDQXBtcmRLN1l3?oc=5",
-      "date": "2026-12-29T14:26:00Z",
-      "tag": "Notícia"
-    },
-    {
-      "id": "n-f9aec7d22bdc",
-      "title": "GTA 6: Rockstar é processada por suposto uso indevido de imagem",
-      "summary": "",
-      "source": "Proddigital POP",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdk84ZmpQTXNUWS1aTFdISUJ2UUhGUVZ0dkFBaC1lN2U0enpHazF6YkFTWGg0bGpSREVvd3VkX1VBWWdjdWM1UXlpdWhnc2o5SEhtaExuVmJpUmZ2MXFLTElfZ0dhd3JSZU9FMUh4M3NZUE1KNUVpQkxBSUVlejBkTWI5ZldtbkJmYXFfOEtkbndJTjFTM211ZTRDQXhXamw4ODNBc0lRLS1HSWgyYXJXMTV0RkM3Ty01MGhHZA?oc=5",
-      "date": "2026-12-29T14:16:12Z",
-      "tag": "Rumor"
     }
   ],
   "videos": [
@@ -926,14 +926,6 @@
       "date": "2026-12-10T23:30:05Z"
     },
     {
-      "id": "yt-I89Eyg1SQfg",
-      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
-      "channel": "Cellbit Lives",
-      "youtubeId": "I89Eyg1SQfg",
-      "date": "2026-12-10T06:59:22Z",
-      "approx": true
-    },
-    {
       "id": "yt-hrW2nIQzEcI",
       "title": "Como achar um dos melhores carros de GTA 6! #ignbrasil #gta6",
       "channel": "IGN Brasil",
@@ -1009,6 +1001,14 @@
       "channel": "Cortes do BRKsEDU",
       "youtubeId": "hMO6Gtk3d1Q",
       "date": "2026-12-05T17:47:13Z"
+    },
+    {
+      "id": "yt-I89Eyg1SQfg",
+      "title": "CELLBIT encontrando os SÍMBOLOS MISTERIOSOS no GTA 6",
+      "channel": "Cellbit Lives",
+      "youtubeId": "I89Eyg1SQfg",
+      "date": "2026-12-05T03:35:25Z",
+      "approx": true
     }
   ],
   "characters": [
